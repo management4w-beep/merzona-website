@@ -571,4 +571,34 @@ export const projectDetails = {
       ],
     },
   },
+  DapRdGBgDEi: {
+    slug: 'jumeirah-renovation-curtain-wall-vetromax',
+    services: ['curtain-wall', 'sliding-systems'],
+    ar: {
+      title: 'مشروع تجديد في الجميرا، دبي: كيرتن وول وفيتروماكس | ميرزونا',
+      desc: 'مشروع تجديد في الجميرا بدبي: كيرتن وول بمقطع 50 × 105 ملم، ونظام فيتروماكس بمقطع بريطاني نحيل 2 سم مخفي في الأرض، وزجاج Low-E عازل شبه شفاف.',
+      h1: 'مشروع تجديد في الجميرا، دبي',
+      lead: 'تجديد بكيرتن وول ونظام فيتروماكس النحيل، مع زجاج Low-E عازل شبه شفاف.',
+      facts: [
+        ['المكان', 'الجميرا، دبي'],
+        ['نوع العمل', 'تجديد (Renovation)'],
+        ['الكيرتن وول', 'مقطع 50 × 105 ملم'],
+        ['نظام فيتروماكس', 'مقطع بريطاني نحيل (Slim) بعرض 2 سم، مخفي في الأرض'],
+        ['الزجاج', 'Low-E عازل للحرارة، شبه شفاف'],
+      ],
+    },
+    en: {
+      title: 'Renovation Project in Jumeirah, Dubai: Curtain Wall and Vetromax | Merzona',
+      desc: 'A renovation project in Jumeirah, Dubai: curtain wall with a 50 x 105 mm profile, a Vetromax system in a 2 cm slim British profile hidden in the floor, and insulating semi-transparent Low-E glass.',
+      h1: 'Renovation project in Jumeirah, Dubai',
+      lead: 'A renovation with a curtain wall and the slim Vetromax system, with insulating semi-transparent Low-E glass.',
+      facts: [
+        ['Location', 'Jumeirah, Dubai'],
+        ['Type of work', 'Renovation'],
+        ['Curtain wall', '50 x 105 mm profile'],
+        ['Vetromax system', 'Slim British profile, 2 cm wide, hidden in the floor'],
+        ['Glass', 'Low-E, heat-insulating, semi-transparent'],
+      ],
+    },
+  },
 };
