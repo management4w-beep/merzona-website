@@ -625,4 +625,30 @@ export const projectDetails = {
       ],
     },
   },
+  DapQ6IaAN7v: {
+    slug: 'villa-curtain-wall-al-shamkha-abu-dhabi',
+    services: ['curtain-wall', 'windows-doors'],
+    ar: {
+      title: 'فيلا بكيرتن وول في الشامخة، أبوظبي | مشروع ميرزونا',
+      desc: 'مشروع فيلا في الشامخة بأبوظبي: كيرتن وول بمقطع 50 × 105 ملم.',
+      h1: 'فيلا بكيرتن وول في الشامخة، أبوظبي',
+      lead: 'تنفيذ كيرتن وول لفيلا في منطقة الشامخة بأبوظبي.',
+      facts: [
+        ['المكان', 'فيلا في الشامخة، أبوظبي'],
+        ['نوع العمل', 'كيرتن وول'],
+        ['مقطع الكيرتن وول', '50 × 105 ملم'],
+      ],
+    },
+    en: {
+      title: 'Villa with a Curtain Wall in Al Shamkha, Abu Dhabi | Merzona Project',
+      desc: 'A villa project in Al Shamkha, Abu Dhabi: curtain wall with a 50 x 105 mm profile.',
+      h1: 'A villa with a curtain wall in Al Shamkha, Abu Dhabi',
+      lead: 'A curtain wall for a villa in the Al Shamkha area of Abu Dhabi.',
+      facts: [
+        ['Location', 'A villa in Al Shamkha, Abu Dhabi'],
+        ['Type of work', 'Curtain wall'],
+        ['Curtain wall profile', '50 x 105 mm'],
+      ],
+    },
+  },
 };
