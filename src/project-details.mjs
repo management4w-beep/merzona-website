@@ -601,4 +601,34 @@ export const projectDetails = {
       ],
     },
   },
+  DapRVExg6ci: {
+    slug: 'telescopic-sliding-door-living-room-kitchen-divider',
+    services: ['sliding-systems', 'windows-doors'],
+    ar: {
+      title: 'فاصل زجاجي بين الصالة والمطبخ بنظام Telescopic Sliding Door | ميرزونا',
+      desc: 'فاصل زجاجي بين الصالة والمطبخ بنظام Telescopic Sliding Door: مقطع بريطاني نحيل 2 سم من فيتروماكس، وزجاج Low-E عازل شبه شفاف.',
+      h1: 'فاصل زجاجي بين الصالة والمطبخ: Telescopic Sliding Door',
+      lead: 'فاصل زجاجي سحّاب تلسكوبي بين الصالة والمطبخ، بمقطع نحيل وزجاج Low-E عازل شبه شفاف.',
+      facts: [
+        ['نوع العمل', 'فاصل زجاجي بين الصالة والمطبخ'],
+        ['النظام', 'Telescopic Sliding Door'],
+        ['المقطع', 'بريطاني، من شركة فيتروماكس'],
+        ['قياس المقطع', 'نحيل (Slim) بعرض 2 سم'],
+        ['الزجاج', 'Low-E عازل للحرارة، شبه شفاف'],
+      ],
+    },
+    en: {
+      title: 'Glass Divider Between Living Room and Kitchen: Telescopic Sliding Door | Merzona',
+      desc: 'A glass divider between the living room and kitchen using a Telescopic Sliding Door system: a 2 cm slim British profile from Vetromax with insulating semi-transparent Low-E glass.',
+      h1: 'Glass divider between the living room and kitchen: Telescopic Sliding Door',
+      lead: 'A telescopic sliding glass divider between the living room and kitchen, in a slim profile with insulating semi-transparent Low-E glass.',
+      facts: [
+        ['Type of work', 'Glass divider between the living room and kitchen'],
+        ['System', 'Telescopic Sliding Door'],
+        ['Profile', 'British, from Vetromax'],
+        ['Profile size', 'Slim, 2 cm wide'],
+        ['Glass', 'Low-E, heat-insulating, semi-transparent'],
+      ],
+    },
+  },
 };
