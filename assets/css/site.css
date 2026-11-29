@@ -323,3 +323,11 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 .about{background:linear-gradient(180deg,#f1f0ec 0,#f1f0ec 78%,#f8f8f6 100%)}
 .about-pil li{background:#f3f2ee}
 .about+.sec{background:linear-gradient(180deg,#f8f8f6 0,#fcfcfb 45%,#fff 100%)}
+.about::before{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 45%,transparent 92%);mask-image:linear-gradient(180deg,#000 0,#000 45%,transparent 92%);background:linear-gradient(115deg,rgba(150,150,150,.22),rgba(150,150,150,.04) 60%);border-inline-color:rgba(120,120,120,.22)}
+.about{background:linear-gradient(180deg,#f1f0ec 0,#f1f0ec 55%,#f8f8f6 100%);padding-bottom:5rem}
+.about-pil li{background:transparent}
+.about-pil{background:rgba(0,0,0,.14);border-color:rgba(0,0,0,.14)}
+.about+.sec{background:linear-gradient(180deg,#f8f8f6 0,#fcfcfb 40%,#fff 100%)}
+.about-pil{background:transparent;border:0;gap:0;border-block:1px solid rgba(0,0,0,.16)}
+.about-pil li+li{border-top:1px solid rgba(0,0,0,.16)}
+@media (min-width:800px){.about-pil li+li{border-top:0;border-inline-start:1px solid rgba(0,0,0,.16)}}
