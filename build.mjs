@@ -249,7 +249,7 @@ function bodyHome(lang) {
 ${homeAbout(lang)}
 <section class="sec sec-alt" aria-labelledby="svc-h"><div class="wrap"><h2 id="svc-h">${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p>${mosaic(lang, 5)}<p class="more-c"><a href="${href(lang, '/services/')}">${esc(t.moreBtn)}</a></p></div></section>
 ${projectsTeaser(lang)}
-<section class="sec" aria-labelledby="gd-h"><div class="wrap"><div class="guide-c"><h2 id="gd-h">${esc(t.homeGuideH)}</h2><p>${esc(t.homeGuideP)}</p></div><p class="more-c"><a href="${href(lang, '/guide/')}">${esc(t.readGuide)}</a></p></div></section>
+<section class="sec" aria-labelledby="gd-h"><div class="wrap"><div class="guide-c"><h2 id="gd-h">${esc(t.homeGuideH)}</h2><p>${esc(t.homeGuideP)}</p></div>${guideVisuals(lang)}<p class="more-c"><a href="${href(lang, '/guide/')}">${esc(t.readGuide)}</a></p></div></section>
 
 
 ${articlesTeaser(lang)}
@@ -271,15 +271,15 @@ function projectCard(lang, p) {
   return `<a class="pcard${COVERED.has(p.id) ? ' pcov' : ''}" ${link}><img src="${asset(`img/projects/${p.id}.webp`)}" width="408" height="545" alt="${esc(p[lang])}" loading="lazy">${COVERED.has(p.id) ? `<span class="pcv" aria-hidden="true"><img src="${asset('img/logo-mark.webp')}" width="64" height="64" alt="" loading="lazy"><b>Merzona</b><em>${esc(p[lang])}</em></span>` : ''}<span class="pt">${esc(p[lang])}</span><span class="pw">${esc(u.watch)}</span></a>`;
 }
 const GUIDE_VIS = [
-  ['thermal-break', { ar: 'مقطع ألمنيوم بقاطع حراري', en: 'Thermal-break aluminum section' }],
-  ['sliding-track', { ar: 'مقطع مجرى سحّاب', en: 'Sliding track section' }],
-  ['tempered-glass', { ar: 'زجاج سيكوريت', en: 'Tempered glass' }],
-  ['double-glazing', { ar: 'زجاج مزدوج عازل', en: 'Double-glazed glass' }],
-  ['laminated-glass', { ar: 'زجاج لامينيت', en: 'Laminated glass' }],
+  ['curtain-wall-section', { ar: 'مقطع كيرتن وول بقاطع حراري', en: 'Curtain wall section with thermal break' }],
+  ['sliding-system', { ar: 'نظام ألمنيوم سحّاب', en: 'Aluminum sliding system' }],
+  ['double-glazed-edge', { ar: 'زجاج مزدوج عازل', en: 'Double-glazed insulating glass' }],
+  ['tempered-glass-edge', { ar: 'زجاج سيكوريت', en: 'Tempered glass' }],
+  ['double-glazed-corner', { ar: 'زاوية زجاج مزدوج بالسبيسر', en: 'Double-glazed corner with spacer' }],
 ];
 function guideVisuals(lang) {
   const note = lang === 'ar' ? 'صور ثلاثية الأبعاد توضيحية' : 'Illustrative 3D renders';
-  return `<div class="gvis">${GUIDE_VIS.map(([f, c]) => `<figure><div class="gv-img"><img src="${asset('img/guide/' + f + '-v2.webp')}" width="720" height="540" alt="${esc(c[lang])}" loading="lazy" decoding="async"></div><figcaption>${esc(c[lang])}</figcaption></figure>`).join('')}</div><p class="gv-note">${note}</p>`;
+  return `<div class="gvis">${GUIDE_VIS.map(([f, c]) => `<figure><div class="gv-img"><img src="${asset('img/guide/' + f + '.webp')}" width="640" height="640" alt="${esc(c[lang])}" loading="lazy" decoding="async"></div><figcaption>${esc(c[lang])}</figcaption></figure>`).join('')}</div>`;
 }
 function homeAbout(lang, noLink = false) {
   const t = ui[lang];

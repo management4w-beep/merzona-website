@@ -365,3 +365,6 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 .band .btn-wa:hover{background:var(--b2);color:var(--k);border-color:var(--b2)}
 .ft{background:#0c0c0d}
 .ft-in{border-top:1px solid rgba(180,184,189,.25);padding-top:2rem}
+
+.gv-img{aspect-ratio:1/1;background:var(--tint)}
+.gv-img img{mix-blend-mode:normal;width:100%;height:100%;object-fit:cover}
