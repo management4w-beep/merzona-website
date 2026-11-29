@@ -651,4 +651,36 @@ export const projectDetails = {
       ],
     },
   },
+  DapQ4kRgvFn: {
+    slug: 'curtain-wall-sliding-windows-al-ghurair-al-shamkha-abu-dhabi',
+    services: ['curtain-wall', 'windows-doors', 'sliding-systems'],
+    ar: {
+      title: 'كيرتن وول ونوافذ سحّاب الغرير 10.5 في الشامخة، أبوظبي | مشروع ميرزونا',
+      desc: 'مشروع في الشامخة بأبوظبي: كيرتن وول ونوافذ سحّاب الغرير 10.5 بزجاج سيكوريت دبل عازل للحرارة 24 ملم.',
+      h1: 'كيرتن وول ونوافذ سحّاب الغرير 10.5 في الشامخة، أبوظبي',
+      lead: 'تنفيذ أعمال الكيرتن وول ونوافذ السحّاب بنظام الغرير 10.5 في منطقة الشامخة بأبوظبي.',
+      facts: [
+        ['المكان', 'الشامخة، أبوظبي'],
+        ['نوع العمل', 'كيرتن وول ونوافذ سحّاب'],
+        ['نظام النوافذ', 'الغرير 10.5'],
+        ['الزجاج', 'سيكوريت دبل عازل للحرارة، سماكة 24 ملم'],
+        ['لون الزجاج', 'رمادي أمريكي'],
+        ['لون الألمنيوم', 'أسود'],
+      ],
+    },
+    en: {
+      title: 'Curtain Wall and Al Ghurair 10.5 Sliding Windows in Al Shamkha, Abu Dhabi | Merzona Project',
+      desc: 'A project in Al Shamkha, Abu Dhabi: curtain wall and Al Ghurair 10.5 sliding windows with 24 mm tempered double-glazed heat-insulating glass.',
+      h1: 'Curtain wall and Al Ghurair 10.5 sliding windows in Al Shamkha, Abu Dhabi',
+      lead: 'Curtain wall and sliding window works using the Al Ghurair 10.5 system in the Al Shamkha area of Abu Dhabi.',
+      facts: [
+        ['Location', 'Al Shamkha, Abu Dhabi'],
+        ['Type of work', 'Curtain wall and sliding windows'],
+        ['Window system', 'Al Ghurair 10.5'],
+        ['Glass', 'Tempered double glazing, heat-insulating, 24 mm thick'],
+        ['Glass color', 'American grey'],
+        ['Aluminum color', 'Black'],
+      ],
+    },
+  },
 };
