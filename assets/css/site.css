@@ -334,3 +334,12 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 
 .guide-c{max-width:720px;margin-inline:auto;text-align:center}
 .guide-c p{color:var(--muted)}
+
+.gvis{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.8rem}
+.gvis figure{margin:0}
+.gv-img{background:linear-gradient(160deg,#fff,var(--b2));aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;border-radius:var(--r);overflow:hidden}
+.gv-img img{width:100%;height:auto;filter:none}
+.gvis figcaption{padding:.55rem .2rem 0;font-weight:600;font-size:.95rem;text-align:center}
+.gv-note{text-align:center;color:var(--muted);font-size:.85rem;margin:.9rem 0 0}
+@media (max-width:719px){.gvis figure:last-child{grid-column:span 2}}
+@media (min-width:720px){.gvis{grid-template-columns:repeat(5,1fr);gap:1rem}}
