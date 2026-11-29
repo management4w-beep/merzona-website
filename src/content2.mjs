@@ -61,7 +61,7 @@ export const extraUi = {
     readGuide: 'اقرأ الدليل',
     moreAbout: 'تعرّف علينا',
     homeAboutH: 'من نحن',
-    homeAboutP: 'ميرزونا شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج، تأسست عام 2023، ولها فرع في دمشق وفرع في الإمارات، ونفّذت أكثر من 66 مشروعاً موثّقاً بالفيديو على حساباتنا في إنستغرام. نتولى التصميم والتوريد والتركيب لمشاريع البيوت والفلل والمحال والمباني.',
+    homeAboutP: 'ميرزونا شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج، تأسست عام 2023، ولها فرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة، ونفّذت أكثر من 66 مشروعاً موثّقاً بالفيديو على حساباتنا في إنستغرام. نتولى التصميم والتوريد والتركيب لمشاريع البيوت والفلل والمحال والمباني.',
     homeGuideH: 'قبل أن تختار الزجاج والألمنيوم',
     homeGuideP: 'الفرق بين الزجاج السيكوريت والمزدوج واللامينيت، وتشطيبات الألمنيوم، وطريقة أخذ القياسات: كل ما يفيدك قبل الطلب في دليل واحد.',
     instagram: 'انستغرام',
@@ -78,7 +78,7 @@ export const extraUi = {
     readGuide: 'Read the guide',
     moreAbout: 'About us',
     homeAboutH: 'Who we are',
-    homeAboutP: 'Merzona is a contracting company specialized in aluminum and glass works, founded in 2023, with a branch in Damascus and a branch in the UAE, and has completed more than 66 projects documented on video on our Instagram accounts. We handle design, supply and installation for homes, villas, shops and buildings.',
+    homeAboutP: 'Merzona is a contracting company specialized in aluminum and glass works, founded in 2023, with a branch in the Syrian Arab Republic and a branch in the United Arab Emirates, and has completed more than 66 projects documented on video on our Instagram accounts. We handle design, supply and installation for homes, villas, shops and buildings.',
     homeGuideH: 'Before you choose glass and aluminum',
     homeGuideP: 'The difference between tempered, double-glazed and laminated glass, aluminum finishes, and how to take measurements: everything useful before you order, in one guide.',
     instagram: 'Instagram',
@@ -87,8 +87,8 @@ export const extraUi = {
 
 export const aboutPage = {
   ar: {
-    title: 'عن ميرزونا | شركة ألمنيوم وزجاج في دمشق والإمارات',
-    desc: 'تعرّف على ميرزونا: شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج، لها فرع في دمشق وفرع في الإمارات العربية المتحدة - الشارقة يخدم دبي والإمارات كلها.',
+    title: 'عن ميرزونا | شركة ألمنيوم وزجاج في سوريا والإمارات',
+    desc: 'تعرّف على ميرزونا: شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج، لها فرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة - الشارقة يخدم دبي والإمارات كلها.',
     h1: 'عن ميرزونا',
     lead: 'شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج، تخدم عملاءها من فرعين: الجمهورية العربية السورية - دمشق، والإمارات العربية المتحدة - الشارقة.',
     sections: [
@@ -98,8 +98,8 @@ export const aboutPage = {
     ],
   },
   en: {
-    title: 'About Merzona | Aluminum & Glass in Damascus and the UAE',
-    desc: 'About Merzona: a contracting company specialized in aluminum and glass works, with a branch in Damascus and a branch in Sharjah, United Arab Emirates, United Arab Emirates serving Dubai and the whole UAE.',
+    title: 'About Merzona | Aluminum & Glass in Syria and the UAE',
+    desc: 'About Merzona: a contracting company specialized in aluminum and glass works, with a branch in the Syrian Arab Republic and a branch in United Arab Emirates - Sharjah serving Dubai and the whole UAE.',
     h1: 'About Merzona',
     lead: 'A contracting company specialized in aluminum and glass works, serving clients from two branches: Syrian Arab Republic - Damascus, and United Arab Emirates - Sharjah.',
     sections: [

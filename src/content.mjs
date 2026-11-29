@@ -20,7 +20,7 @@ export const services = [
     },
     en: {
       name: 'Aluminum windows & doors',
-      title: 'Aluminum Windows & Doors in Damascus & UAE | Merzona',
+      title: 'Aluminum Windows & Doors in Syria & UAE | Merzona',
       desc: 'Design, supply and installation of aluminum windows and doors for homes, offices and shops in Syria and the UAE. Request a quote on WhatsApp.',
       lead: 'Aluminum windows and doors for entrances, interior rooms and shops, sized and styled for your project. We handle design, supply and installation.',
       features: [
@@ -50,7 +50,7 @@ export const services = [
     },
     en: {
       name: 'Glass railings & staircases',
-      title: 'Glass Railings & Staircases | Damascus & UAE | Merzona',
+      title: 'Glass Railings & Staircases | Syria & UAE | Merzona',
       desc: 'Cast aluminum railings in classic and modern designs, plus glass railings for stairs and balconies. Supply and installation in Syria and the UAE.',
       lead: 'Railings for stairs, balconies and terraces: cast aluminum in classic and modern designs, or glass with floor or side fixing.',
       features: [
@@ -110,7 +110,7 @@ export const services = [
     },
     en: {
       name: 'Glass facades (curtain wall)',
-      title: 'Curtain Wall Glass Facades | Damascus & UAE | Merzona',
+      title: 'Curtain Wall Glass Facades | Syria & UAE | Merzona',
       desc: 'Curtain wall glass facades for villas and buildings in several aluminum systems. Request a quote for your project in Damascus or the UAE.',
       lead: 'Glass facades for villas and buildings, built on aluminum systems, from design through installation.',
       features: [
@@ -140,7 +140,7 @@ export const services = [
     },
     en: {
       name: 'Glass shower cabins',
-      title: 'Tempered Glass Shower Cabins | Damascus & UAE | Merzona',
+      title: 'Tempered Glass Shower Cabins | Syria & UAE | Merzona',
       desc: 'Shower cabins in tempered glass with stainless, black or gold fittings. Design and installation in Syria and the UAE.',
       lead: 'Shower cabins in tempered glass, with stainless, black or gold fittings to match your bathroom.',
       features: [
@@ -170,7 +170,7 @@ export const services = [
     },
     en: {
       name: 'Aluminum pergolas & shades',
-      title: 'Aluminum Pergolas & Shades | Damascus & UAE | Merzona',
+      title: 'Aluminum Pergolas & Shades | Syria & UAE | Merzona',
       desc: 'Aluminum pergolas and shades for gardens, rooftops and car parks, with built-in lighting. Built in Syria and the UAE.',
       lead: 'Aluminum pergolas for gardens, rooftops and car parks, with optional built-in lighting.',
       features: [
@@ -201,7 +201,7 @@ export const services = [
     en: {
       name: 'Glass majlis',
       title: 'Glass Majlis & Outdoor Glass Rooms | Merzona',
-      desc: 'Design and build of glass majlis and outdoor glass rooms with open views. Request a quote on WhatsApp from the Damascus branch or the United Arab Emirates - Sharjah branch.',
+      desc: 'Design and build of glass majlis and outdoor glass rooms with open views. Request a quote on WhatsApp from the Syrian Arab Republic - Damascus branch or the United Arab Emirates - Sharjah branch.',
       lead: 'Outdoor glass majlis and rooms with an open view of the garden or landscape.',
       features: [
         'Outdoor glass majlis and rooms',
@@ -230,7 +230,7 @@ export const services = [
     en: {
       name: 'Domes',
       title: 'Aluminum & Glass Domes | Merzona',
-      desc: 'Domes with aluminum frames and glass that add architectural character and natural light. Request a quote from the Damascus branch or the United Arab Emirates - Sharjah branch.',
+      desc: 'Domes with aluminum frames and glass that add architectural character and natural light. Request a quote from the Syrian Arab Republic - Damascus branch or the United Arab Emirates - Sharjah branch.',
       lead: 'Domes that add architectural character and natural light to a building.',
       features: [
         'Domes with aluminum frames and glass',
@@ -287,7 +287,7 @@ export const services = [
     en: {
       name: 'Bathroom & decor mirrors',
       title: 'Custom Mirrors, Made to Size | Merzona',
-      desc: 'Mirrors made to your size and shape for bathrooms, living rooms and shops, with installation. Request a quote from the Damascus branch or the United Arab Emirates - Sharjah branch.',
+      desc: 'Mirrors made to your size and shape for bathrooms, living rooms and shops, with installation. Request a quote from the Syrian Arab Republic - Damascus branch or the United Arab Emirates - Sharjah branch.',
       lead: 'Modern bathroom mirrors in many models: round, oval, arched and LED-lit, made to your size and shape, with installation.',
       features: [
         'Models: round, oval, arched, LED-lit',
@@ -332,7 +332,7 @@ export const ui = {
   ar: {
     dir: 'rtl', lang: 'ar', langName: 'العربية', otherName: 'English',
     skip: 'تخطّ إلى المحتوى',
-    nav: { services: 'الخدمات', damascus: 'فرع دمشق', uae: 'فرع الإمارات العربية المتحدة - الشارقة', contact: 'تواصل معنا' },
+    nav: { services: 'الخدمات', damascus: 'فرع الجمهورية العربية السورية - دمشق', uae: 'فرع الإمارات العربية المتحدة - الشارقة', contact: 'تواصل معنا' },
     menu: 'القائمة',
     whatsapp: 'واتساب',
     waSy: 'واتساب الجمهورية العربية السورية - دمشق',
@@ -357,7 +357,7 @@ export const ui = {
     waMsgGeneral: 'مرحباً ميرزونا، أرغب بالاستفسار عن خدماتكم.',
     faqSvc: (n) => [
       ['ما المعلومات التي أحتاجها لطلب عرض سعر؟', `أرسل لنا عبر واتساب صورة للمكان وقياسات الفتحات التقريبية ونوع العمل المطلوب (${n})، وسنرد عليك بالتفاصيل.`],
-      ['هل تعملون في دمشق والإمارات؟', 'نعم، لدينا فرع في دمشق وفرع في الإمارات العربية المتحدة - الشارقة يخدم دبي والإمارات كلها. اختر الفرع الأقرب إليك من أزرار واتساب في هذه الصفحة.'],
+      ['هل تعملون في سوريا والإمارات؟', 'نعم، لدينا فرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة - الشارقة يخدم دبي والإمارات كلها. اختر الفرع الأقرب إليك من أزرار واتساب في هذه الصفحة.'],
     ],
     galleryNote: 'اضغط على أي صورة لتكبيرها',
     galleryEmpty: 'صور هذه الخدمة قريباً. أرسل لنا طلبك عبر واتساب لنرسل لك نماذج من أعمالنا.',
@@ -365,7 +365,7 @@ export const ui = {
   en: {
     dir: 'ltr', lang: 'en', langName: 'English', otherName: 'العربية',
     skip: 'Skip to content',
-    nav: { services: 'Services', damascus: 'Damascus branch', uae: 'United Arab Emirates - Sharjah branch', contact: 'Contact' },
+    nav: { services: 'Services', damascus: 'Syrian Arab Republic - Damascus branch', uae: 'United Arab Emirates - Sharjah branch', contact: 'Contact' },
     menu: 'Menu',
     whatsapp: 'WhatsApp',
     waSy: 'WhatsApp Syrian Arab Republic - Damascus',
@@ -390,7 +390,7 @@ export const ui = {
     waMsgGeneral: 'Hello Merzona, I would like to ask about your services.',
     faqSvc: (n) => [
       ['What do I need to send to get a quote?', `Send us a photo of the place, approximate opening sizes and the type of work you need (${n}) on WhatsApp, and we will reply with details.`],
-      ['Do you work in both Damascus and the UAE?', 'Yes. We have a branch in Damascus and a branch in Sharjah, United Arab Emirates, United Arab Emirates serving Dubai and the whole UAE. Choose the closer one with the WhatsApp buttons on this page.'],
+      ['Do you work in both Syria and the UAE?', 'Yes. We have a branch in the Syrian Arab Republic and a branch in United Arab Emirates - Sharjah serving Dubai and the whole UAE. Choose the closer one with the WhatsApp buttons on this page.'],
     ],
     galleryNote: 'Tap any photo to enlarge it',
     galleryEmpty: 'Photos for this service are coming soon. Message us on WhatsApp and we will send examples of our work.',
@@ -401,9 +401,9 @@ export const pages = {
   home: {
     ar: {
       title: 'ألمنيوم وزجاج دمشق: شبابيك، سيكوريت، كيرتن وول | ميرزونا',
-      desc: 'ميرزونا شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج: شبابيك وأبواب، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا وأكثر. فرع في دمشق وفرع في الإمارات.',
+      desc: 'ميرزونا شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج: شبابيك وأبواب، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا وأكثر. فرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة.',
       h1: 'شريكك في تصميم وتنفيذ واجهات الألمنيوم والزجاج (واجهات السيكوريت) وتوابعهم في سوريا والإمارات',
-      lead: 'ميرزونا شركة مقاولات متخصصة بالألمنيوم والزجاج: شبابيك وأبواب، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا وغيرها. تصميم وتوريد وتركيب، بفرع في دمشق وفرع في الإمارات.',
+      lead: 'ميرزونا شركة مقاولات متخصصة بالألمنيوم والزجاج: شبابيك وأبواب، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا وغيرها. تصميم وتوريد وتركيب، بفرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة.',
       servicesH: 'خدماتنا',
       servicesLead: 'اختر الخدمة لترى صور الأعمال وتطلب عرض سعر.',
       branchesH: 'فروعنا',
@@ -414,13 +414,13 @@ export const pages = {
         ['نتفق وننفّذ', 'بعد الاتفاق نبدأ التنفيذ.'],
       ],
       ctaH: 'عندك مشروع؟ أرسل لنا التفاصيل',
-      ctaP: 'اختر فرع دمشق أو فرع الإمارات العربية المتحدة - الشارقة وراسلنا على واتساب.',
+      ctaP: 'اختر فرع الجمهورية العربية السورية - دمشق أو فرع الإمارات العربية المتحدة - الشارقة وراسلنا على واتساب.',
     },
     en: {
       title: 'Merzona | Aluminum & Glass in Syria & the UAE',
-      desc: 'Contracting company specialized in aluminum and glass: windows, doors, glass facades, railings, shower cabins and pergolas. Branches in Damascus and the UAE.',
+      desc: 'Contracting company specialized in aluminum and glass: windows, doors, glass facades, railings, shower cabins and pergolas. Branches in Syria and the UAE.',
       h1: 'Your partner in designing and building aluminum and glass facades (securit glass facades) and their accessories in Syria and the UAE',
-      lead: 'Merzona is a contracting company specialized in aluminum and glass: windows and doors, glass facades, railings, shower cabins, pergolas and more. Design, supply and installation, with a branch in Damascus and a branch in the UAE.',
+      lead: 'Merzona is a contracting company specialized in aluminum and glass: windows and doors, glass facades, railings, shower cabins, pergolas and more. Design, supply and installation, with a branch in the Syrian Arab Republic and a branch in the United Arab Emirates.',
       servicesH: 'Our services',
       servicesLead: 'Pick a service to see our work and request a quote.',
       branchesH: 'Our branches',
@@ -431,7 +431,7 @@ export const pages = {
         ['Agree and build', 'Once agreed, we start the work.'],
       ],
       ctaH: 'Have a project? Send us the details',
-      ctaP: 'Choose the Damascus branch or the United Arab Emirates - Sharjah branch and message us on WhatsApp.',
+      ctaP: 'Choose the Syrian Arab Republic - Damascus branch or the United Arab Emirates - Sharjah branch and message us on WhatsApp.',
     },
   },
   servicesIndex: {
@@ -467,7 +467,7 @@ export const pages = {
         ['كيف أحصل على عرض سعر في دمشق؟', 'أرسل لنا عبر واتساب صورة للمكان والقياسات التقريبية ونوع العمل، ونرسل لك عرض السعر.'],
         ['ما هي ساعات دوام فرع دمشق؟', 'من السبت إلى الخميس، من الساعة 10 صباحاً حتى 4 عصراً، والجمعة عطلة.'],
         ['ما رقم واتساب فرع دمشق؟', 'رقم فرع دمشق على واتساب والهاتف هو +963 939 919 670.'],
-        ['هل لديكم فرع في الإمارات أيضاً؟', 'نعم، لدينا فرع في الإمارات العربية المتحدة - الشارقة يخدم دبي والإمارات كلها، ويمكنك التواصل معه على +971 50 847 1158.'],
+        ['هل لديكم فرع في الإمارات العربية المتحدة أيضاً؟', 'نعم، لدينا فرع في الإمارات العربية المتحدة - الشارقة يخدم دبي والإمارات كلها، ويمكنك التواصل معه على +971 50 847 1158.'],
       ],
     },
     en: {
@@ -488,7 +488,7 @@ export const pages = {
         ['How do I get a quote in Damascus?', 'Send us a photo of the place, approximate sizes and the type of work on WhatsApp, and we will send you a quote.'],
         ['What are the Damascus branch opening hours?', 'Saturday to Thursday, 10:00 am to 4:00 pm. Closed on Friday.'],
         ['What is the Damascus branch WhatsApp number?', 'The Damascus branch is on WhatsApp and phone at +963 939 919 670.'],
-        ['Do you also have a branch in the UAE?', 'Yes. Our United Arab Emirates - Sharjah branch serves Dubai and the whole UAE, and you can reach it on +971 50 847 1158.'],
+        ['Do you also have a branch in the United Arab Emirates?', 'Yes. Our United Arab Emirates - Sharjah branch serves Dubai and the whole UAE, and you can reach it on +971 50 847 1158.'],
       ],
     },
   },
@@ -530,13 +530,13 @@ export const pages = {
   },
   contact: {
     ar: {
-      title: 'تواصل معنا | ميرزونا دمشق والإمارات',
+      title: 'تواصل معنا | ميرزونا سوريا والإمارات',
       desc: 'تواصل مع ميرزونا عبر واتساب أو الهاتف: فرع الجمهورية العربية السورية - دمشق، وفرع الإمارات العربية المتحدة - الشارقة (ويخدم دبي أيضاً).',
       h1: 'تواصل معنا',
       lead: 'اختر الفرع الأقرب إليك. واتساب هو أسرع طريقة للحصول على عرض سعر.',
     },
     en: {
-      title: 'Contact Us | Merzona Damascus & UAE',
+      title: 'Contact Us | Merzona Syria & UAE',
       desc: 'Contact Merzona on WhatsApp or by phone: the Syrian Arab Republic - Damascus branch and the United Arab Emirates - Sharjah branch (also serving Dubai).',
       h1: 'Contact us',
       lead: 'Choose the branch closest to you. WhatsApp is the fastest way to get a quote.',
