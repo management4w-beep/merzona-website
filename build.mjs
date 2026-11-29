@@ -170,7 +170,7 @@ function branchBlock(lang, key) {
   return `<article class="branch"><h3><a href="${href(lang, key === 'sy' ? '/damascus/' : '/uae/')}">${esc(name)}</a></h3>
 <dl class="facts">${dl}</dl>
 <p class="phone"><a dir="ltr" href="tel:${b.tel}">${b.phoneDisplay}</a></p>
-<div class="cta"><a class="btn btn-wa" href="${wa}" rel="noopener">${WA_ICON}${esc(t.whatsapp)}</a><a class="btn btn-line" href="tel:${b.tel}">${PHONE_ICON}${esc(key === 'sy' ? t.callSy : t.callAe)}</a></div>
+<div class="cta"><a class="btn btn-line" href="tel:${b.tel}">${PHONE_ICON}${esc(key === 'sy' ? t.callSy : t.callAe)}</a></div>
 <p class="links">${gbp}${igLink(lang, key)}</p></article>`;
 }
 
@@ -246,7 +246,7 @@ function heroSlides() {
 
 function bodyHome(lang) {
   const t = ui[lang], c = pages.home[lang];
-  return `<section class="hero hero-compact"><div class="hero-bg" aria-hidden="true">${heroSlides()}<i class="gl g1"></i><i class="gl g2"></i><i class="gl g3"></i></div><div class="wrap hero-in"><div class="hero-t"><h1>${esc(c.h1)}</h1><p class="lead">${esc(c.lead)}</p>${ctaButtons(lang, null, 'cta-hero')}</div></div></section>
+  return `<section class="hero hero-compact"><div class="hero-bg" aria-hidden="true">${heroSlides()}<i class="gl g1"></i><i class="gl g2"></i><i class="gl g3"></i></div><div class="wrap hero-in"><div class="hero-t"><h1>${esc(c.h1)}</h1><p class="lead">${esc(c.lead)}</p></div></div></section>
 ${projectsTeaser(lang)}
 <section class="sec sec-alt" aria-labelledby="svc-h"><div class="wrap"><h2 id="svc-h">${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p>${mosaic(lang)}</div></section>
 <section class="sec" aria-labelledby="ab-h"><div class="wrap two"><div><h2 id="ab-h">${esc(t.homeAboutH)}</h2><p>${esc(t.homeAboutP)}</p><p><a class="more" href="${href(lang, '/about/')}">${esc(t.moreAbout)}</a></p></div><div><h2>${esc(t.homeGuideH)}</h2><p>${esc(t.homeGuideP)}</p><p><a class="more" href="${href(lang, '/guide/')}">${esc(t.readGuide)}</a></p></div></div></section>
@@ -331,7 +331,7 @@ function bodyService(lang, page) {
   const aka = x ? `<p class="muted aka">${esc(lang === 'ar' ? 'تُعرف أيضاً بـ: ' : 'Also called: ')}${esc(x.aka[lang].join(lang === 'ar' ? '، ' : ', '))}</p>` : '';
   const prose = x ? `<section class="sec"><div class="wrap narrow prose">${x.body[lang].map((p) => `<p>${esc(p)}</p>`).join('')}${aka}</div></section>` : '';
   const faqs = [...(x ? x.faq[lang] : []), ...t.faqSvc(c.name)];
-  return `${phero(lang, page, c, ctaButtons(lang, c.name, 'cta-hero'))}
+  return `${phero(lang, page, c)}
 ${prose}
 <section class="sec"><div class="wrap two"><div><h2>${esc(t.features)}</h2><ul class="ticks">${c.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div><div><h2>${esc(t.uses)}</h2><ul class="plain">${c.uses.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div></div></section>
 ${galleryBlock(lang, s.cats, { per: 8, limit: 8, heading: `${t.ourWork}: ${c.name}` })}
@@ -347,7 +347,7 @@ function bodyBranch(lang, page) {
   const msg = t.waMsg(pageWhat(lang, page));
   const svcList = services.map((s) => `<li><a href="${href(lang, `/services/${s.slug}/`)}">${esc(s[lang].name)}</a><p>${esc(s[lang].lead)}</p></li>`).join('');
   const mix = ['door', 'cast aluminum handrails', 'curtain wall design', 'glass handrail', 'showers', 'pergolas', 'sliding', 'glass majlis'];
-  const extra = `<div class="cta cta-hero"><a class="btn btn-wa" href="${waLink(b, msg)}" rel="noopener">${WA_ICON}${esc(key === 'sy' ? t.waSy : t.waAe)}</a><a class="btn btn-line-d" href="tel:${b.tel}">${PHONE_ICON}<span dir="ltr">${b.phoneDisplay}</span></a></div>`;
+  const extra = `<div class="cta cta-hero"><a class="btn btn-line-d" href="tel:${b.tel}">${PHONE_ICON}<span dir="ltr">${b.phoneDisplay}</span></a></div>`;
   return `${phero(lang, page, c, extra)}
 ${branchSeo[page.key] ? `<section class="sec sec-tight"><div class="wrap narrow prose"><h2>${esc(branchSeo[page.key][lang].h)}</h2>${branchSeo[page.key][lang].ps.map((p) => `<p>${esc(p)}</p>`).join('')}</div></section>` : ''}
 ${c.areaP ? `<section class="sec sec-tight"><div class="wrap narrow"><p class="area">${esc(c.areaP)}</p></div></section>` : ''}

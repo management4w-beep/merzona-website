@@ -216,9 +216,10 @@ html[lang=ar] .hero h1{font-weight:500}
 
 /* زر واتساب العائم */
 .fab{position:fixed;inset-inline-end:1rem;bottom:1rem;z-index:60}
-.fab summary,.fab-one{list-style:none;display:flex;align-items:center;gap:.5rem;background:var(--b);color:var(--k);border-radius:999px;padding:.7rem 1.25rem;font-weight:600;cursor:pointer;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.35);border:2px solid var(--k)}
+.fab summary,.fab-one{list-style:none;display:flex;align-items:center;gap:.6rem;background:#25D366;color:#fff;border-radius:999px;padding:.95rem 1.6rem;font-size:1.1rem;font-weight:700;cursor:pointer;text-decoration:none;box-shadow:0 8px 26px rgba(0,0,0,.4);border:3px solid #fff}
+.fab .ic{width:28px;height:28px}
 .fab summary::-webkit-details-marker{display:none}
-.fab summary:hover,.fab-one:hover{background:var(--b2)}
+.fab summary:hover,.fab-one:hover{background:#1ebe5a}
 .fab-panel{position:absolute;inset-inline-end:0;bottom:calc(100% + 10px);background:var(--w);border:2px solid var(--k);border-radius:var(--r);padding:.4rem;display:grid;min-width:220px}
 .fab-panel a{padding:.7rem 1rem;color:var(--k);text-decoration:none;border-radius:4px}
 .fab-panel a:hover{background:var(--tint)}
