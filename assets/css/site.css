@@ -6,7 +6,7 @@
 /* الألوان: أسود وأبيض مع فضي من إطار الشعار #b4b8bd و #d6d9dd. العناوين بخط Amiri */
 :root{--grade:grayscale(.4) sepia(.08) hue-rotate(172deg) saturate(1.1) contrast(1.04) brightness(.98);
   --k:#000; --w:#fff; --b:#b4b8bd; --b2:#d6d9dd; --bd:#6d737a; --hf:"Noto Naskh Site","Noto Naskh Arabic","IBM Plex Sans Arabic",serif;
-  --tint:#f3f4f6; --line:rgba(0,0,0,.14); --muted:#3c3c3c;
+  --tint:#f6f6f4; --line:rgba(0,0,0,.14); --muted:#3c3c3c;
   --r:2px; --wrap:1180px;
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -96,7 +96,7 @@ html[lang=ar] .hero h1{font-weight:500}
 /* أقسام */
 .sec{padding-block:clamp(2.8rem,6vw,5rem)}
 .sec-tight{padding-block:1.6rem 0}
-.sec-alt{background:var(--tint)}
+.sec-alt{background:linear-gradient(180deg,#fff 0,var(--tint) 16%,var(--tint) 84%,#fff 100%)}
 .phero{background:var(--k);color:var(--w);padding-block:clamp(2rem,5vw,3.6rem)}
 .phero h1{color:var(--w);font-size:clamp(1.5rem,4vw,2.4rem);max-width:24ch}
 .phero .lead{color:#e9e9e9}
@@ -318,3 +318,8 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 .more-c::before,.more-c::after{content:"";flex:1;height:1px;background:var(--b)}
 .more-c a{background:var(--k);color:var(--w);text-decoration:none;font-weight:600;font-size:1rem;padding:.65rem 2.4rem;border-radius:999px;border:1px solid var(--k);transition:background .2s,color .2s}
 .more-c a:hover{background:var(--b2);color:var(--k)}
+
+/* انتقال ناعم من أوف وايت (من نحن) إلى الأبيض الفاتح بلا حدّ حاد */
+.about{background:linear-gradient(180deg,#f1f0ec 0,#f1f0ec 78%,#f8f8f6 100%)}
+.about-pil li{background:#f3f2ee}
+.about+.sec{background:linear-gradient(180deg,#f8f8f6 0,#fcfcfb 45%,#fff 100%)}
