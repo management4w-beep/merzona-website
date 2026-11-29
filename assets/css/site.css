@@ -426,3 +426,8 @@ html[lang=en] .prog{transform-origin:left}
 .btn{transition:transform .2s ease,background-color .2s ease}
 @media (hover:hover){.btn:hover{transform:translateY(-2px)}}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.acard,.tile,.pcard,.branch,.btn{transition:none}.prog{display:none}}
+
+/* مبدّل المصطلحات */
+.region{display:flex;gap:.5rem;align-items:center;justify-content:center;flex-wrap:wrap;padding:1rem 0 .4rem;font-size:.85rem;color:#b4b8bd}
+.region button{font:inherit;background:transparent;color:#d6d9dd;border:1px solid #3a3c40;border-radius:999px;padding:.25rem .9rem;cursor:pointer}
+.region button[aria-pressed=true]{background:#d6d9dd;color:#0c0c0d;border-color:#d6d9dd}

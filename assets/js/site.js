@@ -56,3 +56,53 @@
     });
   } catch (e) {}
 })();
+
+/* مصطلحات حسب بلد الزائر (سوريا / الإمارات): يبدّل النص بعد التحميل فقط، والـHTML المفهرس يبقى كما هو */
+(function () {
+  try {
+    var d = document;
+    if ((d.documentElement.lang || '').slice(0, 2) !== 'ar') return;
+    // لإضافة مصطلح إماراتي جديد: أضف زوجاً [نمط, بديل] هنا (الأطول أولاً)
+    var AE = [[/السيكوريت/g, 'المقسّى الحراري'], [/سيكوريت/g, 'مقسّى حراري']];
+    var KEY = 'mz_region';
+    function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+    function guess() {
+      var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+      return /^Asia\/(Dubai|Muscat)$/.test(tz) ? 'ae' : 'sy';
+    }
+    var region = saved() || guess();
+    var orig = new WeakMap();
+    function walk(root, on) {
+      var w = d.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+        acceptNode: function (n) {
+          var p = n.parentNode; if (!p || /^(SCRIPT|STYLE|NOSCRIPT)$/.test(p.nodeName)) return NodeFilter.FILTER_REJECT;
+          if (p.closest && p.closest('[data-noswap]')) return NodeFilter.FILTER_REJECT;
+          return NodeFilter.FILTER_ACCEPT;
+        }
+      }), n, list = [];
+      while ((n = w.nextNode())) list.push(n);
+      list.forEach(function (n) {
+        if (on) {
+          var t = n.nodeValue;
+          if (!/سيكوريت/.test(t) || /تمبرد|مقسّى/.test(t)) return; // الجمل التي تشرح المصطلحات تبقى كما هي
+          orig.set(n, t);
+          AE.forEach(function (r) { t = t.replace(r[0], r[1]); });
+          n.nodeValue = t;
+        } else if (orig.has(n)) { n.nodeValue = orig.get(n); orig.delete(n); }
+      });
+    }
+    function apply(r) { region = r; walk(d.body, r === 'ae'); sync(); }
+    var box = d.createElement('div'); box.className = 'region'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', 'المصطلحات');
+    box.innerHTML = '<span>المصطلحات:</span><button type="button" data-r="sy">سوريا</button><button type="button" data-r="ae">الإمارات</button>';
+    function sync() { [].forEach.call(box.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.r === region)); }); }
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      try { localStorage.setItem(KEY, b.dataset.r); } catch (x) {}
+      apply(b.dataset.r);
+    });
+    var ft = d.querySelector('.ft .wrap') || d.querySelector('.ft');
+    if (ft) ft.appendChild(box);
+    sync();
+    if (region === 'ae') walk(d.body, true);
+  } catch (e) {}
+})();
