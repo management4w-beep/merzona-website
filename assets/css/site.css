@@ -392,3 +392,23 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 .phero .crumbs,.phero nav{justify-content:center;display:flex;flex-wrap:wrap}
 .sec .sub,.sec>.wrap>p.lead,.sec-head,.sec-head *{text-align:center;margin-inline:auto}
 .hero h1,.hero .lead{text-align:center;margin-inline:auto}.hero-in>div:first-child{text-align:center}.hero .btns,.hero .cta-row{justify-content:center}
+
+/* عناوين الأقسام بنمط «قبل أن تختار» */
+.sec>.wrap>h2,.about-t>h2{max-width:720px;margin-inline:auto;text-align:center}
+.sec>.wrap>h2+p,.sec>.wrap>.muted{max-width:720px;margin-inline:auto;text-align:center;color:var(--muted)}
+.sec>.wrap>h2+.acards,.sec>.wrap>h2+.branches,.sec>.wrap>h2+.steps{margin-top:1.6rem}
+
+/* مربعا الفروع */
+.branches{max-width:880px;margin-inline:auto}
+.branch{padding:0;border:1px solid var(--line);border-top:0;background:#fff;border-radius:var(--r);overflow:hidden;text-align:center;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.branch h3{margin:0 0 1rem;padding:1rem 1.2rem;background:linear-gradient(160deg,#0c0c0d,#25272a);font-size:1.05rem;line-height:1.5}
+.branch h3 a{color:#fff;text-decoration:none}
+.branch .facts{margin:0 1.4rem .6rem;text-align:start}
+.branch .facts div{display:grid;grid-template-columns:7.5rem 1fr;gap:.6rem;padding:.6rem 0;margin:0;border-bottom:1px solid var(--line);font-size:.93rem}
+.branch .facts div:last-child{border-bottom:0}
+.branch .facts dt{color:var(--muted)}
+.branch .facts dt::after{content:""}
+.branch .phone{margin:.4rem 0 .8rem;font-size:1.1rem;letter-spacing:.02em}
+.branch .cta{display:flex;justify-content:center;margin-bottom:.6rem}
+.branch .links{margin:0;padding:.7rem;background:var(--tint);border-top:1px solid var(--line);font-size:.88rem}
+@media (max-width:420px){.branch .facts div{grid-template-columns:1fr;gap:.1rem}}
