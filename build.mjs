@@ -65,14 +65,13 @@ const PAGES = [
 function navLinks(lang, activeKey) {
   const t = ui[lang].nav;
   const items = [
-    ['servicesIndex', '/services/', t.services],
     ['about', '/about/', t.about],
+    ['servicesIndex', '/services/', t.svcNav],
+    ['projects', '/projects/', t.projNav],
     ['articlesIndex', '/articles/', artUi[lang].nav],
-    ['damascus', '/damascus/', t.damascus],
-    ['uae', '/uae/', t.uae],
     ['contact', '/contact/', t.contact],
   ];
-  return items.map(([k, p, label]) => `<a href="${href(lang, p)}"${activeKey === k || (k === 'servicesIndex' && activeKey === 'svc') || (k === 'articlesIndex' && (activeKey === 'article' || activeKey === 'glossary')) ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('');
+  return items.map(([k, p, label]) => `<a href="${href(lang, p)}"${activeKey === k || (k === 'servicesIndex' && activeKey === 'svc') || (k === 'projects' && activeKey === 'project') || (k === 'about' && (activeKey === 'damascus' || activeKey === 'uae')) || (k === 'articlesIndex' && (activeKey === 'article' || activeKey === 'glossary')) ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('');
 }
 
 function header(lang, page) {
@@ -282,9 +281,9 @@ function guideVisuals(lang) {
   const note = lang === 'ar' ? 'رسوم توضيحية مبسّطة' : 'Simplified illustrations';
   return `<div class="gvis">${GUIDE_VIS.map(([f, c]) => `<figure><div class="gv-img"><img src="${asset('img/guide/' + f + '.svg')}" width="240" height="180" alt="${esc(c[lang])}" loading="lazy" decoding="async"></div><figcaption>${esc(c[lang])}</figcaption></figure>`).join('')}</div><p class="gv-note">${note}</p>`;
 }
-function homeAbout(lang) {
+function homeAbout(lang, noLink = false) {
   const t = ui[lang];
-  return `<section class="sec about" aria-labelledby="ab-h"><div class="wrap about-in"><div class="about-t"><h2 id="ab-h">${esc(t.homeAboutH)}</h2><p class="about-lead">${esc(t.aboutLead)}</p>${t.aboutP.map((x) => `<p>${esc(x)}</p>`).join('')}<p><a class="more" href="${href(lang, '/about/')}">${esc(t.moreAbout)}</a></p></div><div class="about-s"><dl class="about-facts">${t.aboutFacts.map(([n, l]) => `<div><dt>${esc(n)}</dt><dd>${esc(l)}</dd></div>`).join('')}</dl></div></div><div class="wrap"><ul class="about-pil">${t.aboutPillars.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('')}</ul></div></section>`;
+  return `<section class="sec about" aria-labelledby="ab-h"><div class="wrap about-in"><div class="about-t">${noLink ? '' : `<h2 id="ab-h">${esc(t.homeAboutH)}</h2>`}<p class="about-lead">${esc(t.aboutLead)}</p>${t.aboutP.map((x) => `<p>${esc(x)}</p>`).join('')}${noLink ? '' : `<p><a class="more" href="${href(lang, '/about/')}">${esc(t.moreAbout)}</a></p>`}</div><div class="about-s"><dl class="about-facts">${t.aboutFacts.map(([n, l]) => `<div><dt>${esc(n)}</dt><dd>${esc(l)}</dd></div>`).join('')}</dl></div></div><div class="wrap"><ul class="about-pil">${t.aboutPillars.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('')}</ul></div></section>`;
 }
 function projectsTeaser(lang) {
   const u = projectsPage[lang];
@@ -361,16 +360,13 @@ ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP, c.name)}`;
 function bodyBranch(lang, page) {
   const t = ui[lang], c = page.copy[lang], key = page.key === 'damascus' ? 'sy' : 'ae';
   const b = branches[key];
-  const msg = t.waMsg(pageWhat(lang, page));
   const svcList = services.map((s) => `<li><a href="${href(lang, `/services/${s.slug}/`)}">${esc(s[lang].name)}</a><p>${esc(s[lang].lead)}</p></li>`).join('');
   const mix = ['door', 'cast aluminum handrails', 'curtain wall design', 'glass handrail', 'showers', 'pergolas', 'sliding', 'glass majlis'];
-  const extra = `<div class="cta cta-hero"><a class="btn btn-line-d" href="tel:${b.tel}">${PHONE_ICON}<span dir="ltr">${b.phoneDisplay}</span></a></div>`;
-  return `${phero(lang, page, c, extra)}
-${branchSeo[page.key] ? `<section class="sec sec-tight"><div class="wrap narrow prose"><h2>${esc(branchSeo[page.key][lang].h)}</h2>${branchSeo[page.key][lang].ps.map((p) => `<p>${esc(p)}</p>`).join('')}</div></section>` : ''}
-${c.areaP ? `<section class="sec sec-tight"><div class="wrap narrow"><p class="area">${esc(c.areaP)}</p></div></section>` : ''}
-<section class="sec"><div class="wrap"><h2>${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p><ul class="svc-list">${svcList}</ul></div></section>
+  const seo = branchSeo[page.key] ? branchSeo[page.key][lang] : null;
+  return `${phero(lang, page, c)}
+<section class="sec"><div class="wrap two bpage"><div class="prose">${seo ? `<h2>${esc(seo.h)}</h2>${seo.ps.map((p) => `<p>${esc(p)}</p>`).join('')}` : ''}${c.areaP ? `<p class="area">${esc(c.areaP)}</p>` : ''}</div><div>${branchBlock(lang, key)}</div></div></section>
+<section class="sec sec-alt"><div class="wrap"><h2>${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p><ul class="svc-list svc-cards">${svcList}</ul></div></section>
 ${galleryBlock(lang, mix, { per: 1, limit: 8, heading: t.ourWork })}
-<section class="sec"><div class="wrap two"><div><h2>${esc(c.contactH)}</h2><p>${esc(c.contactP)}</p></div><div>${branchBlock(lang, key)}</div></div></section>
 ${faqBlock(lang, c.faqH, c.faq)}`;
 }
 
@@ -384,10 +380,12 @@ function bodyContact(lang) {
 
 function bodyAbout(lang) {
   const c = aboutPage[lang];
+  const drop = new Set(['فروعنا', 'Our branches']);
   return `${phero(lang, { key: 'about', path: '/about/' }, c)}
-<section class="sec"><div class="wrap narrow prose">${c.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map((p) => `<p>${esc(p)}</p>`).join('')}`).join('')}</div></section>
-<section class="sec sec-alt"><div class="wrap"><h2>${esc(ui[lang].nav.services)}</h2><p class="chips">${services.map((x) => `<a href="${href(lang, `/services/${x.slug}/`)}">${esc(x[lang].name)}</a>`).join('')}</p></div></section>
+${homeAbout(lang, true)}
+<section class="sec"><div class="wrap narrow prose">${c.sections.filter(([h]) => !drop.has(h)).map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map((p) => `<p>${esc(p)}</p>`).join('')}`).join('')}</div></section>
 ${branchesSection(lang)}
+<section class="sec sec-alt"><div class="wrap"><h2>${esc(ui[lang].nav.svcNav)}</h2><p class="chips">${services.map((x) => `<a href="${href(lang, `/services/${x.slug}/`)}">${esc(x[lang].name)}</a>`).join('')}</p></div></section>
 ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP)}`;
 }
 function branchesSection(lang) {

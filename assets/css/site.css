@@ -343,3 +343,13 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 .gv-note{text-align:center;color:var(--muted);font-size:.85rem;margin:.9rem 0 0}
 @media (max-width:719px){.gvis figure:last-child{grid-column:span 2}}
 @media (min-width:720px){.gvis{grid-template-columns:repeat(5,1fr);gap:1rem}}
+
+/* بطاقات الفروع بهوية الموقع */
+.branch{padding:1.5rem 1.6rem;border:1px solid var(--line);border-top:3px solid var(--k);background:linear-gradient(180deg,#fafaf8,#fff);border-radius:var(--r)}
+.branch h3{font-family:var(--hf);font-size:1.2rem;margin-bottom:.9rem}
+.branches{gap:1.4rem}
+.branch .phone{font-size:1.15rem;font-weight:600;margin:.4rem 0 .9rem}
+.bpage{align-items:start}
+.svc-cards{gap:1rem}
+.svc-cards li{padding:1.1rem 1.3rem;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+@media (min-width:800px){.branches{grid-template-columns:1fr 1fr;gap:1.6rem}}
