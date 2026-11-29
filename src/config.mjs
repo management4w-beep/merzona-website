@@ -29,8 +29,9 @@ export const branches = {
     phoneDisplay: '+963 939 919 670',
     country: 'SY',
     // معلومات ناقصة:
-    district: { ar: 'المزة', en: 'Mazzeh' },   // دمشق، المزة
-    streetAddress: { ar: '17 نيسان', en: '17th April' },  // كما يظهر في خرائط جوجل
+    district: null,
+    streetAddress: { ar: 'ساحة المواساة', en: 'Al Mawasat Square' },
+    addressFull: { ar: 'الجمهورية العربية السورية - دمشق، ساحة المواساة', en: 'Syrian Arab Republic - Damascus, Al Mawasat Square' },
     instagram: 'https://www.instagram.com/merzona.sy',
     hours: ['Sa-Th 10:00-16:00'],
     hoursText: { ar: 'من السبت إلى الخميس، من الساعة 10 صباحاً حتى 4 عصراً (الجمعة عطلة)', en: 'Saturday to Thursday, 10:00 am to 4:00 pm (closed Friday)' },
@@ -47,7 +48,8 @@ export const branches = {
     phoneDisplay: '+971 50 847 1158',
     country: 'AE',
     district: null,
-    streetAddress: { ar: 'SRTIP، الشارقة', en: 'SRTIP, Sharjah' },
+    streetAddress: { ar: 'SRTIP Block B', en: 'SRTIP Block B' },
+    addressFull: { ar: 'الإمارات العربية المتحدة - الشارقة، SRTIP Block B', en: 'United Arab Emirates - Sharjah, SRTIP Block B' },
     instagram: 'https://www.instagram.com/merzona.ae',
     hours: ['Su-Th 08:00-16:00'],
     hoursText: { ar: 'من الأحد إلى الخميس، من الساعة 8 صباحاً حتى 4 عصراً (الجمعة والسبت عطلة)', en: 'Sunday to Thursday, 8:00 am to 4:00 pm (closed Friday and Saturday)' },

@@ -288,7 +288,7 @@ export const articles = [
         ['3. حدّد النوع والتفاصيل', ['نوع الفتح، ولون الألمنيوم، ونوع الزجاج (مفرد، مزدوج، سيكوريت، لامينيت، مصنفر)، والإكسسوارات.']],
         ['4. اذكر المنطقة', ['دمشق أو ريف دمشق أو محافظة أخرى، لأن الموقع يؤثر على ترتيب التركيب والنقل.']],
         ['5. قارن العروض بذكاء', ['قارن النوع والمواصفات قبل السعر: نوع القطاع، ونوع الزجاج، والإكسسوارات، وما إذا كان التركيب مشمولاً، ومدة التنفيذ.']],
-        ['كيف تتواصل معنا؟', ['راسلنا على واتساب فرع دمشق وأرسل الصور والقياسات، أو زر فرعنا في المزة خلال الدوام من السبت إلى الخميس.']],
+        ['كيف تتواصل معنا؟', ['راسلنا على واتساب فرع دمشق وأرسل الصور والقياسات، أو زر فرعنا في ساحة المواساة خلال الدوام من السبت إلى الخميس.']],
       ],
       faq: [
         ['هل تخدمون خارج دمشق؟', 'نعم، نخدم دمشق وريفها وباقي المحافظات السورية.'],
@@ -305,7 +305,7 @@ export const articles = [
         ['2. Give approximate sizes', ['Width and height of each opening, the total railing length, or the facade area. Final sizes are normally confirmed before manufacturing.']],
         ['3. Specify type and details', ['Opening type, aluminum color, glass type (single, double, tempered, laminated, frosted) and fittings.']],
         ['4. Compare offers wisely', ['Compare the specification before the price: profile type, glass type, fittings, whether installation is included, and timing.']],
-        ['How to reach us', ['Message the Damascus branch on WhatsApp with photos and sizes, or visit our Mazzeh branch during working hours, Saturday to Thursday.']],
+        ['How to reach us', ['Message the Damascus branch on WhatsApp with photos and sizes, or visit our Damascus branch at Al Mawasat Square during working hours, Saturday to Thursday.']],
       ],
       faq: [
         ['Do you serve outside Damascus?', 'Yes, we serve Damascus, its countryside and the other Syrian governorates.'],
@@ -492,34 +492,34 @@ export const articles = [
     services: ['windows-doors', 'shower-cabins', 'glass-partitions'],
     ar: {
       title: 'ألمنيوم وزجاج للشقق في دمشق: شبابيك وكبائن شاور وقواطع',
-      desc: 'دليل لأصحاب الشقق في دمشق (المزة وغيرها): تبديل الشبابيك، كبائن الشاور، قواطع الزجاج، وكيف تجهّز الصور والقياسات لعرض سعر.',
+      desc: 'دليل لأصحاب الشقق في دمشق: تبديل الشبابيك، كبائن الشاور، قواطع الزجاج، وكيف تجهّز الصور والقياسات لعرض سعر.',
       h1: 'ألمنيوم وزجاج لشقق دمشق',
       lead: 'في الشقق تكون المساحة محدودة، فاختيار نظام الفتح والزجاج المناسب يصنع فرقاً في الإضاءة والعزل والاستفادة من المكان.',
       sections: [
         ['تبديل الشبابيك', ['السحّاب يوفّر مساحة في الغرف الصغيرة، والمفصلي يعطي إحكاماً أفضل. حدّد الأبعاد ونوع الزجاج وما إذا كنت تريد زجاجاً مزدوجاً لتقليل الضجيج والحرارة.']],
         ['كبائن الشاور', ['زجاج سيكوريت بإكسسوارات مقاومة للرطوبة. أرسل أبعاد منطقة الدش ونوع الباب المطلوب.']],
         ['قواطع الزجاج', ['تفصل الغرف مع إبقاء الضوء الطبيعي، وتناسب الصالونات والمكاتب الصغيرة.']],
-        ['كيف تطلب عرض سعر؟', ['صوّر المكان وأرسل القياسات التقريبية إلى واتساب فرع دمشق، أو زر فرعنا في المزة خلال الدوام من السبت إلى الخميس.']],
+        ['كيف تطلب عرض سعر؟', ['صوّر المكان وأرسل القياسات التقريبية إلى واتساب فرع دمشق، أو زر فرعنا في ساحة المواساة خلال الدوام من السبت إلى الخميس.']],
       ],
       faq: [
         ['هل يمكن تبديل الشبابيك فقط دون أعمال أخرى؟', 'نعم، يمكن طلب تبديل الشبابيك وحدها، ونحدد معك الأنسب بعد الصور والقياسات.'],
-        ['أين فرعكم في دمشق؟', 'في منطقة المزة، ويخدم دمشق وريفها.'],
+        ['أين فرعكم في دمشق؟', 'في ساحة المواساة بدمشق، ويخدم دمشق وريفها.'],
       ],
     },
     en: {
       title: 'Aluminum and Glass for Apartments in Damascus: Windows, Showers, Partitions',
-      desc: 'A guide for apartment owners in Damascus (Mazzeh and elsewhere): replacing windows, shower cabins, glass partitions, and how to prepare photos and sizes for a quote.',
+      desc: 'A guide for apartment owners in Damascus: replacing windows, shower cabins, glass partitions, and how to prepare photos and sizes for a quote.',
       h1: 'Aluminum and glass for Damascus apartments',
       lead: 'Apartments have limited space, so choosing the right opening system and glass makes a difference to light, insulation and use of the space.',
       sections: [
         ['Replacing windows', ['Sliding saves space in small rooms, while hinged gives a tighter seal. Define the sizes, glass type and whether you want double glazing to reduce noise and heat.']],
         ['Shower cabins', ['Tempered glass with moisture-resistant fittings. Send the shower area sizes and the door type you want.']],
         ['Glass partitions', ['They separate rooms while keeping natural light, and suit salons and small offices.']],
-        ['How to request a quote', ['Photograph the place and send approximate sizes to the Damascus branch on WhatsApp, or visit our Mazzeh branch during working hours, Saturday to Thursday.']],
+        ['How to request a quote', ['Photograph the place and send approximate sizes to the Damascus branch on WhatsApp, or visit our Damascus branch at Al Mawasat Square during working hours, Saturday to Thursday.']],
       ],
       faq: [
         ['Can I replace only the windows?', 'Yes, windows can be ordered on their own, and we confirm the best option after photos and sizes.'],
-        ['Where is your Damascus branch?', 'In Mazzeh, serving Damascus and its countryside.'],
+        ['Where is your Damascus branch?', 'At Al Mawasat Square in Damascus, serving Damascus and its countryside.'],
       ],
     },
   },
