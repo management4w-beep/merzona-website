@@ -247,9 +247,11 @@ function heroSlides() {
 function bodyHome(lang) {
   const t = ui[lang], c = pages.home[lang];
   return `<section class="hero hero-compact"><div class="hero-bg" aria-hidden="true">${heroSlides()}<i class="gl g1"></i><i class="gl g2"></i><i class="gl g3"></i></div><div class="wrap hero-in"><div class="hero-t"><h1>${esc(c.h1)}</h1><p class="lead">${esc(c.lead)}</p></div></div></section>
-${projectsTeaser(lang)}
+${homeAbout(lang)}
 <section class="sec sec-alt" aria-labelledby="svc-h"><div class="wrap"><h2 id="svc-h">${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p>${mosaic(lang)}</div></section>
-<section class="sec" aria-labelledby="ab-h"><div class="wrap two"><div><h2 id="ab-h">${esc(t.homeAboutH)}</h2><p>${esc(t.homeAboutP)}</p><p><a class="more" href="${href(lang, '/about/')}">${esc(t.moreAbout)}</a></p></div><div><h2>${esc(t.homeGuideH)}</h2><p>${esc(t.homeGuideP)}</p><p><a class="more" href="${href(lang, '/guide/')}">${esc(t.readGuide)}</a></p></div></div></section>
+${projectsTeaser(lang)}
+<section class="sec" aria-labelledby="gd-h"><div class="wrap narrow"><h2 id="gd-h">${esc(t.homeGuideH)}</h2><p>${esc(t.homeGuideP)}</p><p><a class="more" href="${href(lang, '/guide/')}">${esc(t.readGuide)}</a></p></div></section>
+
 
 ${articlesTeaser(lang)}
 <section class="sec" aria-labelledby="br-h"><div class="wrap"><h2 id="br-h">${esc(c.branchesH)}</h2><div class="branches">${branchBlock(lang, 'sy')}${branchBlock(lang, 'ae')}</div></div></section>
@@ -268,6 +270,10 @@ function projectCard(lang, p) {
   const det = projectDetails[p.id];
   const link = det ? `href="${href(lang, `/projects/${det.slug}/`)}"` : `href="${IG_REEL(p.id)}" target="_blank" rel="noopener"`;
   return `<a class="pcard${COVERED.has(p.id) ? ' pcov' : ''}" ${link}><img src="${asset(`img/projects/${p.id}.webp`)}" width="408" height="545" alt="${esc(p[lang])}" loading="lazy">${COVERED.has(p.id) ? `<span class="pcv" aria-hidden="true"><img src="${asset('img/logo-mark.webp')}" width="64" height="64" alt="" loading="lazy"><b>Merzona</b><em>${esc(p[lang])}</em></span>` : ''}<span class="pt">${esc(p[lang])}</span><span class="pw">${esc(u.watch)}</span></a>`;
+}
+function homeAbout(lang) {
+  const t = ui[lang];
+  return `<section class="sec about" aria-labelledby="ab-h"><div class="wrap about-in"><div class="about-t"><h2 id="ab-h">${esc(t.homeAboutH)}</h2><p class="about-lead">${esc(t.aboutLead)}</p>${t.aboutP.map((x) => `<p>${esc(x)}</p>`).join('')}<p><a class="more" href="${href(lang, '/about/')}">${esc(t.moreAbout)}</a></p></div><div class="about-s"><dl class="about-facts">${t.aboutFacts.map(([n, l]) => `<div><dt>${esc(n)}</dt><dd>${esc(l)}</dd></div>`).join('')}</dl></div></div><div class="wrap"><ul class="about-pil">${t.aboutPillars.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('')}</ul></div></section>`;
 }
 function projectsTeaser(lang) {
   const u = projectsPage[lang];

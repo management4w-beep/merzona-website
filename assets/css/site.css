@@ -59,9 +59,10 @@ ul,ol{margin:0;padding:0}
 .btn .ic{flex:none}
 .btn-wa{background:var(--b);color:var(--k)}
 .btn-wa:hover{background:var(--b2);border-color:var(--b2)}
-.btn-line{border-color:var(--k);color:var(--k);background:transparent}
+.btn-line,.btn-line-d{border:0;min-height:42px;padding:.3rem 1.15rem;font-size:.92rem;font-weight:600;border-radius:999px}
+.btn-line{color:var(--k);background:var(--b2)}
 .btn-line:hover{background:var(--k);color:var(--w)}
-.btn-line-d{border-color:var(--w);color:var(--w);background:transparent}
+.btn-line-d{color:var(--w);background:rgba(255,255,255,.16)}
 .btn-line-d:hover{background:var(--w);color:var(--k)}
 .cta{display:flex;flex-wrap:wrap;gap:.7rem}
 
@@ -295,3 +296,21 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 .pfacts dd{margin:0}
 .pimg{width:100%;max-width:340px;height:auto;display:block;border-radius:var(--r);filter:grayscale(.55) contrast(1.03) brightness(.99)}
 @media(max-width:640px){.pfacts{grid-template-columns:1fr;gap:.15rem}.pfacts dd{margin-bottom:.7rem}}
+
+/* من نحن في الرئيسية: لوحة سوداء بزجاج فضي */
+.about{background:var(--k);color:var(--w);position:relative;overflow:hidden}
+.about::before{content:"";position:absolute;inset-block:-20% -20%;inset-inline-end:-6%;width:46%;background:linear-gradient(115deg,rgba(180,184,189,.16),rgba(180,184,189,.03) 60%);transform:skewX(-12deg);border-inline:1px solid rgba(180,184,189,.35)}
+.about h2,.about h3{color:var(--w)}
+.about-in{position:relative;display:grid;gap:2.4rem}
+.about-lead{font-family:var(--hf);font-size:clamp(1.25rem,2.6vw,1.7rem);line-height:1.7;color:var(--b2)}
+.about-t p{max-width:62ch}
+.about .more{color:var(--w);text-decoration-color:var(--b)}
+.about-facts{margin:0;display:grid}
+.about-facts>div{padding:1.1rem 0;border-top:1px solid rgba(180,184,189,.4)}
+.about-facts>div:last-child{border-bottom:1px solid rgba(180,184,189,.4)}
+.about-facts dt{font-family:var(--hf);font-size:1.9rem;font-weight:700;color:var(--w);line-height:1.3}
+.about-facts dd{margin:0;color:var(--b2)}
+.about-pil{list-style:none;display:grid;gap:1px;margin:2.6rem 0 0;background:rgba(180,184,189,.35);border:1px solid rgba(180,184,189,.35);position:relative}
+.about-pil li{background:var(--k);padding:1.3rem 1.4rem}
+.about-pil p{margin:0;color:var(--b2)}
+@media (min-width:800px){.about-in{grid-template-columns:1.5fr 1fr;gap:4rem;align-items:center}.about-pil{grid-template-columns:repeat(3,1fr)}}
