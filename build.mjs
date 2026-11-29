@@ -249,7 +249,7 @@ function bodyHome(lang) {
 ${homeAbout(lang)}
 <section class="sec sec-alt" aria-labelledby="svc-h"><div class="wrap"><h2 id="svc-h">${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p>${mosaic(lang, 5)}<p class="more-c"><a href="${href(lang, '/services/')}">${esc(t.moreBtn)}</a></p></div></section>
 ${projectsTeaser(lang)}
-<section class="sec" aria-labelledby="gd-h"><div class="wrap"><div class="guide-c"><h2 id="gd-h">${esc(t.homeGuideH)}</h2><p>${esc(t.homeGuideP)}</p></div>${guideVisuals(lang)}<p class="more-c"><a href="${href(lang, '/guide/')}">${esc(t.readGuide)}</a></p></div></section>
+<section class="sec" aria-labelledby="gd-h"><div class="wrap"><div class="guide-c"><h2 id="gd-h">${esc(t.homeGuideH)}</h2><p>${esc(t.homeGuideP)}</p></div><p class="more-c"><a href="${href(lang, '/guide/')}">${esc(t.readGuide)}</a></p></div></section>
 
 
 ${articlesTeaser(lang)}
