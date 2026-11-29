@@ -161,7 +161,7 @@ function branchBlock(lang, key) {
   const wa = waLink(b, t.waMsgGeneral);
   const rows = [];
   const dist = b.district ? b.district[lang] : null;
-  if (b.addressFull) rows.push([t.addressLabel, b.addressFull[lang]]);
+  if (b.addressFull) rows.push([t.addressLabel, sa(b, lang)]);
   rows.push([t.areasLabel, areas]);
   if (b.hoursText) rows.push([lang === 'ar' ? 'ساعات الدوام' : 'Hours', b.hoursText[lang]]);
   else if (b.hours) rows.push([lang === 'ar' ? 'ساعات الدوام' : 'Hours', b.hours.join(' | ')]);

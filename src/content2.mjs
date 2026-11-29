@@ -104,7 +104,7 @@ export const aboutPage = {
     lead: 'A contracting company specialized in aluminum and glass works, serving clients from two branches: Syrian Arab Republic - Damascus, and United Arab Emirates - Sharjah.',
     sections: [
       ['What we do', ['We carry out aluminum and glass works for homes, villas, shops, offices and buildings: aluminum windows and doors, sliding and folding systems, curtain wall glass facades, cast aluminum and glass railings, shower cabins, pergolas and shades, glass majlis, domes, stained glass and mirrors.', 'We provide this work from design and supply through to installation.']],
-      ['Our branches', ['The Damascus branch is at Al Mawasat Square and serves Damascus, its countryside and the other Syrian governorates.', 'The United Arab Emirates - United Arab Emirates - Sharjah branch serves Dubai and all of the UAE.']],
+      ['Our branches', ['The Damascus branch is at Al Mawasat Square and serves Damascus, its countryside and the other Syrian governorates.', 'The United Arab Emirates - Sharjah branch serves Dubai and all of the UAE.']],
       ['How we work', ['You message us on WhatsApp with a photo of the place, approximate sizes and the type of work. We send you a quote, and once agreed we start the work.', 'The clearer the details, the more accurate the quote. Every service page lists what is worth deciding before you order.']],
     ],
   },
