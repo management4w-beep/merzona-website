@@ -279,7 +279,7 @@ const GUIDE_VIS = [
 ];
 function guideVisuals(lang) {
   const note = lang === 'ar' ? 'صور ثلاثية الأبعاد توضيحية' : 'Illustrative 3D renders';
-  return `<div class="gvis">${GUIDE_VIS.map(([f, c]) => `<figure><div class="gv-img"><img src="${asset('img/guide/' + f + '.webp')}" width="720" height="540" alt="${esc(c[lang])}" loading="lazy" decoding="async"></div><figcaption>${esc(c[lang])}</figcaption></figure>`).join('')}</div><p class="gv-note">${note}</p>`;
+  return `<div class="gvis">${GUIDE_VIS.map(([f, c]) => `<figure><div class="gv-img"><img src="${asset('img/guide/' + f + '-v2.webp')}" width="720" height="540" alt="${esc(c[lang])}" loading="lazy" decoding="async"></div><figcaption>${esc(c[lang])}</figcaption></figure>`).join('')}</div><p class="gv-note">${note}</p>`;
 }
 function homeAbout(lang, noLink = false) {
   const t = ui[lang];
