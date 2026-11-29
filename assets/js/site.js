@@ -35,3 +35,24 @@
     btns.forEach(function (b, i) { b.addEventListener('click', function () { open(btns, i); }); });
   });
 })();
+
+/* تفاعل خفيف: ظهور ناعم + شريط تقدّم (لا مكتبات، يحترم تقليل الحركة) */
+(function () {
+  try {
+    var d = document, r = d.documentElement;
+    var bar = d.createElement('div'); bar.className = 'prog'; bar.setAttribute('aria-hidden', 'true'); d.body.appendChild(bar);
+    var tick = false;
+    function upd() { var h = r.scrollHeight - r.clientHeight; bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, (window.pageYOffset || r.scrollTop) / h) : 0) + ')'; tick = false; }
+    window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true });
+    upd();
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+    var els = d.querySelectorAll('main .sec>.wrap>h2, main .sec .acard, main .sec .tile, main .sec .pcard, main .branch, main .gvis figure, main .steps li, main .about-in>*');
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    els.forEach(function (el, i) {
+      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      el.classList.add('rv'); el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el);
+    });
+  } catch (e) {}
+})();

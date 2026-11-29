@@ -412,3 +412,17 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 .branch .cta{display:flex;justify-content:center;margin-bottom:.6rem}
 .branch .links{margin:0;padding:.7rem;background:var(--tint);border-top:1px solid var(--line);font-size:.88rem}
 @media (max-width:420px){.branch .facts div{grid-template-columns:1fr;gap:.1rem}}
+
+/* تفاعل */
+.prog{position:fixed;top:0;inset-inline:0;height:3px;background:linear-gradient(90deg,#b4b8bd,#fff);transform:scaleX(0);transform-origin:right;z-index:60;pointer-events:none}
+html[lang=en] .prog{transform-origin:left}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.acard,.tile,.pcard,.branch{transition:transform .35s ease,box-shadow .35s ease}
+@media (hover:hover){.acard:hover,.pcard:hover,.branch:hover{transform:translateY(-4px);box-shadow:0 10px 26px rgba(0,0,0,.12)}
+.tile:hover{transform:scale(1.015)}
+.tile-bg img,.ac-img img,.pcard img{transition:transform .6s ease}
+.tile:hover .tile-bg img,.acard:hover .ac-img img{transform:scale(1.05)}}
+.btn{transition:transform .2s ease,background-color .2s ease}
+@media (hover:hover){.btn:hover{transform:translateY(-2px)}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.acard,.tile,.pcard,.branch,.btn{transition:none}.prog{display:none}}
