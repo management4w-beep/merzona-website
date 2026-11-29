@@ -275,6 +275,7 @@ const GUIDE_VIS = [
   ['sliding-system', { ar: 'نظام ألمنيوم سحّاب', en: 'Aluminum sliding system' }],
   ['double-glazed-edge', { ar: 'زجاج مزدوج عازل', en: 'Double-glazed insulating glass' }],
   ['tempered-glass-edge', { ar: 'زجاج سيكوريت', en: 'Tempered glass' }],
+  ['curtain-wall-frame', { ar: 'مقطع واجهة زجاجية مع زجاج مزدوج', en: 'Glass facade section with double glazing' }],
   ['double-glazed-corner', { ar: 'زاوية زجاج مزدوج بالسبيسر', en: 'Double-glazed corner with spacer' }],
 ];
 function guideVisuals(lang) {

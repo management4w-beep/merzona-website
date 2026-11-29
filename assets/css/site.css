@@ -368,3 +368,6 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 
 .gv-img{aspect-ratio:1/1;background:var(--tint)}
 .gv-img img{mix-blend-mode:normal;width:100%;height:100%;object-fit:cover}
+
+@media (min-width:720px){.gvis{grid-template-columns:repeat(3,1fr);gap:1.2rem}}
+@media (max-width:719px){.gvis figure:last-child{grid-column:auto}}
