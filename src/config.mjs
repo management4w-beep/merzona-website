@@ -32,6 +32,7 @@ export const branches = {
     district: null,
     streetAddress: { ar: 'ساحة المواساة', en: 'Al Mawasat Square' },
     addressFull: { ar: 'الجمهورية العربية السورية - دمشق، ساحة المواساة', en: 'Syrian Arab Republic - Damascus, Al Mawasat Square' },
+    workshop: { ar: 'ريف دمشق - الكسوة (قيد الإنشاء)', en: 'Damascus Countryside - Al Kiswah (under construction)' },
     instagram: 'https://www.instagram.com/merzona.sy',
     hours: ['Sa-Th 10:00-16:00'],
     hoursText: { ar: 'من السبت إلى الخميس، من الساعة 10 صباحاً حتى 4 عصراً (الجمعة عطلة)', en: 'Saturday to Thursday, 10:00 am to 4:00 pm (closed Friday)' },
