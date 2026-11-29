@@ -8,7 +8,7 @@ export const services = [
     ar: {
       name: 'شبابيك وأبواب ألمنيوم',
       title: 'شبابيك وأبواب ألمنيوم في دمشق ودبي | ميرزونا',
-      desc: 'تصميم وتوريد وتركيب شبابيك وأبواب الألمنيوم للبيوت والمكاتب والمحال في دمشق ودبي والشارقة. اطلب عرض سعر عبر واتساب.',
+      desc: 'تصميم وتوريد وتركيب شبابيك وأبواب الألمنيوم للبيوت والمكاتب والمحال في سوريا والإمارات. اطلب عرض سعر عبر واتساب.',
       lead: 'شبابيك وأبواب ألمنيوم للمداخل والغرف الداخلية والمحال، بتصاميم وقياسات تُحدَّد حسب مشروعك. نتولى التصميم والتوريد والتركيب.',
       features: [
         'أبواب ألمنيوم للمداخل والأبواب الداخلية بتصاميم متنوعة', // [كتالوج]
@@ -21,7 +21,7 @@ export const services = [
     en: {
       name: 'Aluminum windows & doors',
       title: 'Aluminum Windows & Doors in Damascus & UAE | Merzona',
-      desc: 'Design, supply and installation of aluminum windows and doors for homes, offices and shops in Damascus, Dubai and Sharjah. Request a quote on WhatsApp.',
+      desc: 'Design, supply and installation of aluminum windows and doors for homes, offices and shops in Syria and the UAE. Request a quote on WhatsApp.',
       lead: 'Aluminum windows and doors for entrances, interior rooms and shops, sized and styled for your project. We handle design, supply and installation.',
       features: [
         'Aluminum entrance and interior doors in a range of designs',
@@ -38,7 +38,7 @@ export const services = [
     ar: {
       name: 'درابزين وأدراج زجاجية',
       title: 'درابزين وأدراج زجاجية | دمشق ودبي | ميرزونا',
-      desc: 'درابزين ألمنيوم صب بتصاميم كلاسيكية وحديثة ودرابزين زجاج للأدراج والبلكونات. توريد وتركيب في دمشق ودبي والشارقة.',
+      desc: 'درابزين ألمنيوم صب بتصاميم كلاسيكية وحديثة ودرابزين زجاج للأدراج والبلكونات. توريد وتركيب في سوريا والإمارات.',
       lead: 'درابزين للأدراج والبلكونات والتراسات: ألمنيوم مصبوب بتصاميم كلاسيكية وحديثة، أو زجاج بتثبيت أرضي أو جانبي.',
       features: [
         'تصاميم كلاسيكية وحديثة من الألمنيوم المصبوب', // [كتالوج]
@@ -51,7 +51,7 @@ export const services = [
     en: {
       name: 'Glass railings & staircases',
       title: 'Glass Railings & Staircases | Damascus & UAE | Merzona',
-      desc: 'Cast aluminum railings in classic and modern designs, plus glass railings for stairs and balconies. Supply and installation in Damascus, Dubai and Sharjah.',
+      desc: 'Cast aluminum railings in classic and modern designs, plus glass railings for stairs and balconies. Supply and installation in Syria and the UAE.',
       lead: 'Railings for stairs, balconies and terraces: cast aluminum in classic and modern designs, or glass with floor or side fixing.',
       features: [
         'Classic and modern cast aluminum designs',
@@ -68,7 +68,7 @@ export const services = [
     ar: {
       name: 'أبواب ونوافذ سحّاب',
       title: 'أبواب ونوافذ ألمنيوم سحّاب | ميرزونا',
-      desc: 'أنظمة سحّاب ألمنيوم عازلة للحرارة والصوت لأبواب ونوافذ البيوت والمحال. توريد وتركيب في دمشق ودبي والشارقة.',
+      desc: 'أنظمة سحّاب ألمنيوم عازلة للحرارة والصوت لأبواب ونوافذ البيوت والمحال. توريد وتركيب في سوريا والإمارات.',
       lead: 'أنظمة سحّاب ألمنيوم عازلة للحرارة والصوت، تفتح بالانزلاق فلا تحتاج مساحة للتأرجح.', // [كتالوج] + وصف عام
       features: [
         'أبواب سحّاب لمداخل الشرفات والحدائق',
@@ -81,7 +81,7 @@ export const services = [
     en: {
       name: 'Sliding doors & windows',
       title: 'Aluminum Sliding Doors & Windows | Merzona',
-      desc: 'Aluminum sliding systems with thermal and sound insulation for home and shop doors and windows. Supply and installation in Damascus, Dubai and Sharjah.',
+      desc: 'Aluminum sliding systems with thermal and sound insulation for home and shop doors and windows. Supply and installation in Syria and the UAE.',
       lead: 'Aluminum sliding systems with thermal and sound insulation. They open by sliding, so they need no swing space.',
       features: [
         'Sliding doors for balcony and garden entrances',
@@ -128,7 +128,7 @@ export const services = [
     ar: {
       name: 'كبائن شاور زجاج',
       title: 'كبائن شاور زجاج سيكوريت | دمشق ودبي | ميرزونا',
-      desc: 'كبائن شاور من الزجاج السيكوريت بإكسسوارات ستانلس وأسود وذهبي. تصميم وتركيب في دمشق ودبي والشارقة.',
+      desc: 'كبائن شاور من الزجاج السيكوريت بإكسسوارات ستانلس وأسود وذهبي. تصميم وتركيب في سوريا والإمارات.',
       lead: 'كبائن شاور من الزجاج السيكوريت، بإكسسوارات ستانلس أو أسود أو ذهبي لتناسب ديكور الحمام.', // [كتالوج]
       features: [
         'زجاج سيكوريت', // [كتالوج]
@@ -141,7 +141,7 @@ export const services = [
     en: {
       name: 'Glass shower cabins',
       title: 'Tempered Glass Shower Cabins | Damascus & UAE | Merzona',
-      desc: 'Shower cabins in tempered glass with stainless, black or gold fittings. Design and installation in Damascus, Dubai and Sharjah.',
+      desc: 'Shower cabins in tempered glass with stainless, black or gold fittings. Design and installation in Syria and the UAE.',
       lead: 'Shower cabins in tempered glass, with stainless, black or gold fittings to match your bathroom.',
       features: [
         'Tempered glass',
@@ -158,7 +158,7 @@ export const services = [
     ar: {
       name: 'بيرغولا ومظلات ألمنيوم',
       title: 'بيرغولا (برغولا) ومظلات ألمنيوم | ميرزونا',
-      desc: 'بيرغولا ومظلات ألمنيوم للحدائق والأسطح ومواقف السيارات بإنارة مدمجة. تنفيذ في دمشق ودبي والشارقة.',
+      desc: 'بيرغولا ومظلات ألمنيوم للحدائق والأسطح ومواقف السيارات بإنارة مدمجة. تنفيذ في سوريا والإمارات.',
       lead: 'بيرغولا (برغولا) ألمنيوم للحدائق والأسطح ومواقف السيارات، مع إمكانية الإنارة المدمجة.', // [كتالوج]
       features: [
         'بيرغولا ألمنيوم للحدائق والأسطح', // [كتالوج]
@@ -171,7 +171,7 @@ export const services = [
     en: {
       name: 'Aluminum pergolas & shades',
       title: 'Aluminum Pergolas & Shades | Damascus & UAE | Merzona',
-      desc: 'Aluminum pergolas and shades for gardens, rooftops and car parks, with built-in lighting. Built in Damascus, Dubai and Sharjah.',
+      desc: 'Aluminum pergolas and shades for gardens, rooftops and car parks, with built-in lighting. Built in Syria and the UAE.',
       lead: 'Aluminum pergolas for gardens, rooftops and car parks, with optional built-in lighting.',
       features: [
         'Aluminum pergolas for gardens and rooftops',
@@ -201,7 +201,7 @@ export const services = [
     en: {
       name: 'Glass majlis',
       title: 'Glass Majlis & Outdoor Glass Rooms | Merzona',
-      desc: 'Design and build of glass majlis and outdoor glass rooms with open views. Request a quote on WhatsApp from the Damascus or Sharjah branch.',
+      desc: 'Design and build of glass majlis and outdoor glass rooms with open views. Request a quote on WhatsApp from the Damascus branch or the United Arab Emirates - United Arab Emirates - Sharjah branch.',
       lead: 'Outdoor glass majlis and rooms with an open view of the garden or landscape.',
       features: [
         'Outdoor glass majlis and rooms',
@@ -230,7 +230,7 @@ export const services = [
     en: {
       name: 'Domes',
       title: 'Aluminum & Glass Domes | Merzona',
-      desc: 'Domes with aluminum frames and glass that add architectural character and natural light. Request a quote from the Damascus or Sharjah branch.',
+      desc: 'Domes with aluminum frames and glass that add architectural character and natural light. Request a quote from the Damascus branch or the United Arab Emirates - United Arab Emirates - Sharjah branch.',
       lead: 'Domes that add architectural character and natural light to a building.',
       features: [
         'Domes with aluminum frames and glass',
@@ -246,7 +246,7 @@ export const services = [
     ar: {
       name: 'زجاج معشّق',
       title: 'زجاج معشّق ملوّن للنوافذ والأقواس | ميرزونا',
-      desc: 'زجاج معشّق ملوّن للنوافذ والأقواس والأبواب. تصميم وتنفيذ في دمشق ودبي والشارقة. اطلب عرض سعر عبر واتساب.',
+      desc: 'زجاج معشّق ملوّن للنوافذ والأقواس والأبواب. تصميم وتنفيذ في سوريا والإمارات. اطلب عرض سعر عبر واتساب.',
       lead: 'زجاج معشّق ملوّن للنوافذ والأقواس، بتصاميم تُختار مع العميل.', // [كتالوج] + وصف
       features: [
         'زجاج معشّق ملوّن', // [كتالوج]
@@ -258,7 +258,7 @@ export const services = [
     en: {
       name: 'Stained glass',
       title: 'Stained Glass for Windows & Arches | Merzona',
-      desc: 'Colored stained glass for windows, arches and doors. Design and execution in Damascus, Dubai and Sharjah. Request a quote on WhatsApp.',
+      desc: 'Colored stained glass for windows, arches and doors. Design and execution in Syria and the UAE. Request a quote on WhatsApp.',
       lead: 'Colored stained glass for windows and arches, in designs chosen with the client.',
       features: [
         'Colored stained glass',
@@ -287,7 +287,7 @@ export const services = [
     en: {
       name: 'Bathroom & decor mirrors',
       title: 'Custom Mirrors, Made to Size | Merzona',
-      desc: 'Mirrors made to your size and shape for bathrooms, living rooms and shops, with installation. Request a quote from the Damascus or Sharjah branch.',
+      desc: 'Mirrors made to your size and shape for bathrooms, living rooms and shops, with installation. Request a quote from the Damascus branch or the United Arab Emirates - United Arab Emirates - Sharjah branch.',
       lead: 'Modern bathroom mirrors in many models: round, oval, arched and LED-lit, made to your size and shape, with installation.',
       features: [
         'Models: round, oval, arched, LED-lit',
@@ -304,7 +304,7 @@ export const services = [
     ar: {
       name: 'أبواب ونوافذ فولدينغ',
       title: 'أبواب ونوافذ ألمنيوم فولدينغ (قابلة للطي) | ميرزونا',
-      desc: 'أنظمة فولدينغ ألمنيوم قابلة للطي لفتح الواجهة بالكامل. توريد وتركيب في دمشق ودبي والشارقة. اطلب عرض سعر.',
+      desc: 'أنظمة فولدينغ ألمنيوم قابلة للطي لفتح الواجهة بالكامل. توريد وتركيب في سوريا والإمارات. اطلب عرض سعر.',
       lead: 'أنظمة فولدينغ تُطوى على جانب الفتحة لتفتح المساحة بالكامل.',
       features: [
         'أبواب ونوافذ ألمنيوم قابلة للطي',
@@ -316,7 +316,7 @@ export const services = [
     en: {
       name: 'Folding doors & windows',
       title: 'Aluminum Folding Doors & Windows | Merzona',
-      desc: 'Aluminum folding systems that open the whole frontage. Supply and installation in Damascus, Dubai and Sharjah. Request a quote.',
+      desc: 'Aluminum folding systems that open the whole frontage. Supply and installation in Syria and the UAE. Request a quote.',
       lead: 'Folding systems that stack to one side of the opening and open the whole space.',
       features: [
         'Foldable aluminum doors and windows',
@@ -332,13 +332,13 @@ export const ui = {
   ar: {
     dir: 'rtl', lang: 'ar', langName: 'العربية', otherName: 'English',
     skip: 'تخطّ إلى المحتوى',
-    nav: { services: 'الخدمات', damascus: 'فرع دمشق', uae: 'فرع الشارقة', contact: 'تواصل معنا' },
+    nav: { services: 'الخدمات', damascus: 'فرع دمشق', uae: 'فرع الإمارات العربية المتحدة - الشارقة', contact: 'تواصل معنا' },
     menu: 'القائمة',
     whatsapp: 'واتساب',
     waSy: 'واتساب فرع دمشق',
-    waAe: 'واتساب فرع الشارقة',
+    waAe: 'واتساب فرع الإمارات العربية المتحدة - الشارقة',
     callSy: 'اتصل بفرع دمشق',
-    callAe: 'اتصل بفرع الشارقة',
+    callAe: 'اتصل بفرع الإمارات العربية المتحدة - الشارقة',
     requestQuote: 'اطلب عرض سعر',
     allServices: 'كل الخدمات',
     ourWork: 'تصاميم ونماذج',
@@ -348,16 +348,16 @@ export const ui = {
     related: 'خدمات أخرى',
     breadcrumbHome: 'الرئيسية',
     branchSy: 'فرع دمشق، سوريا',
-    branchAe: 'فرع الشارقة (ويخدم دبي أيضاً)',
+    branchAe: 'فرع الإمارات العربية المتحدة - الشارقة (ويخدم دبي أيضاً)',
     email: 'البريد الإلكتروني',
     phone: 'الهاتف وواتساب',
-    footerBlurb: 'شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج في دمشق ودبي والشارقة.',
+    footerBlurb: 'شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج في سوريا والإمارات.',
     rights: 'جميع الحقوق محفوظة',
     waMsg: (what) => `مرحباً ميرزونا، أرغب بالاستفسار عن ${what}.`,
     waMsgGeneral: 'مرحباً ميرزونا، أرغب بالاستفسار عن خدماتكم.',
     faqSvc: (n) => [
       ['ما المعلومات التي أحتاجها لطلب عرض سعر؟', `أرسل لنا عبر واتساب صورة للمكان وقياسات الفتحات التقريبية ونوع العمل المطلوب (${n})، وسنرد عليك بالتفاصيل.`],
-      ['هل تعملون في دمشق والإمارات؟', 'نعم، لدينا فرع في دمشق وفرع في الشارقة يخدم دبي والإمارات كلها. اختر الفرع الأقرب إليك من أزرار واتساب في هذه الصفحة.'],
+      ['هل تعملون في دمشق والإمارات؟', 'نعم، لدينا فرع في دمشق وفرع في الإمارات العربية المتحدة - الشارقة يخدم دبي والإمارات كلها. اختر الفرع الأقرب إليك من أزرار واتساب في هذه الصفحة.'],
     ],
     galleryNote: 'اضغط على أي صورة لتكبيرها',
     galleryEmpty: 'صور هذه الخدمة قريباً. أرسل لنا طلبك عبر واتساب لنرسل لك نماذج من أعمالنا.',
@@ -365,13 +365,13 @@ export const ui = {
   en: {
     dir: 'ltr', lang: 'en', langName: 'English', otherName: 'العربية',
     skip: 'Skip to content',
-    nav: { services: 'Services', damascus: 'Damascus branch', uae: 'Sharjah branch', contact: 'Contact' },
+    nav: { services: 'Services', damascus: 'Damascus branch', uae: 'United Arab Emirates - Sharjah branch', contact: 'Contact' },
     menu: 'Menu',
     whatsapp: 'WhatsApp',
     waSy: 'WhatsApp Damascus',
     waAe: 'WhatsApp UAE',
     callSy: 'Call Damascus branch',
-    callAe: 'Call Sharjah branch',
+    callAe: 'Call United Arab Emirates - United Arab Emirates - Sharjah branch',
     requestQuote: 'Request a quote',
     allServices: 'All services',
     ourWork: 'Designs and examples',
@@ -381,16 +381,16 @@ export const ui = {
     related: 'More services',
     breadcrumbHome: 'Home',
     branchSy: 'Damascus branch, Syria',
-    branchAe: 'Sharjah branch (also serving Dubai)',
+    branchAe: 'United Arab Emirates - Sharjah branch (also serving Dubai)',
     email: 'Email',
     phone: 'Phone and WhatsApp',
-    footerBlurb: 'A contracting company specialized in aluminum and glass works in Damascus, Dubai and Sharjah.',
+    footerBlurb: 'A contracting company specialized in aluminum and glass works in Syria and the UAE.',
     rights: 'All rights reserved',
     waMsg: (what) => `Hello Merzona, I would like to ask about ${what}.`,
     waMsgGeneral: 'Hello Merzona, I would like to ask about your services.',
     faqSvc: (n) => [
       ['What do I need to send to get a quote?', `Send us a photo of the place, approximate opening sizes and the type of work you need (${n}) on WhatsApp, and we will reply with details.`],
-      ['Do you work in both Damascus and the UAE?', 'Yes. We have a branch in Damascus and a branch in Sharjah serving Dubai and the whole UAE. Choose the closer one with the WhatsApp buttons on this page.'],
+      ['Do you work in both Damascus and the UAE?', 'Yes. We have a branch in Damascus and a branch in Sharjah, United Arab Emirates, United Arab Emirates serving Dubai and the whole UAE. Choose the closer one with the WhatsApp buttons on this page.'],
     ],
     galleryNote: 'Tap any photo to enlarge it',
     galleryEmpty: 'Photos for this service are coming soon. Message us on WhatsApp and we will send examples of our work.',
@@ -414,10 +414,10 @@ export const pages = {
         ['نتفق وننفّذ', 'بعد الاتفاق نبدأ التنفيذ.'],
       ],
       ctaH: 'عندك مشروع؟ أرسل لنا التفاصيل',
-      ctaP: 'اختر فرع دمشق أو فرع الشارقة وراسلنا على واتساب.',
+      ctaP: 'اختر فرع دمشق أو فرع الإمارات العربية المتحدة - الشارقة وراسلنا على واتساب.',
     },
     en: {
-      title: 'Merzona | Aluminum & Glass in Damascus, Dubai & Sharjah',
+      title: 'Merzona | Aluminum & Glass in Syria & the UAE',
       desc: 'Contracting company specialized in aluminum and glass: windows, doors, glass facades, railings, shower cabins and pergolas. Branches in Damascus and the UAE.',
       h1: 'Your partner in designing and building aluminum and glass facades (securit glass facades) and their accessories in Syria and the UAE',
       lead: 'Merzona is a contracting company specialized in aluminum and glass: windows and doors, glass facades, railings, shower cabins, pergolas and more. Design, supply and installation, with a branch in Damascus and a branch in the UAE.',
@@ -431,7 +431,7 @@ export const pages = {
         ['Agree and build', 'Once agreed, we start the work.'],
       ],
       ctaH: 'Have a project? Send us the details',
-      ctaP: 'Choose the Damascus or Sharjah branch and message us on WhatsApp.',
+      ctaP: 'Choose the Damascus branch or the United Arab Emirates - United Arab Emirates - Sharjah branch and message us on WhatsApp.',
     },
   },
   servicesIndex: {
@@ -467,7 +467,7 @@ export const pages = {
         ['كيف أحصل على عرض سعر في دمشق؟', 'أرسل لنا عبر واتساب صورة للمكان والقياسات التقريبية ونوع العمل، ونرسل لك عرض السعر.'],
         ['ما هي ساعات دوام فرع دمشق؟', 'من السبت إلى الخميس، من الساعة 10 صباحاً حتى 4 عصراً، والجمعة عطلة.'],
         ['ما رقم واتساب فرع دمشق؟', 'رقم فرع دمشق على واتساب والهاتف هو +963 939 919 670.'],
-        ['هل لديكم فرع في الإمارات أيضاً؟', 'نعم، لدينا فرع في الشارقة يخدم دبي والإمارات كلها، ويمكنك التواصل معه على +971 50 847 1158.'],
+        ['هل لديكم فرع في الإمارات أيضاً؟', 'نعم، لدينا فرع في الإمارات العربية المتحدة - الشارقة يخدم دبي والإمارات كلها، ويمكنك التواصل معه على +971 50 847 1158.'],
       ],
     },
     en: {
@@ -488,42 +488,42 @@ export const pages = {
         ['How do I get a quote in Damascus?', 'Send us a photo of the place, approximate sizes and the type of work on WhatsApp, and we will send you a quote.'],
         ['What are the Damascus branch opening hours?', 'Saturday to Thursday, 10:00 am to 4:00 pm. Closed on Friday.'],
         ['What is the Damascus branch WhatsApp number?', 'The Damascus branch is on WhatsApp and phone at +963 939 919 670.'],
-        ['Do you also have a branch in the UAE?', 'Yes. Our Sharjah branch serves Dubai and the whole UAE, and you can reach it on +971 50 847 1158.'],
+        ['Do you also have a branch in the UAE?', 'Yes. Our United Arab Emirates - United Arab Emirates - Sharjah branch serves Dubai and the whole UAE, and you can reach it on +971 50 847 1158.'],
       ],
     },
   },
   uae: {
     ar: {
-      title: 'ألمنيوم وزجاج في دبي والشارقة | فرع ميرزونا الشارقة',
-      desc: 'فرع ميرزونا في الإمارات لأعمال الألمنيوم والزجاج في دبي والشارقة: شبابيك وأبواب، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا. اطلب عرض سعر عبر واتساب.',
-      h1: 'ميرزونا لأعمال الألمنيوم والزجاج في دبي والشارقة',
-      lead: 'فرع ميرزونا في الإمارات ينفّذ أعمال الألمنيوم والزجاج في دبي والشارقة وباقي الإمارات، للفلل والمباني والمحال.',
+      title: 'ألمنيوم وزجاج في الإمارات العربية المتحدة - الشارقة | ميرزونا',
+      desc: 'فرع ميرزونا في الإمارات العربية المتحدة - الشارقة لأعمال الألمنيوم والزجاج، ويخدم دبي: شبابيك وأبواب، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا. اطلب عرض سعر عبر واتساب.',
+      h1: 'ميرزونا لأعمال الألمنيوم والزجاج في الإمارات العربية المتحدة - الشارقة',
+      lead: 'فرع ميرزونا في الإمارات العربية المتحدة - الشارقة ينفّذ أعمال الألمنيوم والزجاج ويخدم دبي وباقي الإمارات، للفلل والمباني والمحال.',
       servicesH: 'خدمات الألمنيوم والزجاج في الإمارات',
-      servicesLead: 'كل هذه الخدمات متاحة عبر فرع الشارقة. اختر الخدمة لتعرف التفاصيل.',
-      contactH: 'تواصل مع فرع الشارقة',
+      servicesLead: 'كل هذه الخدمات متاحة عبر فرع الإمارات العربية المتحدة - الشارقة. اختر الخدمة لتعرف التفاصيل.',
+      contactH: 'تواصل مع فرع الإمارات العربية المتحدة - الشارقة',
       contactP: 'أرسل لنا عبر واتساب صورة للمكان والقياسات التقريبية وما تحتاجه، ونرد عليك بعرض السعر.',
-      faqH: 'أسئلة عن فرع الشارقة',
+      faqH: 'أسئلة عن فرع الإمارات العربية المتحدة - الشارقة',
       faq: [
-        ['هل تخدمون الإمارات كلها؟', 'نعم، فرعنا في الشارقة يخدم دبي والإمارات كلها.'],
-        ['كيف أتواصل مع فرع الشارقة؟', 'عبر واتساب أو الهاتف على الرقم الظاهر في هذه الصفحة.'],
-        ['ما ساعات دوام فرع الشارقة؟', 'من الأحد إلى الخميس، من الساعة 8 صباحاً حتى 4 عصراً، والجمعة والسبت عطلة.'],
+        ['هل تخدمون الإمارات كلها؟', 'نعم، فرعنا في الإمارات العربية المتحدة - الشارقة يخدم دبي والإمارات كلها.'],
+        ['كيف أتواصل مع فرع الإمارات العربية المتحدة - الشارقة؟', 'عبر واتساب أو الهاتف على الرقم الظاهر في هذه الصفحة.'],
+        ['ما ساعات دوام فرع الإمارات العربية المتحدة - الشارقة؟', 'من الأحد إلى الخميس، من الساعة 8 صباحاً حتى 4 عصراً، والجمعة والسبت عطلة.'],
         ['كيف أحصل على عرض سعر؟', 'أرسل لنا صورة للمكان والقياسات التقريبية ونوع العمل عبر واتساب، ونرسل لك عرض السعر.'],
       ],
     },
     en: {
-      title: 'Aluminum & Glass in Dubai & Sharjah | Merzona Sharjah Branch',
-      desc: 'Merzona\'s Sharjah branch for aluminum and glass in Dubai and Sharjah: windows, doors, glass facades, railings, shower cabins and pergolas. Quote on WhatsApp.',
-      h1: 'Merzona aluminum and glass works in Dubai and Sharjah',
-      lead: 'Merzona\'s Sharjah branch carries out aluminum and glass works in Dubai, Sharjah and across the UAE, for villas, buildings and shops.',
+      title: 'Aluminum & Glass in United Arab Emirates - Sharjah | Merzona',
+      desc: 'Merzona\'s branch in United Arab Emirates - Sharjah for aluminum and glass, also serving Dubai: windows, doors, glass facades, railings, shower cabins and pergolas. Quote on WhatsApp.',
+      h1: 'Merzona aluminum and glass works in United Arab Emirates - Sharjah',
+      lead: 'Merzona\'s branch in United Arab Emirates - Sharjah carries out aluminum and glass works, serving Dubai and the rest of the UAE, for villas, buildings and shops.',
       servicesH: 'Aluminum and glass services in the UAE',
-      servicesLead: 'All of these services are available through the Sharjah branch. Pick one to see the details.',
-      contactH: 'Contact the Sharjah branch',
+      servicesLead: 'All of these services are available through the United Arab Emirates - United Arab Emirates - Sharjah branch. Pick one to see the details.',
+      contactH: 'Contact the United Arab Emirates - United Arab Emirates - Sharjah branch',
       contactP: 'Send us a photo of the place, approximate sizes and what you need on WhatsApp, and we will reply with a quote.',
-      faqH: 'Questions about the Sharjah branch',
+      faqH: 'Questions about the United Arab Emirates - United Arab Emirates - Sharjah branch',
       faq: [
-        ['Do you serve the whole UAE?', 'Yes. Our Sharjah branch (also serving Dubai) serves all of the UAE.'],
-        ['How do I contact the Sharjah branch?', 'On WhatsApp or by phone, using the number shown on this page.'],
-        ['What are the Sharjah branch working hours?', 'Sunday to Thursday, 8:00 am to 4:00 pm. Closed on Friday and Saturday.'],
+        ['Do you serve the whole UAE?', 'Yes. Our United Arab Emirates - United Arab Emirates - Sharjah branch (also serving Dubai) serves all of the UAE.'],
+        ['How do I contact the United Arab Emirates - United Arab Emirates - Sharjah branch?', 'On WhatsApp or by phone, using the number shown on this page.'],
+        ['What are the United Arab Emirates - United Arab Emirates - Sharjah branch working hours?', 'Sunday to Thursday, 8:00 am to 4:00 pm. Closed on Friday and Saturday.'],
         ['How do I get a quote?', 'Send us a photo of the place, approximate sizes and the type of work on WhatsApp, and we will send you a quote.'],
       ],
     },
@@ -531,13 +531,13 @@ export const pages = {
   contact: {
     ar: {
       title: 'تواصل معنا | ميرزونا دمشق والإمارات',
-      desc: 'تواصل مع ميرزونا عبر واتساب أو الهاتف: فرع دمشق (سوريا) وفرع الشارقة (ويخدم دبي أيضاً).',
+      desc: 'تواصل مع ميرزونا عبر واتساب أو الهاتف: فرع الجمهورية العربية السورية - دمشق، وفرع الإمارات العربية المتحدة - الشارقة (ويخدم دبي أيضاً).',
       h1: 'تواصل معنا',
       lead: 'اختر الفرع الأقرب إليك. واتساب هو أسرع طريقة للحصول على عرض سعر.',
     },
     en: {
       title: 'Contact Us | Merzona Damascus & UAE',
-      desc: 'Contact Merzona on WhatsApp or by phone: Damascus branch (Syria) and Sharjah branch (also serving Dubai).',
+      desc: 'Contact Merzona on WhatsApp or by phone: the Syrian Arab Republic - Damascus branch and the United Arab Emirates - United Arab Emirates - Sharjah branch (also serving Dubai).',
       h1: 'Contact us',
       lead: 'Choose the branch closest to you. WhatsApp is the fastest way to get a quote.',
     },

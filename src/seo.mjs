@@ -123,11 +123,11 @@ export const branchSeo = {
   uae: {
     ar: {
       h: 'ألمنيوم وزجاج لمشروعك في الإمارات',
-      ps: ['من فرعنا في الشارقة نخدم دبي والإمارات كلها: شبابيك وأبواب ألمنيوم، أنظمة سحّاب وفولدينغ، واجهات كيرتن وول، درابزين وأدراج زجاجية، كبائن شاور، بيرغولا ومظلات، مجالس زجاج وقباب، قواطع زجاج، واجهات محلات، كلادينغ، مطابخ ألمنيوم وصيانة.', 'أرسل لنا صورة المكان والقياسات عبر واتساب ونرد عليك بعرض السعر.'],
+      ps: ['من فرعنا في الإمارات العربية المتحدة - الشارقة نخدم دبي والإمارات كلها: شبابيك وأبواب ألمنيوم، أنظمة سحّاب وفولدينغ، واجهات كيرتن وول، درابزين وأدراج زجاجية، كبائن شاور، بيرغولا ومظلات، مجالس زجاج وقباب، قواطع زجاج، واجهات محلات، كلادينغ، مطابخ ألمنيوم وصيانة.', 'أرسل لنا صورة المكان والقياسات عبر واتساب ونرد عليك بعرض السعر.'],
     },
     en: {
       h: 'Aluminum and glass for your project in the UAE',
-      ps: ['From our Sharjah branch (also serving Dubai) we serve all of the UAE: aluminum windows and doors, sliding and folding systems, curtain wall facades, cast aluminum and glass railings, shower cabins, pergolas and shades, glass majlis and domes, glass partitions, shopfronts, cladding, aluminum kitchens and maintenance.', 'Send us a photo of the place and the sizes on WhatsApp and we will reply with a quote.'],
+      ps: ['From our United Arab Emirates - United Arab Emirates - Sharjah branch (also serving Dubai) we serve all of the UAE: aluminum windows and doors, sliding and folding systems, curtain wall facades, cast aluminum and glass railings, shower cabins, pergolas and shades, glass majlis and domes, glass partitions, shopfronts, cladding, aluminum kitchens and maintenance.', 'Send us a photo of the place and the sizes on WhatsApp and we will reply with a quote.'],
     },
   },
 };
