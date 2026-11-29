@@ -95,9 +95,9 @@ function fab(lang, page) {
   const msg = what ? t.waMsg(what) : t.waMsgGeneral;
   if (page.wa) {
     const b = branches[page.wa];
-    return `<a class="fab fab-one" href="${waLink(b, msg)}" rel="noopener" aria-label="${esc(page.wa === 'sy' ? t.waSy : t.waAe)}">${WA_ICON}<span>${esc(t.whatsapp)}</span></a>`;
+    return `<a class="fab fab-one" href="${waLink(b, msg)}" rel="noopener" aria-label="${esc(page.wa === 'sy' ? t.waSy : t.waAe)}">${WA_ICON}</a>`;
   }
-  return `<details class="fab"><summary aria-label="${esc(t.whatsapp)}">${WA_ICON}<span>${esc(t.whatsapp)}</span></summary>
+  return `<details class="fab"><summary aria-label="${esc(t.whatsapp)}">${WA_ICON}</summary>
 <div class="fab-panel"><a href="${waLink(branches.sy, msg)}" rel="noopener">${esc(t.waSy)}</a><a href="${waLink(branches.ae, msg)}" rel="noopener">${esc(t.waAe)}</a></div></details>`;
 }
 
@@ -126,8 +126,8 @@ function tile(lang, s, span) {
   const img = cov ? `<img src="${photoUrl(cov.thumb)}" width="${cov.w}" height="${cov.h}" alt="" loading="lazy" decoding="async">` : '';
   return `<a class="tile s${span}${cov ? ' has-img' : ''}" href="${href(lang, `/services/${s.slug}/`)}"><span class="tile-bg">${img}</span><span class="tile-t">${esc(s[lang].name)}</span></a>`;
 }
-function mosaic(lang) {
-  return `<div class="mosaic">${services.map((s, i) => tile(lang, s, i < 2 ? 3 : 2)).join('')}</div>`;
+function mosaic(lang, limit = services.length) {
+  return `<div class="mosaic">${services.slice(0, limit).map((s, i) => tile(lang, s, i < 2 ? 3 : 2)).join('')}</div>`;
 }
 
 function galleryBlock(lang, cats, { per = 8, limit = 12, heading } = {}) {
@@ -248,7 +248,7 @@ function bodyHome(lang) {
   const t = ui[lang], c = pages.home[lang];
   return `<section class="hero hero-compact"><div class="hero-bg" aria-hidden="true">${heroSlides()}<i class="gl g1"></i><i class="gl g2"></i><i class="gl g3"></i></div><div class="wrap hero-in"><div class="hero-t"><h1>${esc(c.h1)}</h1><p class="lead">${esc(c.lead)}</p></div></div></section>
 ${homeAbout(lang)}
-<section class="sec sec-alt" aria-labelledby="svc-h"><div class="wrap"><h2 id="svc-h">${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p>${mosaic(lang)}</div></section>
+<section class="sec sec-alt" aria-labelledby="svc-h"><div class="wrap"><h2 id="svc-h">${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p>${mosaic(lang, 5)}<p class="more-c"><a href="${href(lang, '/services/')}">${esc(t.moreBtn)}</a></p></div></section>
 ${projectsTeaser(lang)}
 <section class="sec" aria-labelledby="gd-h"><div class="wrap narrow"><h2 id="gd-h">${esc(t.homeGuideH)}</h2><p>${esc(t.homeGuideP)}</p><p><a class="more" href="${href(lang, '/guide/')}">${esc(t.readGuide)}</a></p></div></section>
 
@@ -277,7 +277,7 @@ function homeAbout(lang) {
 }
 function projectsTeaser(lang) {
   const u = projectsPage[lang];
-  return `<section class="sec" aria-labelledby="pj-h"><div class="wrap"><h2 id="pj-h">${esc(u.home)}</h2><p class="muted">${esc(u.homeP)}</p><div class="pgrid">${projects.slice(0, 8).map((p) => projectCard(lang, p)).join('')}</div><p><a class="more" href="${href(lang, '/projects/')}">${esc(u.all)}</a></p></div></section>`;
+  return `<section class="sec" aria-labelledby="pj-h"><div class="wrap"><h2 id="pj-h">${esc(u.home)}</h2><p class="muted">${esc(u.homeP)}</p><div class="pgrid">${projects.slice(0, 8).map((p) => projectCard(lang, p)).join('')}</div><p class="more-c"><a href="${href(lang, '/projects/')}">${esc(u.all)}</a></p></div></section>`;
 }
 function bodyProjects(lang) {
   const u = projectsPage[lang];
