@@ -12,6 +12,7 @@ const sa = (b, lang) => (b.streetAddress && typeof b.streetAddress === 'object' 
 import { extra } from './src/services-extra.mjs';
 import { projects, projectsPage, IG_REEL } from './src/projects.mjs';
 import { labels as artUi, articlesIndex, articles, glossaryPage } from './src/articles.mjs';
+import { infographicsPage } from './src/infographics.mjs';
 for (const e of extra) { services.push(e.svc); checklists[e.svc.slug] = e.check; seoExtra[e.svc.slug] = e.seo; arTitles[e.svc.slug] = e.arTitle; }
 for (const s of services) if (arTitles[s.slug]) s.ar.title = arTitles[s.slug];
 
@@ -54,6 +55,7 @@ const PAGES = [
   { key: 'articlesIndex', path: '/articles/', copy: articlesIndex, wa: null },
   ...articles.map((a) => ({ key: 'article', art: a, path: `/articles/${a.slug}/`, copy: a, wa: null })),
   { key: 'glossary', path: '/glossary/', copy: glossaryPage, wa: null },
+  { key: 'infographics', path: '/infographics/', copy: infographicsPage, wa: null },
   { key: 'projects', path: '/projects/', copy: projectsPage, wa: null },
   ...Object.entries(projectDetails).map(([id, d]) => ({ key: 'project', pid: id, det: d, path: `/projects/${d.slug}/`, copy: d, wa: null })),
   { key: 'damascus', path: '/damascus/', copy: pages.damascus, wa: 'sy' },
@@ -71,7 +73,7 @@ function navLinks(lang, activeKey) {
     ['articlesIndex', '/articles/', artUi[lang].nav],
     ['contact', '/contact/', t.contact],
   ];
-  return items.map(([k, p, label]) => `<a href="${href(lang, p)}"${activeKey === k || (k === 'servicesIndex' && activeKey === 'svc') || (k === 'projects' && activeKey === 'project') || (k === 'about' && (activeKey === 'damascus' || activeKey === 'uae')) || (k === 'articlesIndex' && (activeKey === 'article' || activeKey === 'glossary')) ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('');
+  return items.map(([k, p, label]) => `<a href="${href(lang, p)}"${activeKey === k || (k === 'servicesIndex' && activeKey === 'svc') || (k === 'projects' && activeKey === 'project') || (k === 'about' && (activeKey === 'damascus' || activeKey === 'uae')) || (k === 'articlesIndex' && (activeKey === 'article' || activeKey === 'glossary' || activeKey === 'infographics')) ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('');
 }
 
 function header(lang, page) {
@@ -192,6 +194,7 @@ function crumbTrail(lang, page) {
   if (page.key === 'project') return [[projectsPage[lang].breadcrumb, '/projects/'], [page.copy[lang].h1, page.path]];
   if (page.key === 'projects') return [[projectsPage[lang].breadcrumb, page.path]];
   if (page.key === 'glossary') return [[artUi[lang].breadcrumb, '/articles/'], [artUi[lang].breadcrumbGlossary, page.path]];
+  if (page.key === 'infographics') return [[artUi[lang].breadcrumb, '/articles/'], [infographicsPage[lang].h1, page.path]];
   const label = { damascus: t.nav.damascus, uae: t.nav.uae, contact: t.nav.contact, about: t.breadcrumbAbout, guide: t.breadcrumbGuide }[page.key];
   return [[label, page.path]];
 }
@@ -259,24 +262,10 @@ ${ctaBand(lang, c.ctaH, c.ctaP)}`;
 }
 
 
-const ART_IMG = {
-  'tempered-glass-securit': ['g', 'tempered-glass-edge'],
-  'aluminum-windows-doors-damascus': ['g', 'sliding-system'],
-  'double-glazing-insulated-glass': ['g', 'double-glazed-edge'],
-  'curtain-wall-glass-facades': ['g', 'curtain-wall-frame'],
-  'glass-railings-aluminum-balustrades': ['p', 'DfpTyo1AYmx'],
-  'shower-cabins-guide': ['p', 'DeO0dWNATeS'],
-  'request-quote-aluminum-glass-damascus': ['g', 'curtain-wall-section'],
-  'pergolas-shades-guide': ['p', 'DeHCVjogQNK'],
-  'shopfront-glass-office-partitions': ['p', 'Dd1R5mOA7kM'],
-  'compare-aluminum-glass-quotes': ['g', 'double-glazed-corner'],
-  'villa-aluminum-glass-yafour-damascus-countryside': ['p', 'DfNDHIegNM4'],
-  'apartments-damascus-aluminum-glass-guide': ['p', 'DfFVP4PgdPm'],
-};
-const artImgUrl = (slug) => { const v = ART_IMG[slug]; return v ? asset(v[0] === 'g' ? `img/guide/${v[1]}.webp` : `img/projects/${v[1]}.webp`) : null; };
+const artImgUrl = (slug, lang) => asset(`img/articles/${slug}-${lang}.webp`);
 function articleCard(lang, a) {
-  const c = a[lang], img = artImgUrl(a.slug);
-  return `<a class="acard" href="${href(lang, `/articles/${a.slug}/`)}">${img ? `<div class="ac-img"><img src="${img}" width="640" height="480" alt="${esc(c.h1)}" loading="lazy" decoding="async"></div>` : ''}<div class="ac-t"><h3>${esc(c.h1)}</h3><p>${esc(c.lead)}</p><span class="more">${esc(artUi[lang].readMore)}</span></div></a>`;
+  const c = a[lang], img = artImgUrl(a.slug, lang);
+  return `<a class="acard" href="${href(lang, `/articles/${a.slug}/`)}">${img ? `<div class="ac-img"><img src="${img}" width="800" height="600" alt="${esc(c.h1)}" loading="lazy" decoding="async"></div>` : ''}<div class="ac-t"><h3>${esc(c.h1)}</h3><p>${esc(c.lead)}</p><span class="more">${esc(artUi[lang].readMore)}</span></div></a>`;
 }
 const COVERED = new Set(['DfpTyo1AYmx', 'DfNDHIegNM4', 'DeKPGybATmP']);
 function projectCard(lang, p) {
@@ -328,6 +317,7 @@ function bodyArticlesIndex(lang) {
   const c = articlesIndex[lang], u = artUi[lang];
   return `${phero(lang, { key: 'articlesIndex', path: '/articles/' }, c)}
 <section class="sec"><div class="wrap"><div class="acards">${articles.map((a) => articleCard(lang, a)).join('')}</div></div></section>
+<section class="sec"><div class="wrap"><div class="guide-c"><h2>${esc(infographicsPage[lang].h1)}</h2><p>${esc(infographicsPage[lang].lead)}</p></div><p class="more-c"><a href="${href(lang, '/infographics/')}">${esc(infographicsPage[lang].h1)}</a></p></div></section>
 <section class="sec sec-alt"><div class="wrap"><h2>${esc(u.glossaryTeaserH)}</h2><p>${esc(u.glossaryTeaserP)}</p><p><a class="more" href="${href(lang, '/glossary/')}">${esc(u.glossaryLink)}</a></p></div></section>
 ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP)}`;
 }
@@ -335,13 +325,20 @@ function bodyArticle(lang, page) {
   const a = page.art, c = a[lang], u = artUi[lang];
   const svc = a.services.map((s) => svcBySlug[s]).filter(Boolean);
   const others = articles.filter((x) => x.slug !== a.slug).slice(0, 3);
-  const aimg = artImgUrl(a.slug);
+  const aimg = artImgUrl(a.slug, lang);
   return `${phero(lang, page, c)}
-${aimg ? `<section class="sec sec-tight"><div class="wrap narrow"><figure class="a-hero"><img src="${aimg}" width="640" height="480" alt="${esc(c.h1)}" decoding="async"></figure></div></section>` : ''}
+${aimg ? `<section class="sec sec-tight"><div class="wrap narrow"><figure class="a-hero"><img src="${aimg}" width="800" height="600" alt="${esc(c.h1)}" decoding="async"></figure></div></section>` : ''}
 <section class="sec"><div class="wrap narrow prose">${c.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.length > 2 || ps.every((p) => p.length < 90) ? `<ul class="ticks">${ps.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : ps.map((p) => `<p>${esc(p)}</p>`).join('')}`).join('')}</div></section>
 ${faqBlock(lang, u.faqH, c.faq)}
 <section class="sec sec-alt"><div class="wrap"><h2>${esc(u.relatedServices)}</h2><p class="chips">${svc.map((s) => `<a href="${href(lang, `/services/${s.slug}/`)}">${esc(s[lang].name)}</a>`).join('')}<a href="${href(lang, '/glossary/')}">${esc(u.glossaryNav)}</a></p><h2>${esc(u.alsoRead)}</h2><div class="acards">${others.map((x) => articleCard(lang, x)).join('')}</div></div></section>
 ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP, c.h1)}`;
+}
+function bodyInfographics(lang) {
+  const c = infographicsPage[lang];
+  const cards = services.map((x) => `<a class="acard" href="${href(lang, `/services/${x.slug}/`)}"><div class="ac-img"><img src="${asset(`img/infographics/${x.slug}-${lang}.webp`)}" width="800" height="600" alt="${esc(x[lang].name)}" loading="lazy" decoding="async"></div><div class="ac-t"><h3>${esc(x[lang].name)}</h3><span class="more">${esc(c.open)}</span></div></a>`).join('');
+  return `${phero(lang, { key: 'infographics', path: '/infographics/' }, c)}
+<section class="sec"><div class="wrap"><div class="acards">${cards}</div></div></section>
+${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP)}`;
 }
 function bodyGlossary(lang) {
   const c = glossaryPage[lang];
@@ -527,6 +524,7 @@ function render(lang, page) {
     case 'articlesIndex': body = bodyArticlesIndex(lang); break;
     case 'article': body = bodyArticle(lang, page); break;
     case 'glossary': body = bodyGlossary(lang); break;
+    case 'infographics': body = bodyInfographics(lang); break;
     case 'projects': body = bodyProjects(lang); break;
     case 'project': body = bodyProject(lang, page); break;
   }
