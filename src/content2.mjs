@@ -88,23 +88,23 @@ export const extraUi = {
 export const aboutPage = {
   ar: {
     title: 'عن ميرزونا | شركة ألمنيوم وزجاج في سوريا والإمارات',
-    desc: 'تعرّف على ميرزونا: شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج، لها فرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة - الشارقة يخدم دبي والإمارات كلها.',
+    desc: 'تعرّف على ميرزونا: شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج، لها فرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة - الشارقة يخدم كامل الإمارات العربية المتحدة.',
     h1: 'عن ميرزونا',
     lead: 'شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج، تخدم عملاءها من فرعين: الجمهورية العربية السورية - دمشق، والإمارات العربية المتحدة - الشارقة.',
     sections: [
       ['ماذا نعمل', ['نتولى أعمال الألمنيوم والزجاج لمشاريع البيوت والفلل والمحال والمكاتب والمباني: شبابيك وأبواب ألمنيوم، أنظمة سحّاب وفولدينغ، واجهات زجاجية (كيرتن وول)، درابزين وأدراج زجاجية، كبائن شاور، بيرغولا ومظلات، مجالس زجاج، قباب، زجاج معشّق ومرايا.', 'نقدّم هذه الأعمال من التصميم والتوريد حتى التركيب.']],
-      ['فروعنا', ['فرع دمشق في ساحة المواساة، ويخدم دمشق وريفها وباقي المحافظات السورية.', 'فرع الإمارات العربية المتحدة - الشارقة يخدم دبي والإمارات كلها.']],
+      ['فروعنا', ['فرع دمشق في ساحة المواساة، ويخدم كامل الأراضي السورية.', 'فرع الإمارات العربية المتحدة - الشارقة يخدم كامل الإمارات العربية المتحدة.']],
       ['طريقة العمل', ['تراسلنا عبر واتساب بصورة للمكان وقياسات تقريبية ونوع العمل، فنرسل لك عرض السعر، وبعد الاتفاق نبدأ التنفيذ.', 'كلما كانت التفاصيل أوضح كان العرض أدق. تجد في كل صفحة خدمة قائمة بما يُستحسن تحديده قبل الطلب.']],
     ],
   },
   en: {
     title: 'About Merzona | Aluminum & Glass in Syria and the UAE',
-    desc: 'About Merzona: a contracting company specialized in aluminum and glass works, with a branch in the Syrian Arab Republic and a branch in United Arab Emirates - Sharjah serving Dubai and the whole UAE.',
+    desc: 'About Merzona: a contracting company specialized in aluminum and glass works, with a branch in the Syrian Arab Republic and a branch in United Arab Emirates - Sharjah serving the whole United Arab Emirates.',
     h1: 'About Merzona',
     lead: 'A contracting company specialized in aluminum and glass works, serving clients from two branches: Syrian Arab Republic - Damascus, and United Arab Emirates - Sharjah.',
     sections: [
       ['What we do', ['We carry out aluminum and glass works for homes, villas, shops, offices and buildings: aluminum windows and doors, sliding and folding systems, curtain wall glass facades, cast aluminum and glass railings, shower cabins, pergolas and shades, glass majlis, domes, stained glass and mirrors.', 'We provide this work from design and supply through to installation.']],
-      ['Our branches', ['The Damascus branch is at Al Mawasat Square and serves Damascus, its countryside and the other Syrian governorates.', 'The United Arab Emirates - Sharjah branch serves Dubai and all of the UAE.']],
+      ['Our branches', ['The Damascus branch is at Al Mawasat Square and serves all Syrian territory.', 'The United Arab Emirates - Sharjah branch serves all of the United Arab Emirates.']],
       ['How we work', ['You message us on WhatsApp with a photo of the place, approximate sizes and the type of work. We send you a quote, and once agreed we start the work.', 'The clearer the details, the more accurate the quote. Every service page lists what is worth deciding before you order.']],
     ],
   },

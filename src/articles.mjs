@@ -291,7 +291,7 @@ export const articles = [
         ['كيف تتواصل معنا؟', ['راسلنا على واتساب فرع دمشق وأرسل الصور والقياسات، أو زر فرعنا في ساحة المواساة خلال الدوام من السبت إلى الخميس.']],
       ],
       faq: [
-        ['هل تخدمون خارج دمشق؟', 'نعم، نخدم دمشق وريفها وباقي المحافظات السورية.'],
+        ['هل تخدمون خارج دمشق؟', 'نعم، نخدم كامل الأراضي السورية.'],
         ['هل يمكن إرسال صور فقط دون قياسات؟', 'يمكنك البدء بالصور، ونحدّد معك ما يلزم من قياسات.'],
       ],
     },
@@ -308,7 +308,7 @@ export const articles = [
         ['How to reach us', ['Message the Damascus branch on WhatsApp with photos and sizes, or visit our Damascus branch at Al Mawasat Square during working hours, Saturday to Thursday.']],
       ],
       faq: [
-        ['Do you serve outside Damascus?', 'Yes, we serve Damascus, its countryside and the other Syrian governorates.'],
+        ['Do you serve outside Damascus?', 'Yes, we serve all Syrian territory.'],
       ],
     },
   },
@@ -463,10 +463,10 @@ export const articles = [
         ['شبابيك وأبواب الفيلا', ['اختر نظام الفتح (مفصلي أو سحّاب) ولون الألمنيوم ونوع الزجاج بحسب الجهة والإطلالة، وحدّد إن كنت تريد زجاجاً مزدوجاً للعزل.']],
         ['درابزين الدرج والتراس', ['الدرابزين الزجاجي يحافظ على الإطلالة ويعطي مظهراً حديثاً، ويُستعمل عادة مع الألمنيوم أو الستانلس للتثبيت. نفّذنا درابزين زجاجياً لدرج وتراس فيلا في يعفور.']],
         ['بيرغولا وتظليل الحديقة', ['لتظليل الجلسات الخارجية والتراسات، حدّد المساحة والارتفاع وطريقة التثبيت.']],
-        ['كيف نبدأ؟', ['أرسل على واتساب فرع دمشق صوراً للفيلا والقياسات التقريبية، ونحدّد معك ما يلزم، ونخدم دمشق وريفها وباقي المحافظات السورية.']],
+        ['كيف نبدأ؟', ['أرسل على واتساب فرع دمشق صوراً للفيلا والقياسات التقريبية، ونحدّد معك ما يلزم، ونخدم كامل الأراضي السورية.']],
       ],
       faq: [
-        ['هل تنفذون أعمالاً في يعفور؟', 'نعم، نفّذنا مشاريع في يعفور، ونخدم دمشق وريفها وباقي المحافظات السورية.'],
+        ['هل تنفذون أعمالاً في يعفور؟', 'نعم، نفّذنا مشاريع في يعفور، ونخدم كامل الأراضي السورية.'],
         ['هل يمكن تنسيق الشبابيك والدرابزين معاً؟', 'نعم، تنسيق الألوان والتفاصيل مع شركة واحدة يعطي مظهراً متناسقاً للفيلا.'],
       ],
     },
@@ -479,10 +479,10 @@ export const articles = [
         ['Villa windows and doors', ['Choose the opening system (hinged or sliding), the aluminum color and the glass type by orientation and view, and decide whether you want double glazing for insulation.']],
         ['Stair and terrace railings', ['A glass railing keeps the view and gives a modern look. We built a glass railing for the stairs and terrace of a villa in Yafour.']],
         ['Pergolas and garden shade', ['To shade outdoor seating and terraces, define the area, the height and the fixing method.']],
-        ['How to start', ['Send photos of the villa and approximate sizes to the Damascus branch on WhatsApp. We serve Damascus, its countryside and the other Syrian governorates.']],
+        ['How to start', ['Send photos of the villa and approximate sizes to the Damascus branch on WhatsApp. We serve all Syrian territory.']],
       ],
       faq: [
-        ['Do you work in Yafour?', 'Yes, we have completed projects in Yafour, and we serve Damascus, its countryside and the other Syrian governorates.'],
+        ['Do you work in Yafour?', 'Yes, we have completed projects in Yafour, and we serve all Syrian territory.'],
         ['Can windows and railings be coordinated?', 'Yes, coordinating colors and details with one company gives the villa a consistent look.'],
       ],
     },
@@ -519,7 +519,7 @@ export const articles = [
       ],
       faq: [
         ['Can I replace only the windows?', 'Yes, windows can be ordered on their own, and we confirm the best option after photos and sizes.'],
-        ['Where is your Damascus branch?', 'At Al Mawasat Square in Damascus, serving Damascus and its countryside.'],
+        ['Where is your Damascus branch?', 'At Al Mawasat Square in Damascus, serving all Syrian territory.'],
       ],
     },
   },

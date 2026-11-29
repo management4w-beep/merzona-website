@@ -162,7 +162,6 @@ function branchBlock(lang, key) {
   const rows = [];
   const dist = b.district ? b.district[lang] : null;
   if (b.addressFull) rows.push([t.addressLabel, sa(b, lang)]);
-  if (b.workshop) rows.push([lang === 'ar' ? 'الورشة' : 'Workshop', b.workshop[lang]]);
   rows.push([t.areasLabel, areas]);
   if (b.hoursText) rows.push([lang === 'ar' ? 'ساعات الدوام' : 'Hours', b.hoursText[lang]]);
   else if (b.hours) rows.push([lang === 'ar' ? 'ساعات الدوام' : 'Hours', b.hours.join(' | ')]);
@@ -390,7 +389,7 @@ const orgId = `${ORIGIN}${BASE}/#organization`;
 const faqNode = (items) => ({ '@type': 'FAQPage', mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 const branchId = (key) => `${abs('ar', key === 'sy' ? '/damascus/' : '/uae/')}#branch`;
 function areaList(key, lang) {
-  if (key === 'sy') return [{ '@type': 'City', name: lang === 'ar' ? 'دمشق' : 'Damascus' }, { '@type': 'AdministrativeArea', name: lang === 'ar' ? 'ريف دمشق' : 'Rif Dimashq' }, { '@type': 'Country', name: lang === 'ar' ? 'سوريا' : 'Syria' }];
+  if (key === 'sy') return [{ '@type': 'Country', name: lang === 'ar' ? 'سوريا' : 'Syria' }];
   return [{ '@type': 'Country', name: lang === 'ar' ? 'الإمارات العربية المتحدة' : 'United Arab Emirates' }];
 }
 
