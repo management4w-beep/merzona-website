@@ -384,3 +384,11 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 .a-hero{margin:0}
 .a-hero img{width:100%;max-height:420px;object-fit:cover;display:block;border-radius:var(--r)}
 @media (min-width:760px){.acards{grid-template-columns:repeat(3,1fr)}}
+
+/* centered headings */
+.sec h2,.sec>.wrap>h2,.about h2,.band h2,.ft h2,.phero h1,.phero .lead,.phero .crumbs,.guide-c,.guide-c *{text-align:center}
+.sec h2,.about h2,.band h2{margin-inline:auto}
+.phero h1,.phero .lead{margin-inline:auto;max-width:44ch}
+.phero .crumbs,.phero nav{justify-content:center;display:flex;flex-wrap:wrap}
+.sec .sub,.sec>.wrap>p.lead,.sec-head,.sec-head *{text-align:center;margin-inline:auto}
+.hero h1,.hero .lead{text-align:center;margin-inline:auto}.hero-in>div:first-child{text-align:center}.hero .btns,.hero .cta-row{justify-content:center}
