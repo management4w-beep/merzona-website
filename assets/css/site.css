@@ -356,3 +356,12 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 
 .gv-img{background:#fff}
 .gv-img img{mix-blend-mode:multiply;width:100%}
+
+/* شريط «عندك مشروع؟» يتصل بالفوتر بنفس الأسود بلا فرق لوني */
+.band{background:linear-gradient(180deg,#26282b 0,#0c0c0d 100%);color:var(--w)}
+.band h2{color:var(--w)}
+.band p{color:var(--b2)}
+.band .btn-wa{background:var(--w);color:var(--k);border-color:var(--w)}
+.band .btn-wa:hover{background:var(--b2);color:var(--k);border-color:var(--b2)}
+.ft{background:#0c0c0d}
+.ft-in{border-top:1px solid rgba(180,184,189,.25);padding-top:2rem}
