@@ -353,3 +353,6 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 .svc-cards{gap:1rem}
 .svc-cards li{padding:1.1rem 1.3rem;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
 @media (min-width:800px){.branches{grid-template-columns:1fr 1fr;gap:1.6rem}}
+
+.gv-img{background:#fff}
+.gv-img img{mix-blend-mode:multiply;width:100%}

@@ -278,8 +278,8 @@ const GUIDE_VIS = [
   ['laminated-glass', { ar: 'زجاج لامينيت', en: 'Laminated glass' }],
 ];
 function guideVisuals(lang) {
-  const note = lang === 'ar' ? 'رسوم توضيحية مبسّطة' : 'Simplified illustrations';
-  return `<div class="gvis">${GUIDE_VIS.map(([f, c]) => `<figure><div class="gv-img"><img src="${asset('img/guide/' + f + '.svg')}" width="240" height="180" alt="${esc(c[lang])}" loading="lazy" decoding="async"></div><figcaption>${esc(c[lang])}</figcaption></figure>`).join('')}</div><p class="gv-note">${note}</p>`;
+  const note = lang === 'ar' ? 'صور ثلاثية الأبعاد توضيحية' : 'Illustrative 3D renders';
+  return `<div class="gvis">${GUIDE_VIS.map(([f, c]) => `<figure><div class="gv-img"><img src="${asset('img/guide/' + f + '.webp')}" width="720" height="540" alt="${esc(c[lang])}" loading="lazy" decoding="async"></div><figcaption>${esc(c[lang])}</figcaption></figure>`).join('')}</div><p class="gv-note">${note}</p>`;
 }
 function homeAbout(lang, noLink = false) {
   const t = ui[lang];
