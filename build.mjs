@@ -259,9 +259,24 @@ ${ctaBand(lang, c.ctaH, c.ctaP)}`;
 }
 
 
+const ART_IMG = {
+  'tempered-glass-securit': ['g', 'tempered-glass-edge'],
+  'aluminum-windows-doors-damascus': ['g', 'sliding-system'],
+  'double-glazing-insulated-glass': ['g', 'double-glazed-edge'],
+  'curtain-wall-glass-facades': ['g', 'curtain-wall-frame'],
+  'glass-railings-aluminum-balustrades': ['p', 'DfpTyo1AYmx'],
+  'shower-cabins-guide': ['p', 'DeO0dWNATeS'],
+  'request-quote-aluminum-glass-damascus': ['g', 'curtain-wall-section'],
+  'pergolas-shades-guide': ['p', 'DeHCVjogQNK'],
+  'shopfront-glass-office-partitions': ['p', 'Dd1R5mOA7kM'],
+  'compare-aluminum-glass-quotes': ['g', 'double-glazed-corner'],
+  'villa-aluminum-glass-yafour-damascus-countryside': ['p', 'DfNDHIegNM4'],
+  'apartments-damascus-aluminum-glass-guide': ['p', 'DfFVP4PgdPm'],
+};
+const artImgUrl = (slug) => { const v = ART_IMG[slug]; return v ? asset(v[0] === 'g' ? `img/guide/${v[1]}.webp` : `img/projects/${v[1]}.webp`) : null; };
 function articleCard(lang, a) {
-  const c = a[lang];
-  return `<a class="acard" href="${href(lang, `/articles/${a.slug}/`)}"><h3>${esc(c.h1)}</h3><p>${esc(c.lead)}</p><span class="more">${esc(artUi[lang].readMore)}</span></a>`;
+  const c = a[lang], img = artImgUrl(a.slug);
+  return `<a class="acard" href="${href(lang, `/articles/${a.slug}/`)}">${img ? `<div class="ac-img"><img src="${img}" width="640" height="480" alt="${esc(c.h1)}" loading="lazy" decoding="async"></div>` : ''}<div class="ac-t"><h3>${esc(c.h1)}</h3><p>${esc(c.lead)}</p><span class="more">${esc(artUi[lang].readMore)}</span></div></a>`;
 }
 const COVERED = new Set(['DfpTyo1AYmx', 'DfNDHIegNM4', 'DeKPGybATmP']);
 function projectCard(lang, p) {
@@ -307,7 +322,7 @@ ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP, c.h1)}`;
 
 function articlesTeaser(lang, n = 3) {
   const u = artUi[lang];
-  return `<section class="sec" aria-labelledby="art-h"><div class="wrap"><h2 id="art-h">${esc(u.latestH)}</h2><p class="muted">${esc(u.latestP)}</p><div class="acards">${articles.slice(0, n).map((a) => articleCard(lang, a)).join('')}</div><p><a class="more" href="${href(lang, '/articles/')}">${esc(u.allArticles)}</a> &nbsp; <a class="more" href="${href(lang, '/glossary/')}">${esc(u.glossaryLink)}</a></p></div></section>`;
+  return `<section class="sec" aria-labelledby="art-h"><div class="wrap"><h2 id="art-h">${esc(u.latestH)}</h2><p class="muted">${esc(u.latestP)}</p><div class="acards">${articles.slice(0, n).map((a) => articleCard(lang, a)).join('')}</div><p class="more-c"><a href="${href(lang, '/articles/')}">${esc(u.allArticles)}</a></p></div></section>`;
 }
 function bodyArticlesIndex(lang) {
   const c = articlesIndex[lang], u = artUi[lang];
@@ -320,7 +335,9 @@ function bodyArticle(lang, page) {
   const a = page.art, c = a[lang], u = artUi[lang];
   const svc = a.services.map((s) => svcBySlug[s]).filter(Boolean);
   const others = articles.filter((x) => x.slug !== a.slug).slice(0, 3);
+  const aimg = artImgUrl(a.slug);
   return `${phero(lang, page, c)}
+${aimg ? `<section class="sec sec-tight"><div class="wrap narrow"><figure class="a-hero"><img src="${aimg}" width="640" height="480" alt="${esc(c.h1)}" decoding="async"></figure></div></section>` : ''}
 <section class="sec"><div class="wrap narrow prose">${c.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.length > 2 || ps.every((p) => p.length < 90) ? `<ul class="ticks">${ps.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : ps.map((p) => `<p>${esc(p)}</p>`).join('')}`).join('')}</div></section>
 ${faqBlock(lang, u.faqH, c.faq)}
 <section class="sec sec-alt"><div class="wrap"><h2>${esc(u.relatedServices)}</h2><p class="chips">${svc.map((s) => `<a href="${href(lang, `/services/${s.slug}/`)}">${esc(s[lang].name)}</a>`).join('')}<a href="${href(lang, '/glossary/')}">${esc(u.glossaryNav)}</a></p><h2>${esc(u.alsoRead)}</h2><div class="acards">${others.map((x) => articleCard(lang, x)).join('')}</div></div></section>
