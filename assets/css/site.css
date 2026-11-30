@@ -431,3 +431,5 @@ html[lang=en] .prog{transform-origin:left}
 .region{display:flex;gap:.5rem;align-items:center;justify-content:center;flex-wrap:wrap;padding:1rem 0 .4rem;font-size:.85rem;color:#b4b8bd}
 .region button{font:inherit;background:transparent;color:#d6d9dd;border:1px solid #3a3c40;border-radius:999px;padding:.25rem .9rem;cursor:pointer}
 .region button[aria-pressed=true]{background:#d6d9dd;color:#0c0c0d;border-color:#d6d9dd}
+
+.brand svg.lg{display:block;width:130px;height:46px;overflow:visible}

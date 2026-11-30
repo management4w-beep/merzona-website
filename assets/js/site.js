@@ -106,3 +106,65 @@
     if (region === 'ae') walk(d.body, true);
   } catch (e) {}
 })();
+
+/* حركة اللوغو: الزجاج يسكر على الإطار فيكتمل، ثم يفتح فيرجع الإطار ناقصاً — مرتان ثم يثبت، مرة لكل جلسة */
+(function () {
+  try {
+    var svg = document.querySelector('.brand svg.lg');
+    if (!svg || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    try { if (sessionStorage.getItem('mz_logo')) return; sessionStorage.setItem('mz_logo', '1'); } catch (e) {}
+    var OPEN = [[56, 30], [167, 7], [150, 139], [61, 123]], CLOSED = [[36, 10], [92, 18], [88, 131], [45, 133]];
+    var BAR = [[90, 19], [97, 16], [95, 134], [86, 131]];
+    function H(src, dst) {
+      var A = [], b = [], i, c, r, k, p, t, f;
+      for (i = 0; i < 4; i++) {
+        var x = src[i][0], y = src[i][1], u = dst[i][0], v = dst[i][1];
+        A.push([x, y, 1, 0, 0, 0, -u * x, -u * y]); b.push(u);
+        A.push([0, 0, 0, x, y, 1, -v * x, -v * y]); b.push(v);
+      }
+      for (c = 0; c < 8; c++) {
+        p = c; for (r = c + 1; r < 8; r++) if (Math.abs(A[r][c]) > Math.abs(A[p][c])) p = r;
+        t = A[c]; A[c] = A[p]; A[p] = t; t = b[c]; b[c] = b[p]; b[p] = t;
+        for (r = 0; r < 8; r++) { if (r === c) continue; f = A[r][c] / A[c][c]; for (k = c; k < 8; k++) A[r][k] -= f * A[c][k]; b[r] -= f * b[c]; }
+      }
+      var h = []; for (i = 0; i < 8; i++) h.push(b[i] / A[i][i]); return h;
+    }
+    function ap(h, p) { var d = h[6] * p[0] + h[7] * p[1] + 1; return [(h[0] * p[0] + h[1] * p[1] + h[2]) / d, (h[3] * p[0] + h[4] * p[1] + h[5]) / d]; }
+    function str(P) { return P.map(function (q) { return q[0].toFixed(2) + ',' + q[1].toFixed(2); }).join(' '); }
+    function sm(x) { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }
+    function ease(t) { return t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; }
+    var polys = [].map.call(svg.querySelectorAll('[data-m]'), function (el) {
+      return { el: el, pts: el.getAttribute('points').trim().split(/\s+/).map(function (s) { return s.split(',').map(Number); }) };
+    });
+    var bar = svg.querySelector('.bar'), hinges = svg.querySelectorAll('.hg');
+    function render(c) {
+      var Q = OPEN.map(function (o, i) { return [o[0] + (CLOSED[i][0] - o[0]) * c, o[1] + (CLOSED[i][1] - o[1]) * c]; });
+      var h = H(OPEN, Q);
+      polys.forEach(function (p) { p.el.setAttribute('points', str(p.pts.map(function (q) { return ap(h, q); }))); });
+      var b = sm((c - .55) / .45);
+      if (b < .02) bar.style.display = 'none';
+      else {
+        bar.style.display = '';
+        var m = function (a, z) { return [a[0] + (z[0] - a[0]) * b, a[1] + (z[1] - a[1]) * b]; };
+        bar.setAttribute('points', str([BAR[0], m(BAR[0], BAR[1]), m(BAR[3], BAR[2]), BAR[3]]));
+      }
+      for (var i = 0; i < hinges.length; i++) hinges[i].style.opacity = 1 - sm((c - .4) / .4);
+    }
+    function reset() { render(0); bar.style.display = 'none'; for (var i = 0; i < hinges.length; i++) hinges[i].style.opacity = ''; polys.forEach(function (p) { p.el.setAttribute('points', str(p.pts)); }); }
+    var seq = [['c', 800], ['h', 350], ['o', 800], ['h', 250], ['c', 800], ['h', 350], ['o', 800]], t0 = null;
+    function tick(ts) {
+      if (t0 === null) t0 = ts + 500;
+      var t = ts - t0;
+      if (t < 0) { requestAnimationFrame(tick); return; }
+      var acc = 0, c = 0, done = true;
+      for (var i = 0; i < seq.length; i++) {
+        var k = seq[i][0], d = seq[i][1];
+        if (t < acc + d) { var u = (t - acc) / d; c = k === 'c' ? ease(u) : k === 'h' ? 1 : 1 - ease(u); done = false; break; }
+        acc += d;
+      }
+      if (done) { reset(); return; }
+      render(c); requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  } catch (e) {}
+})();
