@@ -1,0 +1,63 @@
+{
+ "glass majlis": {
+  "name": "Glass majlis",
+  "items": [
+   {
+    "file": "img/glass-room/glass-room-1.webp",
+    "thumb": "img/glass-room/glass-room-1-t.webp",
+    "w": 1400,
+    "h": 939,
+    "id": "local-glass-room-1"
+   },
+   {
+    "file": "img/glass-room/glass-room-2.webp",
+    "thumb": "img/glass-room/glass-room-2-t.webp",
+    "w": 1400,
+    "h": 939,
+    "id": "local-glass-room-2"
+   },
+   {
+    "file": "img/glass-room/glass-room-3.webp",
+    "thumb": "img/glass-room/glass-room-3-t.webp",
+    "w": 1400,
+    "h": 939,
+    "id": "local-glass-room-3"
+   },
+   {
+    "file": "img/glass-room/glass-room-4.webp",
+    "thumb": "img/glass-room/glass-room-4-t.webp",
+    "w": 1400,
+    "h": 939,
+    "id": "local-glass-room-4"
+   },
+   {
+    "file": "img/glass-room/glass-room-5.webp",
+    "thumb": "img/glass-room/glass-room-5-t.webp",
+    "w": 1400,
+    "h": 939,
+    "id": "local-glass-room-5"
+   },
+   {
+    "file": "img/glass-room/glass-room-6.webp",
+    "thumb": "img/glass-room/glass-room-6-t.webp",
+    "w": 1400,
+    "h": 777,
+    "id": "local-glass-room-6"
+   },
+   {
+    "file": "img/glass-room/glass-room-7.webp",
+    "thumb": "img/glass-room/glass-room-7-t.webp",
+    "w": 1400,
+    "h": 939,
+    "id": "local-glass-room-7"
+   },
+   {
+    "file": "img/glass-room/glass-room-8.webp",
+    "thumb": "img/glass-room/glass-room-8-t.webp",
+    "w": 1174,
+    "h": 1400,
+    "id": "local-glass-room-8"
+   }
+  ]
+ }
+}
