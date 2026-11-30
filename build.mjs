@@ -113,6 +113,14 @@ function ctaButtons(lang, msgWhat, cls = '') {
   return `<div class="cta ${cls}"><a class="btn btn-wa" href="${waLink(branches.sy, msg)}" rel="noopener">${WA_ICON}${esc(t.waSy)}</a><a class="btn btn-wa" href="${waLink(branches.ae, msg)}" rel="noopener">${WA_ICON}${esc(t.waAe)}</a></div>`;
 }
 
+const beforeAfter = readJson('data/before-after.json') || {};
+function beforeAfterBlock(lang, slug) {
+  const list = beforeAfter[slug]; if (!list || !list.length) return '';
+  const L = lang === 'ar' ? { h: 'قبل وبعد', b: 'قبل التنفيذ', a: 'بعد التنفيذ', p: 'المكان نفسه قبل تركيب الغرفة الزجاجية وبعده.' } : { h: 'Before and after', b: 'Before', a: 'After', p: 'The same space before and after the glass room was installed.' };
+  const alt = (k) => `${k} - ${lang === 'ar' ? company.nameAr : company.nameEn}`;
+  const rows = list.map((r) => `<div class="ba"><figure><img src="${asset(r.before)}" width="${r.bw}" height="${r.bh}" alt="${esc(alt(L.b))}" loading="lazy" decoding="async"><figcaption>${esc(L.b)}</figcaption></figure><figure><img src="${asset(r.after)}" width="${r.aw}" height="${r.ah}" alt="${esc(alt(L.a))}" loading="lazy" decoding="async"><figcaption>${esc(L.a)}</figcaption></figure></div>`).join('');
+  return `<section class="sec" aria-labelledby="ba-h"><div class="wrap"><h2 id="ba-h">${esc(L.h)}</h2><p class="muted">${esc(L.p)}</p>${rows}</div></section>`;
+}
 const catKey = (name) => String(name).trim().toLowerCase();
 const catLabel = (lang, cat) => { const s = services.find((x) => x.cats.some((c) => catKey(c) === catKey(cat))); return s ? s[lang].name : ''; };
 const photos = (cat) => gallery[catKey(cat)]?.items || [];
@@ -369,6 +377,7 @@ function bodyService(lang, page) {
   return `${phero(lang, page, c)}
 ${prose}
 <section class="sec"><div class="wrap two"><div><h2>${esc(t.features)}</h2><ul class="ticks">${c.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div><div><h2>${esc(t.uses)}</h2><ul class="plain">${c.uses.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div></div></section>
+${beforeAfterBlock(lang, s.slug)}
 ${galleryBlock(lang, s.cats, { per: 12, limit: 12, heading: `${t.ourWork}: ${c.name}` })}
 <section class="sec"><div class="wrap two"><div><h2>${esc(t.checklistH)}</h2><p>${esc(t.checklistP)}</p></div><div><ul class="ticks">${cl.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div></div></section>
 ${faqBlock(lang, t.faq, faqs)}

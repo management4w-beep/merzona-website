@@ -1,0 +1,20 @@
+{
+ "glass-majlis": [
+  {
+   "before": "img/glass-room/before-1.webp",
+   "bw": 917,
+   "bh": 1100,
+   "after": "img/glass-room/glass-room-1.webp",
+   "aw": 1400,
+   "ah": 939
+  },
+  {
+   "before": "img/glass-room/before-2.webp",
+   "bw": 917,
+   "bh": 1100,
+   "after": "img/glass-room/glass-room-2.webp",
+   "aw": 1400,
+   "ah": 939
+  }
+ ]
+}

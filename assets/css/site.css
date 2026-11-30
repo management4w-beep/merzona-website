@@ -433,3 +433,9 @@ html[lang=en] .prog{transform-origin:left}
 .region button[aria-pressed=true]{background:#d6d9dd;color:#0c0c0d;border-color:#d6d9dd}
 
 .brand svg.lg{display:block;width:130px;height:46px;overflow:visible}
+
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:1.2rem}
+.ba figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#e8eaec}
+.ba img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ba figcaption{position:absolute;inset-inline-start:.6rem;bottom:.6rem;background:#000;color:#fff;font-size:.85rem;padding:.25rem .7rem;border-radius:999px}
+@media (max-width:520px){.ba{grid-template-columns:1fr}}
