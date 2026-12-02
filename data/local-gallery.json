@@ -59,5 +59,73 @@
     "id": "local-glass-room-8"
    }
   ]
+ },
+ "sandwich panel": {
+  "name": "Sandwich panel",
+  "items": [
+   {
+    "file": "img/glass-room/glass-room-1.webp",
+    "thumb": "img/glass-room/glass-room-1-t.webp",
+    "w": 1400,
+    "h": 939,
+    "id": "sp-local-glass-room-1"
+   },
+   {
+    "file": "img/glass-room/glass-room-2.webp",
+    "thumb": "img/glass-room/glass-room-2-t.webp",
+    "w": 1400,
+    "h": 939,
+    "id": "sp-local-glass-room-2"
+   },
+   {
+    "file": "img/glass-room/glass-room-3.webp",
+    "thumb": "img/glass-room/glass-room-3-t.webp",
+    "w": 1400,
+    "h": 939,
+    "id": "sp-local-glass-room-3"
+   },
+   {
+    "file": "img/glass-room/glass-room-4.webp",
+    "thumb": "img/glass-room/glass-room-4-t.webp",
+    "w": 1400,
+    "h": 939,
+    "id": "sp-local-glass-room-4"
+   },
+   {
+    "file": "img/sandwich-panel/install-1.webp",
+    "thumb": "img/sandwich-panel/install-1-t.webp",
+    "w": 720,
+    "h": 1280,
+    "id": "sp-install-1"
+   },
+   {
+    "file": "img/sandwich-panel/install-2.webp",
+    "thumb": "img/sandwich-panel/install-2-t.webp",
+    "w": 720,
+    "h": 1280,
+    "id": "sp-install-2"
+   },
+   {
+    "file": "img/sandwich-panel/install-3.webp",
+    "thumb": "img/sandwich-panel/install-3-t.webp",
+    "w": 720,
+    "h": 743,
+    "id": "sp-install-3"
+   },
+   {
+    "file": "img/sandwich-panel/install-4.webp",
+    "thumb": "img/sandwich-panel/install-4-t.webp",
+    "w": 720,
+    "h": 768,
+    "id": "sp-install-4"
+   },
+   {
+    "file": "img/sandwich-panel/install-5.webp",
+    "thumb": "img/sandwich-panel/install-5-t.webp",
+    "w": 720,
+    "h": 692,
+    "id": "sp-install-5"
+   }
+  ]
  }
 }
