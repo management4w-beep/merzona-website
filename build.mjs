@@ -280,11 +280,12 @@ function articleCard(lang, a) {
   return `<a class="acard" href="${href(lang, `/articles/${a.slug}/`)}">${img ? `<div class="ac-img"><img src="${img}" width="800" height="600" alt="${esc(c.h1)}" loading="lazy" decoding="async"></div>` : ''}<div class="ac-t"><h3>${esc(c.h1)}</h3><p>${esc(c.lead)}</p><span class="more">${esc(artUi[lang].readMore)}</span></div></a>`;
 }
 const COVERED = new Set(['DfpTyo1AYmx', 'DfNDHIegNM4', 'DeKPGybATmP']);
+const COVER_HAS_LOGO = new Set(['DfNDHIegNM4']); // الفيديو نفسه فيه لوغو فوق - ما منكرّره
 function projectCard(lang, p) {
   const u = projectsPage[lang];
   const det = projectDetails[p.id];
   const link = det ? `href="${href(lang, `/projects/${det.slug}/`)}"` : `href="${IG_REEL(p.id)}" target="_blank" rel="noopener"`;
-  return `<a class="pcard${COVERED.has(p.id) ? ' pcov' : ''}" ${link}><img src="${asset(`img/projects/${p.id}.webp`)}" width="408" height="545" alt="${esc(p[lang])}" loading="lazy">${COVERED.has(p.id) ? `<span class="pcv" aria-hidden="true"><img src="${asset('img/logo-mark.webp')}" width="64" height="64" alt="" loading="lazy"><b>Merzona</b><em>${esc(p[lang])}</em></span>` : ''}<span class="pt">${esc(p[lang])}</span><span class="pw">${esc(u.watch)}</span></a>`;
+  return `<a class="pcard${COVERED.has(p.id) ? ' pcov' : ''}" ${link}><img src="${asset(`img/projects/${p.id}.webp`)}" width="408" height="545" alt="${esc(p[lang])}" loading="lazy">${COVERED.has(p.id) ? `<span class="pcv${COVER_HAS_LOGO.has(p.id) ? ' nl' : ''}" aria-hidden="true"><img src="${asset('img/logo-mark.webp')}" width="64" height="64" alt="" loading="lazy"><b>Merzona</b><em>${esc(p[lang])}</em></span>` : ''}<span class="pt">${esc(p[lang])}</span><span class="pw">${esc(u.watch)}</span></a>`;
 }
 const GUIDE_VIS = [
   ['curtain-wall-section', { ar: 'مقطع كيرتن وول بقاطع حراري', en: 'Curtain wall section with thermal break' }],
