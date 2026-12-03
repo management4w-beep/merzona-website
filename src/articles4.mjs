@@ -625,4 +625,62 @@ export const articlesBatch3 = [
       ],
     },
   },
+  {
+    slug: 'madar-aluminum-abajour-shutters',
+    services: ['shutters', 'windows-doors', 'shopfronts'],
+    ar: {
+      title: 'أباجور مدار ألمنيوم: ما هو وكيف تختاره لشبابيك بيتك ومحلك؟',
+      desc: 'الأباجور (الشتر أو الرول شتر) من الألمنيوم الملوّن، ومنه أباجور مدار السوري المعروف. تعرّف على أنواعه اليدوية والكهربائية والألوان وما تحدده قبل التركيب.',
+      h1: 'أباجور مدار: الشتر الألمنيوم الذي يعرفه السوريون',
+      lead: 'يُسمّي السوريون الستارة المعدنية التي تُلفّ فوق الشباك أو واجهة المحل «أباجور»، ويسمّيها غيرهم شتر أو رول شتر. ومن العلامات المعروفة في سوريا أباجور مدار المصنوع من الألمنيوم الملوّن.',
+      sections: [
+        ['ما هو الأباجور؟', [
+          'ستارة من شرائح ألمنيوم متصلة تنزلق في مجريين جانبيين وتُلفّ داخل علبة فوق الفتحة. تُنزَل فتغلق الشباك أو الواجهة، وتُرفع فتفتحها.',
+          'الأباجور والشتر والرول شتر أسماء للشيء نفسه بحسب اللهجة.',
+        ]],
+        ['لماذا أباجور من الألمنيوم؟', [
+          'خفيف الوزن ولا يصدأ كالحديد، فيتحمل الرطوبة والمطر والشمس.',
+          'يتوفر بألوان مدهونة تناسب لون الشباك والواجهة.',
+          'يحجب الضوء والحرارة عند إنزاله ويزيد الخصوصية، ويساعد على الحماية من الغبار والبرد.',
+        ]],
+        ['مدار: لماذا يُذكر؟', [
+          'مدار علامة سورية قديمة في صناعة الأباجور الألمنيوم الملوّن، وتُنسب إليها أول مصانع الستائر الألمنيوم الملوّنة في سوريا، بحسب ما يُنشر عن مجموعة دعبول الصناعية.',
+          'نركّب أباجور مدار للشبابيك والمحال، ونساعدك على اختيار اللون والنظام المناسب لمكانك.',
+        ]],
+        ['يدوي أم كهربائي؟', [
+          'اليدوي (نابض أو حبل أو مانيفيلا): أبسط وأقل كلفة، ويناسب الفتحات الصغيرة والمتوسطة.',
+          'الكهربائي بمحرك وجهاز تحكم: أنسب للفتحات الكبيرة والواجهات، ويحتاج إلى مصدر كهرباء ويفضّل أن يتوفر فتح يدوي عند انقطاعها.',
+        ]],
+        ['ما تحدده قبل الطلب؟', [
+          'عرض الفتحة وارتفاعها، ومكان العلبة: داخل الفتحة أو فوقها أو خارجها.',
+          'اللون، ويتوافق عادة مع لون الألمنيوم أو الجدار.',
+          'يدوي أم كهربائي، وهل تريد شرائح مصمتة أو مثقّبة للتهوية.',
+          'أرسل صورة الشباك أو الواجهة وقياساتها على واتساب لنقترح عليك الأنسب.',
+        ]],
+      ],
+      faq: [
+        ['ما الفرق بين الأباجور والشتر؟', 'لا فرق، هما اسمان للستارة نفسها. «أباجور» أكثر استعمالاً في بعض مناطق سوريا، و«شتر» أو «رول شتر» أشهر في غيرها.'],
+        ['هل يمكن تركيب الأباجور على شبابيك قائمة؟', 'غالباً نعم، بحسب وجود مكان للعلبة فوق الفتحة أو خارجها. أرسل صورة الشباك لنؤكد.'],
+        ['هل يعمل الأباجور الكهربائي عند انقطاع الكهرباء؟', 'يُفضّل أن يتوفر فتح يدوي طارئ، واسأل عنه عند الطلب بحسب الكهرباء في منطقتك.'],
+      ],
+    },
+    en: {
+      title: 'Madar Aluminum Abajour Shutters: What They Are and How to Choose',
+      desc: 'The abajour (shutter or roller shutter) in colored aluminum, including the well-known Syrian Madar brand. Learn the manual and motorized types, the colors and what to decide before fitting.',
+      h1: 'Madar abajour: the aluminum shutter Syrians know',
+      lead: 'Syrians call the metal screen rolled above a window or shop front an "abajour"; elsewhere it is a shutter or roller shutter. A well-known Syrian name in colored aluminum abajour is Madar.',
+      sections: [
+        ['What is an abajour?', ['A screen of connected aluminum slats that slides in two side guides and rolls into a box above the opening. Lowered, it closes the window or front; raised, it opens it.', 'Abajour, shutter and roller shutter are names for the same thing, depending on the dialect.']],
+        ['Why aluminum?', ['Light and does not rust like iron, so it tolerates moisture, rain and sun.', 'Available in painted colors to match the window and facade.', 'It blocks light and heat when lowered and adds privacy, and helps against dust and cold.']],
+        ['Why Madar is mentioned', ['Madar is an old Syrian brand in colored aluminum abajour, and is credited with the first Syrian factories for colored aluminum shutters, according to what is published about the Daaboul Industrial Group.', 'We install Madar abajour for windows and shops, and help you pick the color and system that suit your place.']],
+        ['Manual or motorized?', ['Manual (spring, cord or crank): simplest and cheaper, suiting small and medium openings.', 'Motorized with a remote: better for large openings and fronts; it needs a power source and ideally an emergency manual release for power cuts.']],
+        ['What to decide before ordering', ['Opening width and height, and the box position: inside, above or outside the opening.', 'Color, usually matched to the aluminum or the wall.', 'Manual or motorized, and solid or perforated slats for ventilation.', 'Send a photo of the window or front and its sizes on WhatsApp and we will suggest the best fit.']],
+      ],
+      faq: [
+        ['What is the difference between abajour and shutter?', 'None; they are two names for the same screen. "Abajour" is more used in parts of Syria, while "shutter" or "roller shutter" is common elsewhere.'],
+        ['Can an abajour be fitted to existing windows?', 'Usually yes, depending on space for the box above or outside the opening. Send a photo of the window to confirm.'],
+        ['Does a motorized abajour work in a power cut?', 'It is best to have an emergency manual release; ask about it when ordering according to the power situation in your area.'],
+      ],
+    },
+  },
 ];

@@ -566,7 +566,7 @@ export const glossaryPage = {
         ['قلّاب = تلت', 'يميل من الأعلى للتهوية.'],
         ['سحّاب = سلايد = انزلاقي', 'تنزلق الضلفة على سكّة ولا تحتاج مساحة للفتح.'],
         ['فولدينغ = بايفولد = طي', 'ضلف تُطوى وتتراصّ على جانب الفتحة لتفتحها كاملة.'],
-        ['شتر = رول شتر = ستارة أمان', 'ستارة تُلفّ وتُنزَل لحماية المحل أو النافذة، يدوية أو كهربائية.'],
+        ['شتر = رول شتر = أباجور = ستارة أمان', 'ستارة تُلفّ وتُنزَل لحماية المحل أو النافذة، يدوية أو كهربائية.'],
       ]],
       ['الواجهات والإكساء', [
         ['كيرتن وول = كارتن وول = جدار ستاري', 'واجهة زجاجية على هيكل ألمنيوم معلّقة على المبنى.'],
@@ -613,7 +613,7 @@ export const glossaryPage = {
         ['Tilt', 'Tips from the top for ventilation.'],
         ['Sliding', 'The panel glides on a track and needs no opening space.'],
         ['Folding (bi-fold)', 'Panels fold and stack to one side to open the whole opening.'],
-        ['Shutter = roller shutter', 'A roll-up screen protecting a shop or window, manual or motorized.'],
+        ['Shutter = roller shutter = abajour', 'A roll-up screen protecting a shop or window, manual or motorized.'],
       ]],
       ['Facades, railings and more', [
         ['Curtain wall', 'A glass facade on an aluminum frame hung on the building.'],
