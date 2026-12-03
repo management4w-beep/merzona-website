@@ -239,7 +239,7 @@ function footer(lang) {
 <p><a href="${href(lang, '/uae/')}">${esc(t.branchAe)}</a><br><a dir="ltr" href="tel:${ae.tel}">${ae.phoneDisplay}</a></p>
 <p><a dir="ltr" href="mailto:${company.email}">${esc(company.email)}</a></p>
 <p><a href="${href(lang, '/about/')}">${esc(t.nav.about)}</a><br><a href="${href(lang, '/guide/')}">${esc(t.nav.guide)}</a><br><a href="${href(lang, '/articles/')}">${esc(artUi[lang].nav)}</a><br><a href="${href(lang, '/glossary/')}">${esc(artUi[lang].glossaryNav)}</a><br><a href="${href(lang, '/projects/')}">${esc(projectsPage[lang].breadcrumb)}</a></p></div>
-</div><div class="wrap ft-bot">© ${YEAR} ${esc(lang === 'ar' ? company.fullAr : company.fullEn)}. ${esc(t.rights)}.</div></footer>`;
+</div><div class="wrap ft-bot">© ${YEAR} ${esc(lang === 'ar' ? company.fullAr : company.fullEn)}. ${esc(t.rights)}. · <a href="${BASE}/system/" rel="nofollow">${lang === 'ar' ? '🔐 دخول الموظفين والشركاء' : '🔐 Staff &amp; partners login'}</a></div></footer>`;
 }
 
 // ---------- أجسام الصفحات ----------
@@ -586,6 +586,23 @@ function renderReview() {
 <script>var s=new Set();document.querySelectorAll('figure').forEach(function(f){f.onclick=function(){var i=f.dataset.id;if(!i)return;f.classList.toggle('x');f.classList.contains('x')?s.add(i):s.delete(i);document.getElementById('n').textContent=s.size}});document.getElementById('cp').onclick=function(){var t=JSON.stringify(Array.from(s));(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){alert('تم النسخ، الصقها في رسالتك')},function(){prompt('انسخ القائمة',t)})}</script></body></html>`;
 }
 
+// 🔐 merzona.ae/system (2026-12-03 - حمدي: "بدي ياه يكون merzona.ae/system"): بوابة دخول الموظفين والشركاء.
+// الموقع ثابت، فما في كلمة سر هون أبدًا (أي حدا بيقدر يقرا كود الصفحة) - الصفحة بتنقل مباشرة لنظام ميرزونا،
+// والدخول الحقيقي (اسم مستخدم + كلمة مرور + موافقة الجهاز) محمي بسيرفر النظام.
+const SYSTEM_URL = 'https://management4w-beep.github.io/merzona-tool/Dashboard.html';
+function renderSystem() {
+  return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دخول الموظفين والشركاء — ميرزونا | Merzona Staff Login</title><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="refresh" content="1;url=${SYSTEM_URL}">
+<link rel="icon" type="image/png" href="${asset('img/favicon-32.png')}">
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0a2233;color:#fff;font-family:'Cairo',system-ui,Tahoma,sans-serif;text-align:center}
+.c{padding:2rem 1.5rem;max-width:420px}.c img{width:120px;height:auto;margin-bottom:1.2rem}h1{font-size:1.35rem;margin:.2rem 0}.en{opacity:.75;font-size:.95rem;margin:.2rem 0 1.4rem}
+a.b{display:inline-block;background:#fff;color:#0a2233;font-weight:700;text-decoration:none;padding:.8rem 1.6rem;border-radius:10px}p.s{opacity:.6;font-size:.8rem;margin-top:1.2rem}</style></head>
+<body><div class="c"><img src="${asset('img/logo-light.webp')}" alt="Merzona"><h1>🔐 دخول الموظفين والشركاء</h1><p class="en">Staff &amp; partners login</p>
+<a class="b" href="${SYSTEM_URL}">فتح نظام ميرزونا · Open the system</a><p class="s">عم ننقلك للنظام… · Redirecting…</p></div>
+<script>setTimeout(function(){ location.replace(${JSON.stringify(SYSTEM_URL)}); }, 400);</script></body></html>`;
+}
+
 // ---------- الكتابة ----------
 function write(rel, data) {
   const f = path.join(DIST, rel);
@@ -608,9 +625,10 @@ for (const page of PAGES) {
 }
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemapUrls.join('\n')}\n</urlset>\n`);
 write('review/index.html', renderReview());
+write('system/index.html', renderSystem());
 // ملف التحقق من ملكية الموقع في Google Search Console (لا تحذفه)
 write('googleeaa4937c2234d2e6.html', 'google-site-verification: googleeaa4937c2234d2e6.html');
-write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}${BASE}/sitemap.xml\n`);
+write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /system/\n\nSitemap: ${ORIGIN}${BASE}/sitemap.xml\n`);
 write('404.html', render404());
 write('.nojekyll', '');
 write('site.webmanifest', JSON.stringify({ name: company.fullEn, short_name: company.nameEn, lang: 'ar', dir: 'rtl', start_url: `${BASE}/`, display: 'browser', theme_color: '#0a2233', background_color: '#ffffff', icons: [{ src: `${BASE}/assets/img/icon-192.png`, sizes: '192x192', type: 'image/png' }] }));
