@@ -1,6 +1,10 @@
 // مقالات وقاموس مصطلحات: معلومات عامة عن المجال فقط، بدون أرقام أو ادعاءات عن الشركة.
 // تختلف تسميات المواد من مدينة لأخرى، فبعضها مذكور بصيغة "يُسمّى أحياناً".
 
+import { articlesBatch1 } from './articles2.mjs';
+import { articlesBatch2 } from './articles3.mjs';
+import { articlesBatch3 } from './articles4.mjs';
+
 export const labels = {
   ar: {
     nav: 'المقالات', glossaryNav: 'قاموس المصطلحات', breadcrumb: 'المقالات', breadcrumbGlossary: 'قاموس المصطلحات',
@@ -524,6 +528,8 @@ export const articles = [
     },
   },
 ];
+
+articles.push(...articlesBatch1, ...articlesBatch2, ...articlesBatch3);
 
 export const glossaryPage = {
   ar: {
