@@ -489,13 +489,15 @@ function jsonLd(lang, page) {
 }
 
 // ---------- الصفحة الكاملة ----------
+// عنوان الصفحة: إن زاد عن 62 حرفاً نحذف لاحقة الاسم (" | ...") حتى لا يقصّه غوغل.
+const seoTitle = (t) => { const s = String(t); if (s.length <= 62) return s; const i = s.lastIndexOf(' | '); return i > 20 ? s.slice(0, i) : s; };
 function head(lang, page, c) {
   const t = ui[lang], other = lang === 'ar' ? 'en' : 'ar';
   const canon = abs(lang, page.path);
   const og = absAsset('img/og-image.jpg');
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(c.title)}</title>
+<title>${esc(seoTitle(c.title))}</title>
 <meta name="description" content="${esc(shortDesc(c.desc))}">
 <link rel="canonical" href="${canon}">
 <link rel="alternate" hreflang="ar" href="${abs('ar', page.path)}">
@@ -505,7 +507,7 @@ function head(lang, page, c) {
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${esc(lang === 'ar' ? company.fullAr : company.fullEn)}">
-<meta property="og:title" content="${esc(c.title)}">
+<meta property="og:title" content="${esc(seoTitle(c.title))}">
 <meta property="og:description" content="${esc(c.desc)}">
 <meta property="og:url" content="${canon}">
 <meta property="og:image" content="${og}">
