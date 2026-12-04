@@ -447,4 +447,5 @@ html[lang=en] .prog{transform-origin:left}
 .ft li a,.ft p a,.ft .links a,.crumbs a,.links a{display:inline-block;padding-block:.5rem}
 .ft li{margin-bottom:0}
 .hero-compact h1{font-size:clamp(1.4rem,3.6vw,2.2rem)}
-.hero-compact .hero-in{padding-block:clamp(.9rem,2.4vw,1.6rem) clamp(2.6rem,7vw,4.4rem);align-items:start}
+.hero-compact{min-height:clamp(16rem,34vw,21rem)}
+.hero-compact .hero-in{padding-block:clamp(.9rem,2.4vw,1.6rem) clamp(2rem,5vw,3.2rem);align-items:start}
