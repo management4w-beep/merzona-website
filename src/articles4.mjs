@@ -11,16 +11,16 @@ export const articlesBatch3 = [
       sections: [
         ['قبل أن تبدأ', [
           'حدّد ما تريده: شبابيك وأبواب، أو درابزين أو شاور أو غير ذلك، وأعطِ كل غرفة اسماً أو رقماً.',
-          'اطلب ممن في سوريا (قريب أو وكيل موثوق) تصوير الفتحات وأخذ القياسات، واتبع دليل القياس في موقعنا.',
+          'نحن موجودون فعلياً في سوريا، فيمكننا معاينة البيت وأخذ القياسات بأنفسنا. وإن أردت عرض سعر أولياً قبل ذلك، يصوّر لنا قريب لك الفتحات ويقيسها حسب دليل القياس في موقعنا.',
           'جهّز مخططاً للشقة أو صوراً لكل غرفة قدر الإمكان.',
         ]],
-        ['من يتابع عنك؟', [
-          'اختر شخصاً موثوقاً يزور الموقع أثناء التنفيذ ويستلم العمل.',
-          'اتفق معه على صلاحياته: من يوقّع الموافقة على العرض، ومن يستلم العمل، ومن يدفع.',
+        ['نتعامل معك مباشرة', [
+          'تتفق معنا أنت مباشرة، ولا تحتاج إلى وسيط: نناقش المواصفات والسعر معك أينما كنت.',
+          'كل ما نحتاجه غالباً شخص يفتح لنا باب البيت ويستلم العمل عنك، قريب أو جار أو من تثق به.',
           'احتفظ بنسخة من العرض والمواصفات والصور عندك.',
         ]],
         ['كيف نتواصل معك؟', [
-          'يمكنك التواصل مع فرع دمشق عبر واتساب أينما كنت، وإرسال الصور والقياسات والاستفسارات.',
+          'تواصل مع فرع دمشق عبر واتساب أو الاتصال أينما كنت، وأرسل الصور والقياسات والاستفسارات.',
           'اطلب أن تكون المواصفات مكتوبة: نوع القطاع واللون والزجاج والملحقات وطريقة التركيب.',
         ]],
         ['نقاط تدقيق قبل الموافقة', [
@@ -31,8 +31,8 @@ export const articlesBatch3 = [
         ]],
       ],
       faq: [
-        ['هل أستطيع الموافقة على العرض من الخارج؟', 'يمكنك الاتفاق عبر واتساب، ويُنصح أن يكون لديك شخص موثوق في سوريا يتابع التنفيذ والاستلام.'],
-        ['كيف أتأكد من جودة العمل وأنا بعيد؟', 'اطلب صوراً ومقاطع أثناء التنفيذ وعند التسليم، وكلّف من يزور الموقع ليفحص الإغلاق والتشطيب.'],
+        ['هل أستطيع الموافقة على العرض من الخارج؟', 'نعم، نتفق معك مباشرة عبر واتساب أو الاتصال، ويكفي أن يكون هناك من يفتح البيت ويستلم العمل عنك.'],
+        ['كيف أتأكد من جودة العمل وأنا بعيد؟', 'يمكنك أن تطلب صوراً ومقاطع أثناء التنفيذ وعند التسليم، ويستطيع قريبك فحص الإغلاق والتشطيب عند الاستلام.'],
         ['هل تنفذون خارج دمشق؟', 'نخدم كامل الأراضي السورية، أرسل لنا موقع البيت للتأكد.'],
       ],
     },
@@ -42,14 +42,14 @@ export const articlesBatch3 = [
       h1: 'Fitting out your home in Syria while you are abroad',
       lead: 'Many Syrians abroad are preparing houses or apartments in Damascus and its countryside. Aluminum and glass work can be managed remotely if it is arranged clearly.',
       sections: [
-        ['Before you start', ['Decide what you want: windows and doors, railings, showers or other, and give each room a name or number.', 'Ask someone in Syria (a relative or trusted agent) to photograph the openings and take sizes, following the measuring guide on our site.', 'Prepare the apartment plan or photos of each room as far as possible.']],
-        ['Who follows up for you?', ['Choose a trusted person who visits the site during work and receives it.', 'Agree on their authority: who approves the quote, who receives the work and who pays.', 'Keep a copy of the quote, specifications and photos.']],
-        ['How we communicate with you', ['You can reach the Damascus branch on WhatsApp from anywhere and send photos, sizes and questions.', 'Ask for the specifications in writing: profile type, color, glass, accessories and installation method.']],
+        ['Before you start', ['Decide what you want: windows and doors, railings, showers or other, and give each room a name or number.', 'We are physically in Syria, so we can visit the house and measure it ourselves. If you want a rough quote first, a relative can photograph and measure the openings following the measuring guide on our site.', 'Prepare the apartment plan or photos of each room as far as possible.']],
+        ['We deal with you directly', ['You agree with us directly, with no middleman: we discuss specifications and price with you wherever you are.', 'All we usually need is someone to open the house door and receive the work for you: a relative, neighbor or anyone you trust.', 'Keep a copy of the quote, specifications and photos.']],
+        ['How we communicate with you', ['Reach the Damascus branch on WhatsApp or by phone from anywhere and send photos, sizes and questions.', 'Ask for the specifications in writing: profile type, color, glass, accessories and installation method.']],
         ['Checks before you approve', ['Whether the quote includes installation or materials only.', 'The pricing currency, quote validity and the agreed execution time.', 'What counts as a change after approval and how it is priced.', 'What is offered after handover, such as inspection and repair when needed.']],
       ],
       faq: [
-        ['Can I approve a quote from abroad?', 'You can agree over WhatsApp, and it is advisable to have a trusted person in Syria follow execution and receive the work.'],
-        ['How do I check quality from afar?', 'Ask for photos and clips during work and at handover, and have someone visit the site to check sealing and finishing.'],
+        ['Can I approve a quote from abroad?', 'Yes, we agree with you directly over WhatsApp or by phone, and it is enough that someone opens the house and receives the work for you.'],
+        ['How do I check quality from afar?', 'You can ask for photos and clips during work and at handover, and a relative can check sealing and finishing on receipt.'],
         ['Do you work outside Damascus?', 'We serve all Syrian territory; send us the location of the house to confirm.'],
       ],
     },
