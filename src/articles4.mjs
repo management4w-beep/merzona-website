@@ -629,10 +629,10 @@ export const articlesBatch3 = [
     slug: 'madar-aluminum-abajour-shutters',
     services: ['shutters', 'windows-doors', 'shopfronts'],
     ar: {
-      title: 'أباجور ألمنيوم (شتر) للشبابيك والمحال: الأنواع وطريقة الاختيار',
-      desc: 'دليل الأباجور الألمنيوم (الشتر أو الرول شتر): من الشرائح والعلبة والمجاري إلى اليدوي والكهربائي والألوان والعزل والأمان. نركّب أباجور مدار.',
-      h1: 'الأباجور الألمنيوم: كل ما تحتاجه قبل الطلب',
-      lead: 'يُسمّي السوريون الستارة المعدنية التي تُلفّ فوق الشباك أو واجهة المحل «أباجور»، ويسمّيها غيرهم شتر أو رول شتر. نركّب أباجور مدار من الألمنيوم الملوّن، وهذا الدليل يشرح لك مكوّناته وأنواعه وكيف تختار الأنسب.',
+      title: 'أباجور مدار ألمنيوم (شتر): الأنواع وطريقة الاختيار',
+      desc: 'دليل أباجور مدار الألمنيوم (الشتر أو الرول شتر): الشرائح والعلبة والمجاري، اليدوي والكهربائي، الألوان والعزل والأمان. نوفّره ونركّبه للشبابيك والمحال.',
+      h1: 'أباجور مدار الألمنيوم: كل ما تحتاجه قبل الطلب',
+      lead: 'يُسمّي السوريون الستارة المعدنية التي تُلفّ فوق الشباك أو واجهة المحل «أباجور»، ويسمّيها غيرهم شتر أو رول شتر. نوفّر ونركّب أباجور شركة مدار من الألمنيوم الملوّن، وهذا الدليل يشرح لك مكوّناته وأنواعه وكيف تختار الأنسب.',
       sections: [
         ['ما هو الأباجور وكيف يعمل؟', [
           'ستارة من شرائح ألمنيوم متصلة، تنزلق في مجريين جانبيين وتُلفّ حول محور داخل علبة فوق الفتحة.',
@@ -646,7 +646,7 @@ export const articlesBatch3 = [
           'الشريحة السفلية والأقفال: تغلق الأباجور بإحكام وتمنع رفعه من الخارج.',
           'آلية التشغيل: يدوية أو كهربائية بمحرك.',
         ]],
-        ['لماذا الألمنيوم؟', [
+        ['لماذا أباجور مدار الألمنيوم؟', [
           'خفيف الوزن ولا يصدأ كالحديد، فيتحمل الرطوبة والمطر والشمس.',
           'يتوفر بألوان مدهونة ثابتة تناسب لون الشباك والواجهة.',
           'يحجب الضوء والحرارة عند إنزاله ويزيد الخصوصية ويخفف الغبار والبرد.',
@@ -681,14 +681,14 @@ export const articlesBatch3 = [
       ],
     },
     en: {
-      title: 'Aluminum Abajour (Roller Shutters): Types and How to Choose',
-      desc: 'A guide to aluminum abajour (shutters, roller shutters): slats, box and guides, manual and motorized, colors, insulation and security. We install Madar abajour.',
-      h1: 'Aluminum abajour: all you need before ordering',
-      lead: 'Syrians call the metal screen rolled above a window or shop front an "abajour"; elsewhere it is a shutter or roller shutter. We install Madar abajour in colored aluminum, and this guide explains its parts, types and how to choose.',
+      title: 'Madar Aluminum Abajour (Shutters): Types and How to Choose',
+      desc: 'A guide to Madar aluminum abajour (shutters, roller shutters): slats, box and guides, manual and motorized, colors, insulation and security. We supply and install it.',
+      h1: 'Madar aluminum abajour: all you need before ordering',
+      lead: 'Syrians call the metal screen rolled above a window or shop front an "abajour"; elsewhere it is a shutter or roller shutter. We supply and install Madar abajour in colored aluminum, and this guide explains its parts, types and how to choose.',
       sections: [
         ['What is an abajour and how does it work?', ['A screen of connected aluminum slats that slide in two side guides and roll around a shaft inside a box above the opening.', 'Lowered, it closes the window or front; raised, it opens it.', 'Abajour, shutter and roller shutter are names for the same thing, depending on the dialect.']],
         ['Parts of an abajour', ['Slats: connected hollow aluminum pieces, often filled with insulating material to improve thermal and sound insulation.', 'Box: holds the shaft and the rolled slats, and sits inside, above or outside the opening.', 'Side guides: lead the slats up and down and hold them against wind.', 'Bottom rail and locks: close the abajour tightly and stop it being lifted from outside.', 'Operation: manual or motorized.']],
-        ['Why aluminum?', ['Light and does not rust like iron, so it tolerates moisture, rain and sun.', 'Available in painted colors that stay stable to match the window and facade.', 'It blocks light and heat when lowered, adds privacy and reduces dust and cold.', 'It adds security as an extra barrier in front of the opening.']],
+        ['Why Madar aluminum abajour?', ['Light and does not rust like iron, so it tolerates moisture, rain and sun.', 'Available in painted colors that stay stable to match the window and facade.', 'It blocks light and heat when lowered, adds privacy and reduces dust and cold.', 'It adds security as an extra barrier in front of the opening.']],
         ['Manual or motorized?', ['Manual (spring, cord or crank): simplest and cheaper, suiting small and medium openings.', 'Motorized with a remote: better for large openings and fronts; it needs a power source and ideally an emergency manual release for power cuts.']],
         ['Where it is used', ['Home windows and balconies, especially sunny sides and those facing the street.', 'Shop fronts, warehouses and workshops, closing and protecting them at night.', 'Holiday homes and houses left empty for long periods, to protect them.']],
         ['What to decide before ordering', ['Opening width and height, and the box position: inside, above or outside the opening.', 'Color, usually matched to the aluminum or the wall.', 'Manual or motorized, and solid or perforated slats for ventilation.', 'Send a photo of the window or front and its sizes on WhatsApp and we will suggest the best fit.']],
