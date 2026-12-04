@@ -260,7 +260,7 @@ function heroSlides() {
 
 function bodyHome(lang) {
   const t = ui[lang], c = pages.home[lang];
-  return `<section class="hero hero-compact"><div class="hero-bg" aria-hidden="true">${heroSlides()}<i class="gl g1"></i><i class="gl g2"></i><i class="gl g3"></i></div><div class="wrap hero-in"><div class="hero-t"><h1>${esc(c.h1)}</h1><p class="lead">${esc(c.lead)}</p></div></div></section>
+  return `<section class="hero hero-compact"><div class="hero-bg" aria-hidden="true">${heroSlides()}<i class="gl g1"></i><i class="gl g2"></i><i class="gl g3"></i></div><div class="wrap hero-in"><div class="hero-t"><h1>${esc(c.h1)}</h1>${c.lead ? `<p class="lead">${esc(c.lead)}</p>` : ''}</div></div></section>
 ${homeAbout(lang)}
 <section class="sec sec-alt" aria-labelledby="svc-h"><div class="wrap"><h2 id="svc-h">${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p>${mosaic(lang, 5)}<p class="more-c"><a href="${href(lang, '/services/')}">${esc(t.moreBtn)}</a></p></div></section>
 ${projectsTeaser(lang)}

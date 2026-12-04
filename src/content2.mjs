@@ -61,9 +61,9 @@ export const extraUi = {
     readGuide: 'اقرأ الدليل',
     moreAbout: 'تعرّف علينا',
     homeAboutH: 'من نحن',
-    aboutLead: 'ميرزونا شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج.',
+    aboutLead: 'ميرزونا شركة مقاولات متخصصة بالألمنيوم والزجاج: شبابيك وأبواب، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا وغيرها. تصميم وتوريد وتركيب، بفرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة.',
     aboutP: [
-      'تأسست عام 2023، ولها فرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة. نتولى العمل من الفكرة حتى التسليم: تصميم وتوريد وتركيب لمشاريع البيوت والفلل والمحال والمباني.',
+      'نتولى العمل من الفكرة حتى التسليم: تصميم وتوريد وتركيب لمشاريع البيوت والفلل والمحال والمباني.',
       'نعمل في نوافذ وأبواب الألمنيوم، والواجهات الزجاجية (كيرتن وول)، والدرابزين، وكبائن الشاور، والبرغولات، وأنظمة السحّاب والفولدينغ، بأنظمة منها الغرير وفيتروماكس.',
       'أعمالنا موثّقة بالفيديو على إنستغرام، ولكل مشروع صفحة فيها مكانه ومواصفاته كما نُفّذت فعلاً.',
     ],
@@ -86,9 +86,9 @@ export const extraUi = {
     readGuide: 'Read the guide',
     moreAbout: 'About us',
     homeAboutH: 'Who we are',
-    aboutLead: 'Merzona is a contracting company specialized in aluminum and glass works.',
+    aboutLead: 'Merzona is a contracting company specialized in aluminum and glass: windows and doors, glass facades, railings, shower cabins, pergolas and more. Design, supply and installation, with a branch in the Syrian Arab Republic and a branch in the United Arab Emirates.',
     aboutP: [
-      'Founded in 2023, with a branch in the Syrian Arab Republic and a branch in the United Arab Emirates. We take work from idea to handover: design, supply and installation for homes, villas, shops and buildings.',
+      'We take work from idea to handover: design, supply and installation for homes, villas, shops and buildings.',
       'We work in aluminum windows and doors, curtain wall glass facades, railings, shower cabins, pergolas, and sliding and folding systems, using systems that include Al Ghurair and Vetromax.',
       'Our work is documented on video on Instagram, and every project has a page with its location and specifications as actually built.',
     ],
