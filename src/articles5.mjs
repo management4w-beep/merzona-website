@@ -476,3 +476,84 @@ for (const a of articlesBatch4) {
   a.ar.faq.push(x.arFaq);
   a.en.faq.push(x.enFaq);
 }
+
+// مقال أنظمة السحاب: المواصفات من الكتالوج الفني في نظام ميرزونا (techcat)
+articlesBatch4.push({
+  slug: 'sliding-systems-technical-catalogue',
+  services: ['sliding-systems', 'windows-doors', 'curtain-wall'],
+  ar: {
+    title: 'أنظمة السحّاب من ميرزونا: X300 وX500 وجيدا وهمر ومواصفاتها',
+    desc: 'نعرض أنظمة السحّاب في كتالوجنا الفني: X300S وX500 وجيدا وهمر وتيكنال همر وGX وGlide وMontana وVetro، مع مواصفاتها الفعلية: العمق والعزل والزجاج والأوزان.',
+    h1: 'أنظمة السحّاب في الكتالوج الفني',
+    lead: 'نعمل بعدة أنظمة سحّاب تناسب كل ميزانية وكل فتحة، من الاقتصادي غير الحراري إلى الرفع والسحب والأنظمة النحيفة بعتبة مخفية. هذا ملخص لها بمواصفاتها كما هي في كتالوجنا الفني.',
+    sections: [
+      ['الأنظمة المحلية: X300S وX500 وجيدا وهمر وتيكنال همر', [
+        'X300S: نظام سحّاب للشبابيك بدرفتين على سكّتين.',
+        'X500: نظام سحّاب بدرفتين على سكّتين أيضاً، بمقاطع مختلفة عن X300S.',
+        'جيدا: سحّاب بواجهة ديكور منحنية بلون برونزي، لمن يريد شكلاً زخرفياً.',
+        'همر: نظام سحّاب بدرفتين على سكّتين.',
+        'تيكنال همر: يشبه همر، والدرفة سوداء على فريم رمادي.',
+      ]],
+      ['Technal GX وGXi: سحّاب بموديول 52 ملم', [
+        'الموديول 52 ملم، والتزجيج بزجاج مزدوج 20 إلى 26 ملم.',
+        'الدرف بوجوه مدوّرة وغطاء التقاء بشكل نقطة الدمعة.',
+        'GX بدون عزل حراري، وGXi هو النسخة الحرارية بعازل بولي أميد في الفريم والدرف.',
+      ]],
+      ['The Glide: رفع وسحب أو سحب عادي', [
+        'الفريم 110 ملم، والتزجيج مزدوج من 24 إلى 34 ملم.',
+        'رفع وسحب: مقطع الدرفة 85×65 ملم، وأقصى وزن للدرفة 420 كغ، ونسبة الارتفاع إلى العرض ≤ 2.5. الدرفة ترتفع عن الحاشية عند الحركة وتنزل لتحكم الإغلاق.',
+        'سحّاب عادي: بحركة أفقية بلا رفع، وأقصى وزن للدرفة 200 كغ، ونسبة الارتفاع إلى العرض ≤ 2.',
+      ]],
+      ['Montana 120: سحّاب حراري للخدمة الشاقة', [
+        'عمق الفريم 120 ملم، والعزل بولي أميد 16 ملم، والتزجيج المزدوج 24 ملم.',
+        'تصنيف H-HC40 للخدمة الشاقة، وتسرب الهواء ≤ 5.0 م³/س/م² عند 75 Pa، وتسرب المياه صفر.',
+        'قفل 3 نقاط، وخيار شبك ناموس، وصمام تصريف مياه.',
+      ]],
+      ['The Next: سحّاب حراري متعدد المسارات', [
+        'فريم ثنائي المسار 110 أو 125 ملم، وثلاثي المسار 181 أو 196 ملم.',
+        'العزل الحراري بولي أميد 34 ملم، والتزجيج من 24 إلى 40 ملم.',
+        'أقصى درفة: ارتفاع 3.5 م وعرض 2 م ووزن حتى 230 كغ، والأداء الحراري Uw بين 1.7 و1.9 W/m²K تقريباً.',
+      ]],
+      ['Vetro VS36 وVS44: نحيف بعتبة مخفية', [
+        'حتى 5 مسارات، بعتبة مدفونة تحت الأرضية (حجر أو ألمنيوم) أو مسار ظاهر.',
+        'بعزل حراري وخيارات زجاج مزدوج أو ثلاثي بحسب السلسلة، للواجهات الزجاجية الكبيرة بأقل خطوط.',
+      ]],
+      ['السحّاب الاقتصادي 10.5 سم', [
+        'نسخة عادية غير حرارية بعمق 105 ملم للاستعمالات العامة.',
+        'ونسخة حرارية بعمق 105 أو 120 ملم للمشاريع التي تحتاج عزلاً أعلى.',
+      ]],
+      ['كيف تختار النظام؟', [
+        'شبابيك البيوت العادية: X300S أو X500 أو همر، ونرشّح الأنسب بحسب الفتحة والشكل الذي تريده.',
+        'الشرفات والفتحات الكبيرة: Glide رفع وسحب أو Vetro، لأن الأوزان والعرض أكبر.',
+        'الأماكن الباردة أو الأكثر ضجيجاً: اختر نظاماً حرارياً مثل GXi أو Next مع زجاج مزدوج.',
+        'أرسل لنا قياسات الفتحة وصورها على واتساب لنقترح عليك الأنسب.',
+      ]],
+    ],
+    faq: [
+      ['كيف أختار بين X300S وX500؟', 'كلاهما سحّاب بدرفتين على سكّتين. أرسل لنا قياسات الفتحة وصورها ونحدد لك الأنسب منهما.'],
+      ['ما الفرق بين GX وGXi؟', 'المقاطع والشكل نفسهما، وGXi فيه عازل حراري بولي أميد، بينما GX بدون عزل حراري.'],
+      ['هل كل أنظمة السحّاب حرارية؟', 'لا، بعضها عادي غير حراري مثل GX والسحّاب 10.5 سم العادي، وبعضها حراري مثل GXi وNext وMontana وVetro.'],
+    ],
+  },
+  en: {
+    title: 'Merzona Sliding Systems: X300, X500, Gida, Hummer and Specs',
+    desc: 'The sliding systems in our technical catalogue: X300S, X500, Gida, Hummer, Technal Hummer, GX, Glide, Montana and Vetro, with real specs: depth, insulation, glass and weights.',
+    h1: 'Sliding systems in the technical catalogue',
+    lead: 'We work with several sliding systems to suit every budget and opening, from economical non-thermal types to lift-and-slide and slim systems with a concealed sill. This is a summary with the specs as in our technical catalogue.',
+    sections: [
+      ['Local systems: X300S, X500, Gida, Hummer, Technal Hummer', ['X300S: a sliding system for windows with two sashes on two tracks.', 'X500: also a two-sash, two-track sliding system, with different profiles from X300S.', 'Gida: a decorative sliding system with curved faces in bronze, for those who want an ornamental look.', 'Hummer: a sliding system with two sashes on two tracks.', 'Technal Hummer: similar to Hummer, with a black sash on a grey frame.']],
+      ['Technal GX and GXi: 52 mm module sliding', ['52 mm module, with 20 to 26 mm double glazing.', 'Sashes with rounded faces and a teardrop-shaped interlock cover.', 'GX has no thermal break, while GXi is the thermal version with a polyamide break in frame and sash.']],
+      ['The Glide: lift and slide or standard slide', ['110 mm frame with 24 to 34 mm double glazing.', 'Lift and slide: 85×65 mm sash section, maximum sash weight 420 kg, height-to-width ratio ≤ 2.5. The sash lifts off the seal while moving and lowers to lock tight.', 'Standard slide: horizontal movement with no lift, maximum sash weight 200 kg, height-to-width ratio ≤ 2.']],
+      ['Montana 120: heavy-duty thermal sliding', ['120 mm frame depth, 16 mm polyamide break and 24 mm double glazing.', 'H-HC40 heavy-duty rating, air leakage ≤ 5.0 m³/h/m² at 75 Pa and zero water leakage.', '3-point lock, optional insect screen and a water drainage valve.']],
+      ['The Next: multi-track thermal sliding', ['Two-track frame at 110 or 125 mm, three-track at 181 or 196 mm.', '34 mm polyamide thermal break and 24 to 40 mm glazing.', 'Maximum sash: 3.5 m high, 2 m wide, up to 230 kg, with Uw roughly 1.7 to 1.9 W/m²K.']],
+      ['Vetro VS36 and VS44: slim with a concealed sill', ['Up to 5 tracks, with the sill buried under the floor (stone or aluminum) or a visible track.', 'Thermally broken, with double or triple glass options depending on the series, for large glass fronts with the fewest lines.']],
+      ['Economical 10.5 cm sliding', ['A standard non-thermal version at 105 mm depth for general use.', 'And a thermal version at 105 or 120 mm depth for projects needing more insulation.']],
+      ['How to choose a system', ['Ordinary home windows: X300S, X500 or Hummer, and we recommend the best by opening and the look you want.', 'Balconies and large openings: Glide lift and slide or Vetro, since weights and widths are greater.', 'Colder or noisier places: choose a thermal system such as GXi or Next with double glass.', 'Send us the opening sizes and photos on WhatsApp and we will suggest the best fit.']],
+    ],
+    faq: [
+      ['How do I choose between X300S and X500?', 'Both are two-sash, two-track sliding. Send us the opening sizes and photos and we will pick the right one.'],
+      ['What is the difference between GX and GXi?', 'The profiles and look are the same; GXi has a polyamide thermal break, while GX has none.'],
+      ['Are all sliding systems thermal?', 'No. Some are standard non-thermal, such as GX and the standard 10.5 cm slide, and some are thermal, such as GXi, Next, Montana and Vetro.'],
+    ],
+  },
+});
