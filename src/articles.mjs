@@ -4,6 +4,7 @@
 import { articlesBatch1 } from './articles2.mjs';
 import { articlesBatch2 } from './articles3.mjs';
 import { articlesBatch3 } from './articles4.mjs';
+import { articlesBatch4 } from './articles5.mjs';
 
 export const labels = {
   ar: {
@@ -529,7 +530,7 @@ export const articles = [
   },
 ];
 
-articles.push(...articlesBatch1, ...articlesBatch2, ...articlesBatch3);
+articles.push(...articlesBatch1, ...articlesBatch2, ...articlesBatch3, ...articlesBatch4);
 
 export const glossaryPage = {
   ar: {

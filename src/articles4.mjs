@@ -113,7 +113,7 @@ export const articlesBatch3 = [
       title: 'ما الذي يحدد سعر أعمال الألمنيوم والزجاج؟ العوامل التي تغيّر العرض',
       desc: 'سعر الشباك أو الدرابزين أو الواجهة يتغير بحسب القطاع والزجاج والمساحة والملحقات وعملة التسعير. افهم العوامل لتقارن العروض بشكل عادل.',
       h1: 'لماذا تختلف الأسعار؟ العوامل التي تحدد العرض',
-      lead: 'قد تحصل على عرضين لنفس الشباك بسعرين مختلفين. السبب عادة اختلاف في المواصفات لا في الشباك نفسه، وفهم هذه العوامل يساعدك على المقارنة العادلة.',
+      lead: 'قد تحصل على عرضين لنفس الشباك بسعرين مختلفين. السبب عادة اختلاف في المواصفات لا في الشباك نفسه. والعاملان الأكبر تأثيراً هما نوع السيستم (الألمنيوم) ونوع الفتح (سحّاب أو مفصلي أو فولدينغ...)، وفهم بقية العوامل يساعدك على المقارنة العادلة.',
       sections: [
         ['العوامل الرئيسية', [
           'نوع القطاع وسماكته وإن كان بقطع حراري أم عادي.',
@@ -147,7 +147,7 @@ export const articlesBatch3 = [
       title: 'What Determines the Price of Aluminum and Glass Work?',
       desc: 'The price of a window, railing or facade changes with the profile, glass, area, accessories and pricing currency. Understand the factors to compare quotes fairly.',
       h1: 'Why do prices differ? What shapes a quote',
-      lead: 'You may get two quotes for the same window at different prices. The reason is usually a difference in specification, not in the window itself, and understanding the factors helps you compare fairly.',
+      lead: 'You may get two quotes for the same window at different prices. The reason is usually a difference in specification, not in the window itself. The two biggest factors are the system type (the aluminum system) and the opening type (sliding, hinged, folding...), and understanding the other factors helps you compare fairly.',
       sections: [
         ['Main factors', ['Profile type and thickness, and whether it has a thermal break.', 'Glass type: single or double, tempered or laminated, and thickness.', 'Area and dimensions; very large openings need reinforcement.', 'Opening system: sliding, hinged, folding or other.', 'Accessories: locks, handles, wheels, hinges and gaskets.', 'Paint, color and texture.']],
         ['Execution factors', ['Whether the quote includes measuring, installation and finishing around the opening.', 'Site difficulty: floor height and access.', 'Time, warranty and after-handover service.']],
@@ -170,13 +170,13 @@ export const articlesBatch3 = [
       lead: 'لكل مادة مزايا وحدود. الألمنيوم هو الأكثر انتشاراً اليوم، لكن معرفة الفروق تساعدك على الاختيار.',
       sections: [
         ['الألمنيوم', [
-          'خفيف ومتين ولا يصدأ ولا ينتفخ، ويعطي إطارات نحيفة وزجاجاً كبيراً.',
+          'معدن خفيف ومتين لا يصدأ ولا ينتفخ، يعطي إطارات نحيفة وزجاجاً كبيراً، وتبقى ألوانه ثابتة ويتحمل الحرارة والأوزان لسنوات طويلة مع الإكسسوارات الصحيحة.',
           'قليل العناية، وأنظمته متنوعة (سحّاب، فولدينغ، مفصلي).',
           'يوصل الحرارة، فيُفضّل القطاع ذو القطع الحراري في البرد.',
         ]],
         ['PVC (بلاستيك)', [
-          'عزل حراري جيد بطبيعته وسعر معقول عادة.',
-          'إطاراته أسمك من الألمنيوم، وقد تتأثر بالحرارة الشديدة والشمس بحسب الجودة.',
+          'مادة شبه بلاستيكية، عزلها الحراري جيد بطبيعتها وسعرها معقول عادة.',
+          'لا تتحمل كميات زجاج كبيرة ومواصفات عالية كما يتحمل الألمنيوم، وإطاراتها أسمك، وقد تتأثر بالحرارة الشديدة والشمس بحسب الجودة.',
         ]],
         ['الخشب', [
           'مظهر دافئ وكلاسيكي وعزل جيد.',
@@ -204,7 +204,7 @@ export const articlesBatch3 = [
       lead: 'Each material has strengths and limits. Aluminum is the most common today, but knowing the differences helps you choose.',
       sections: [
         ['Aluminum', ['Light and durable, does not rust or swell, and gives slim frames and large glass.', 'Low maintenance, with varied systems (sliding, folding, hinged).', 'It conducts heat, so a thermal break profile is preferable in cold areas.']],
-        ['PVC (plastic)', ['Good natural thermal insulation and usually a reasonable price.', 'Frames are thicker than aluminum and may be affected by strong heat and sun depending on quality.']],
+        ['PVC (plastic)', ['A semi-plastic material with good natural thermal insulation and usually a reasonable price.', 'It cannot carry large glass areas and high specifications like aluminum, its frames are thicker, and it may be affected by strong heat and sun depending on quality.']],
         ['Wood', ['Warm, classic look and good insulation.', 'Needs periodic care (paint and protection) and may be affected by moisture.']],
         ['Iron', ['Very strong, used for heritage and security doors and windows.', 'Rusts if not well protected, is heavy and insulates poorly.']],
         ['How to choose', ['Want lightness, durability, varied systems and low upkeep: aluminum.', 'Want a heritage look: wood or wrought iron, which can be combined with aluminum.', 'Need an opinion for your place? Send photos of your home on WhatsApp.']],
@@ -644,7 +644,7 @@ export const articlesBatch3 = [
           'يحجب الضوء والحرارة عند إنزاله ويزيد الخصوصية، ويساعد على الحماية من الغبار والبرد.',
         ]],
         ['مدار: لماذا يُذكر؟', [
-          'مدار علامة سورية قديمة في صناعة الأباجور الألمنيوم الملوّن، وتُنسب إليها أول مصانع الستائر الألمنيوم الملوّنة في سوريا، بحسب ما يُنشر عن مجموعة دعبول الصناعية.',
+          'مدار أبجور شركة سورية تأسست عام 1985 ضمن مجموعة دعبول الصناعية، وتُعرف بأنها رائدة في صناعة الأباجور الألمنيوم الملوّن في سوريا، ومقرها في أشرفية صحنايا بريف دمشق.',
           'نركّب أباجور مدار للشبابيك والمحال، ونساعدك على اختيار اللون والنظام المناسب لمكانك.',
         ]],
         ['يدوي أم كهربائي؟', [
@@ -672,7 +672,7 @@ export const articlesBatch3 = [
       sections: [
         ['What is an abajour?', ['A screen of connected aluminum slats that slides in two side guides and rolls into a box above the opening. Lowered, it closes the window or front; raised, it opens it.', 'Abajour, shutter and roller shutter are names for the same thing, depending on the dialect.']],
         ['Why aluminum?', ['Light and does not rust like iron, so it tolerates moisture, rain and sun.', 'Available in painted colors to match the window and facade.', 'It blocks light and heat when lowered and adds privacy, and helps against dust and cold.']],
-        ['Why Madar is mentioned', ['Madar is an old Syrian brand in colored aluminum abajour, and is credited with the first Syrian factories for colored aluminum shutters, according to what is published about the Daaboul Industrial Group.', 'We install Madar abajour for windows and shops, and help you pick the color and system that suit your place.']],
+        ['Why Madar is mentioned', ['Madar Abjour is a Syrian company founded in 1985 within the Daaboul Industrial Group, known as a pioneer in colored aluminum shutters in Syria, based in Ashrafiyat Sahnaya in rural Damascus.', 'We install Madar abajour for windows and shops, and help you pick the color and system that suit your place.']],
         ['Manual or motorized?', ['Manual (spring, cord or crank): simplest and cheaper, suiting small and medium openings.', 'Motorized with a remote: better for large openings and fronts; it needs a power source and ideally an emergency manual release for power cuts.']],
         ['What to decide before ordering', ['Opening width and height, and the box position: inside, above or outside the opening.', 'Color, usually matched to the aluminum or the wall.', 'Manual or motorized, and solid or perforated slats for ventilation.', 'Send a photo of the window or front and its sizes on WhatsApp and we will suggest the best fit.']],
       ],

@@ -1,0 +1,478 @@
+// مقالات إضافية (الدفعة 4): من خبرة الفريق. معلومات عامة عن المجال بدون أرقام أسعار أو وعود.
+export const articlesBatch4 = [
+  {
+    slug: 'aluminum-glass-project-duration',
+    services: ['windows-doors', 'curtain-wall', 'maintenance'],
+    ar: {
+      title: 'كم يستغرق تصنيع وتركيب الألمنيوم والزجاج؟ ما الذي يحدد المدة',
+      desc: 'مدة تنفيذ الشبابيك والواجهات تعتمد على الكمية وجاهزية الموقع، والزجاج غالباً يأخذ الوقت الأكبر. تعرّف على ما يحدد المدة وكيف تختصرها.',
+      h1: 'كم تستغرق أعمال الألمنيوم والزجاج؟',
+      lead: 'سؤال يطرحه كل زبون تقريباً، وجوابه ليس رقماً ثابتاً. المدة تختلف من مشروع لآخر بحسب ثلاثة عوامل رئيسية، والزجاج في أغلب الأحيان هو الذي يأخذ الوقت الأكبر.',
+      sections: [
+        ['العوامل التي تحدد المدة', [
+          'الكمية: عدد الفتحات ومساحتها الإجمالية، فمشروع من فتحة أو فتحتين غير مشروع فيلا كاملة.',
+          'جاهزية الموقع: هل أنهيت البناء والبياض حول الفتحات وصارت المقاسات نهائية. فالموقع غير الجاهز يؤخر القياس والتركيب.',
+          'الزجاج: غالباً هو الأطول وقتاً، خاصة السيكوريت والمزدوج والأنواع الخاصة، لأنه يُقصّ بقياس نهائي ثم يُعالج.',
+        ]],
+        ['لماذا الزجاج يأخذ الوقت الأكبر؟', [
+          'الزجاج يُصنَّع بعد تثبيت القياسات النهائية، ولا يمكن تعديله بعد التصنيع.',
+          'يمر بمراحل قص وتسوية حواف وتقسية أو تركيب مزدوج، وقد يُطلب من المصنع.',
+          'لذلك يُنصح بتأكيد القياسات مبكراً حتى يبدأ طلب الزجاج في أسرع وقت.',
+        ]],
+        ['كيف تختصر المدة؟', [
+          'جهّز الفتحات وأنهِ البياض والأعمال حولها قبل القياس النهائي.',
+          'أكّد المواصفات (النظام والزجاج واللون) قبل بدء التصنيع حتى لا تتأخر بتعديلها.',
+          'تواصل معنا مبكراً، فأعمال الألمنيوم تُقاس قبل التشطيب كما في مقالنا عن ترتيب الأعمال.',
+        ]],
+        ['كيف تحصل على تقدير؟', [
+          'أرسل لنا صور الفتحات وقياساتها التقريبية وحالة الموقع على واتساب.',
+          'نعطيك تقديراً بحسب كمية العمل وجاهزية الموقع ونوع الزجاج.',
+        ]],
+      ],
+      faq: [
+        ['هل يمكن البدء بالألمنيوم قبل الزجاج؟', 'نعم، يُصنَّع الإطار ويُجهَّز مع طلب الزجاج في الوقت نفسه، ثم يُركَّب الزجاج عند وصوله.'],
+        ['لماذا لا تعطون مدة ثابتة؟', 'لأن المدة تتغير بحسب الكمية وجاهزية الموقع ونوع الزجاج، ونفضّل تقديراً صادقاً على وعد غير دقيق.'],
+      ],
+    },
+    en: {
+      title: 'How Long Do Aluminum and Glass Works Take?',
+      desc: 'Execution time depends on quantity and site readiness, and glass usually takes the longest. Learn what sets the time and how to shorten it.',
+      h1: 'How long do aluminum and glass works take?',
+      lead: 'Nearly every customer asks this, and the answer is not a fixed number. Time varies by project across three main factors, and glass is most often what takes the longest.',
+      sections: [
+        ['What sets the time', ['Quantity: the number of openings and their total area; one or two openings differ from a full villa.', 'Site readiness: whether construction and plastering around the openings are finished and the sizes are final. A site that is not ready delays measuring and installation.', 'Glass: it is often the longest item, especially tempered, double and special types, because it is cut to final size and then processed.']],
+        ['Why does glass take longest?', ['Glass is made after the final sizes are fixed and cannot be changed after manufacture.', 'It goes through cutting, edge finishing and tempering or double-glazing assembly, and may be ordered from the factory.', 'So it is advised to confirm sizes early so the glass order starts as soon as possible.']],
+        ['How to shorten the time', ['Prepare the openings and finish plastering and works around them before final measuring.', 'Confirm specifications (system, glass and color) before manufacturing starts so changes do not delay you.', 'Contact us early, since aluminum works are measured before finishing, as in our article on work order.']],
+        ['How to get an estimate', ['Send us photos of the openings, approximate sizes and the state of the site on WhatsApp.', 'We give an estimate based on the amount of work, site readiness and glass type.']],
+      ],
+      faq: [
+        ['Can aluminum start before glass?', 'Yes, the frame is made while the glass is ordered at the same time, and the glass is fitted when it arrives.'],
+        ['Why do you not give a fixed time?', 'Because time changes with quantity, site readiness and glass type, and we prefer an honest estimate to an inaccurate promise.'],
+      ],
+    },
+  },
+  {
+    slug: 'install-aluminum-before-finishing-works',
+    services: ['windows-doors', 'sliding-systems', 'curtain-wall'],
+    ar: {
+      title: 'الألمنيوم قبل التشطيب: لماذا تركّب الشبابيك قبل الدهان والأرضيات؟',
+      desc: 'تركيب الألمنيوم والشبابيك قبل التشطيب يمنع دخول الغبار والهواء والماء والحشرات والطيور إلى البيت أثناء الأعمال. تعرّف على ترتيب الأعمال الأمثل.',
+      h1: 'الألمنيوم قبل التشطيب: ترتيب الأعمال الصحيح',
+      lead: 'يسأل كثيرون: هل أركّب الشبابيك بعد الدهان والأرضيات؟ الجواب في الغالب: قبل التشطيب. وهذا ما يحمي بيتك أثناء العمل ويوفر عليك الإصلاحات.',
+      sections: [
+        ['لماذا قبل التشطيب؟', [
+          'يمنع دخول الغبار والهواء والماء إلى البيت أثناء أعمال الدهان والأرضيات والكهرباء.',
+          'يمنع دخول الحشرات والطيور التي قد تعشش أو تتلف الأعمال.',
+          'يحمي الأعمال الجديدة من الرطوبة والمطر ويؤمّن المكان.',
+        ]],
+        ['ترتيب مقترح للأعمال', [
+          'ينتهي البناء والبياض الخشن حول الفتحات وتُحدَّد المقاسات النهائية.',
+          'يُصنَّع الألمنيوم والزجاج ويُركَّب لإغلاق الغلاف الخارجي.',
+          'بعدها تبدأ التشطيبات الداخلية: دهان وأرضيات وكهرباء إضافية.',
+        ]],
+        ['ما الذي تنتبه له؟', [
+          'احمِ الزجاج والإطار أثناء التشطيب بغطاء وشريط واقٍ حتى لا يتلطخ أو يُخدش.',
+          'تأكد أن البياض حول الفتحة مستوٍ حتى لا يظهر فراغ بين الإطار والجدار.',
+          'اتفق مسبقاً على موعد التركيب مع مواعيد بقية العمال.',
+        ]],
+        ['حالات خاصة', [
+          'في الشاور والمرايا والزجاج الداخلي: تُركَّب بعد الأرضيات والبلاط وتشطيب الجدران لأن قياسها يعتمد على الأسطح النهائية.',
+          'الدرابزين: يفضَّل تثبيته بعد الأرضيات النهائية للدرج.',
+        ]],
+      ],
+      faq: [
+        ['هل يتضرر الألمنيوم أثناء أعمال التشطيب؟', 'يمكن حمايته بأغطية وشريط واقٍ، وقد يتسخ بالدهان أو الجبس إن لم يُغطَّ.'],
+        ['هل أنتظر انتهاء كل شيء لأركّب الشبابيك؟', 'لا، الأفضل تركيبها مبكراً بعد انتهاء البياض حول الفتحات.'],
+      ],
+    },
+    en: {
+      title: 'Fit Aluminum Before Finishing Works: Why and Order',
+      desc: 'Fitting aluminum and windows before finishing keeps dust, air, water, insects and birds out during works. Learn the best order of work.',
+      h1: 'Aluminum before finishing: the right order of work',
+      lead: 'Many ask: should I fit the windows after painting and floors? The answer is mostly: before finishing. That protects your house during work and saves you repairs.',
+      sections: [
+        ['Why before finishing?', ['It keeps dust, air and water out during painting, floors and electrical works.', 'It keeps out insects and birds that may nest or damage the work.', 'It protects new works from moisture and rain and secures the place.']],
+        ['Suggested order of work', ['Construction and rough plaster around the openings finish and final sizes are set.', 'Aluminum and glass are made and fitted to close the outer shell.', 'Then interior finishing starts: paint, floors and extra electrical work.']],
+        ['What to watch', ['Protect the glass and frame during finishing with a cover and protective tape so they do not get stained or scratched.', 'Make sure the plaster around the opening is level so no gap shows between frame and wall.', 'Agree the installation date beforehand with the other trades.']],
+        ['Special cases', ['Showers, mirrors and interior glass: fitted after floors, tiles and wall finishing because their size depends on the final surfaces.', 'Railings: best fixed after the final stair floors.']],
+      ],
+      faq: [
+        ['Can aluminum get damaged during finishing?', 'It can be protected with covers and tape, and may get dirty with paint or plaster if left uncovered.'],
+        ['Should I wait for everything to finish before fitting windows?', 'No, it is better to fit them early after plastering around the openings.'],
+      ],
+    },
+  },
+  {
+    slug: 'common-mistakes-aluminum-fabrication-installation',
+    services: ['windows-doors', 'sliding-systems', 'maintenance'],
+    ar: {
+      title: 'أخطاء شائعة في تصنيع الألمنيوم والزجاج وكيف تتجنبها',
+      desc: 'أشيع أخطاء الشبابيك والأبواب: التفصيل غير المحترف واستعمال إكسسوارات غير مناسبة. تعرّف على علاماتها وكيف تتجنبها قبل أن تدفع.',
+      h1: 'أخطاء شائعة في الألمنيوم والزجاج',
+      lead: 'نرى في الصيانة مشاكل تتكرر، وأغلبها يعود إلى سببين: تفصيل غير محترف، واستعمال إكسسوارات غير مناسبة. معرفتها تساعدك على اختيار الشغل الصحيح من البداية.',
+      sections: [
+        ['١. التفصيل غير المحترف', [
+          'قصّ القطاعات بزوايا غير دقيقة فتظهر فراغات في الزوايا.',
+          'قياس خاطئ للفتحة فيدخل الهواء أو لا تُغلق الضلفة بإحكام.',
+          'تثبيت الإطار بمثبتات ضعيفة أو غير مستوٍ فتثقل حركة الضلف.',
+          'عدم مراعاة وزن الزجاج في اختيار القطاع.',
+        ]],
+        ['٢. إكسسوارات غير مناسبة', [
+          'عجلات ضعيفة لا تتحمل وزن الضلف فتتآكل وتثقل الحركة.',
+          'أقفال ومقابض رديئة تتكسر أو تتراخى بسرعة.',
+          'جوانات (مطاط) سيئة النوعية تتصلب وتتشقق فيدخل الهواء والغبار.',
+        ]],
+        ['كيف تتجنبها؟', [
+          'اطلب المواصفات مكتوبة: نوع القطاع والإكسسوارات والزجاج، وقارن العروض عليها لا على السعر وحده.',
+          'اسأل عن نوع العجلات والأقفال والجوانات المستعملة وماركتها.',
+          'تأكد من وجود قياس نهائي في الموقع قبل التصنيع.',
+          'افحص العمل عند التسليم: الإغلاق والحركة والتشطيب.',
+        ]],
+        ['كيف تميّز الشغل الجيد؟', [
+          'الضلف تتحرك بسلاسة وتُغلق بإحكام دون احتكاك.',
+          'الزوايا متقنة والتشطيب نظيف دون فراغات.',
+          'الإكسسوارات متينة والجوانات سليمة وكاملة المحيط.',
+        ]],
+      ],
+      faq: [
+        ['هل الإكسسوارات مهمة إلى هذه الدرجة؟', 'نعم، فالإكسسوارات الصحيحة والممتازة هي ما يجعل الألمنيوم يدوم ويبقى سلساً لسنوات.'],
+        ['كيف أعرف أن الشغل غير محترف قبل أن يتضرر؟', 'اطلب مقارنة المواصفات واسأل عن الإكسسوارات، وراقب دقة الزوايا والإغلاق عند التسليم.'],
+      ],
+    },
+    en: {
+      title: 'Common Mistakes in Aluminum and Glass Work and How to Avoid Them',
+      desc: 'The most common window and door faults: unprofessional fabrication and unsuitable accessories. Learn their signs and how to avoid them before you pay.',
+      h1: 'Common mistakes in aluminum and glass work',
+      lead: 'In maintenance we see the same problems repeatedly, and most trace back to two causes: unprofessional fabrication and unsuitable accessories. Knowing them helps you choose good work from the start.',
+      sections: [
+        ['1. Unprofessional fabrication', ['Profiles cut at inaccurate angles, leaving gaps at the corners.', 'A wrong opening measurement, so air gets in or the sash does not seal.', 'A frame fixed with weak anchors or not level, making the sashes heavy to move.', 'Ignoring the glass weight when choosing the profile.']],
+        ['2. Unsuitable accessories', ['Weak wheels that cannot carry the sash weight, wearing out and making movement heavy.', 'Poor locks and handles that break or loosen quickly.', 'Poor-quality gaskets (rubber) that harden and crack, letting in air and dust.']],
+        ['How to avoid them', ['Ask for the specifications in writing: profile, accessories and glass, and compare quotes on them, not on price alone.', 'Ask about the type and make of the wheels, locks and gaskets used.', 'Make sure a final measurement is taken on site before manufacturing.', 'Inspect the work at handover: sealing, movement and finishing.']],
+        ['How to recognize good work', ['Sashes move smoothly and close tightly without rubbing.', 'Corners are neat and the finish is clean with no gaps.', 'Accessories are sturdy and the gaskets are sound and continuous all round.']],
+      ],
+      faq: [
+        ['Are accessories really that important?', 'Yes, correct, high-quality accessories are what make aluminum last and stay smooth for years.'],
+        ['How do I tell the work is unprofessional before it fails?', 'Ask for a specification comparison and about accessories, and check corner accuracy and sealing at handover.'],
+      ],
+    },
+  },
+  {
+    slug: 'fogged-double-glazing-moisture-inside',
+    services: ['windows-doors', 'maintenance', 'curtain-wall'],
+    ar: {
+      title: 'رطوبة داخل الزجاج المزدوج: ماذا تعني وما الحل؟',
+      desc: 'عندما تتجمع الرطوبة أو الضباب داخل لوحي الزجاج المزدوج، فهذا يعني أن الإحكام الداخلي فُقد. تعرّف على الأسباب والحل ومتى تبدّل الوحدة.',
+      h1: 'ضباب أو رطوبة بين لوحي الزجاج',
+      lead: 'إذا رأيت ضباباً أو قطرات ماء بين لوحي الزجاج المزدوج لا يمكن مسحها من الخارج، فالمشكلة داخل الوحدة نفسها وليست في تنظيفها.',
+      sections: [
+        ['كيف تعرف أن المشكلة داخل الزجاج؟', [
+          'يظهر ضباب أو قطرات أو بقع بين اللوحين، ولا يزول عند مسح الوجهين.',
+          'تظهر عادة في الصباح أو مع تغير الحرارة بين الداخل والخارج.',
+        ]],
+        ['لماذا تحدث؟', [
+          'عندما تتجمع الرطوبة داخل الوحدة يعني أن الإحكام الداخلي بين اللوحين فُقد.',
+          'من أسبابها: عيب في اللصق أو الفاصل، أو تعرض الحواف لماء راكد مستمر، أو تركيب غير سليم يضغط على الوحدة.',
+        ]],
+        ['هل يمكن إصلاحها؟', [
+          'غالباً لا يُصلح بتنظيف، والحل الأكثر ثباتاً هو تبديل الوحدة الزجاجية المضبّبة بوحدة جديدة بنفس المقاس.',
+          'الإطار يبقى في العادة، ويُبدَّل الزجاج فقط.',
+        ]],
+        ['كيف تتجنبها؟', [
+          'اختر زجاجاً مزدوجاً بجودة جيدة وتركيباً صحيحاً مع تصريف مياه في الإطار.',
+          'تأكد أن الزجاج لا يجلس في ماء راكد داخل الإطار.',
+          'أرسل لنا صورة الضباب وقياس الزجاج على واتساب لنحدد البديل.',
+        ]],
+      ],
+      faq: [
+        ['هل يؤثر الضباب على العزل؟', 'نعم، فمعناه فقدان إحكام الوحدة، ويضعف العزل مع الوقت.'],
+        ['هل أحتاج لتبديل الشباك كله؟', 'غالباً لا، يكفي تبديل وحدة الزجاج إذا كان الإطار سليماً.'],
+      ],
+    },
+    en: {
+      title: 'Moisture Inside Double Glazing: What It Means and the Fix',
+      desc: 'When moisture or fog collects between the two panes of a double glazed unit, its inner seal has been lost. Learn the causes, the fix and when to replace the unit.',
+      h1: 'Fog or moisture between the panes',
+      lead: 'If you see fog or water drops between the panes of double glass that cannot be wiped from outside, the problem is inside the unit itself, not in cleaning.',
+      sections: [
+        ['How to tell the problem is inside the glass', ['Fog, drops or marks appear between the panes and do not go when you wipe both faces.', 'They usually show in the morning or when the temperature differs between inside and outside.']],
+        ['Why does it happen?', ['Moisture gathering inside the unit means the inner seal between the panes has been lost.', 'Causes include a defect in the bonding or spacer, edges sitting in standing water, or incorrect installation putting pressure on the unit.']],
+        ['Can it be repaired?', ['It is usually not fixed by cleaning, and the most lasting fix is replacing the fogged glass unit with a new one of the same size.', 'The frame normally stays, and only the glass is replaced.']],
+        ['How to avoid it', ['Choose good-quality double glass and correct installation with drainage in the frame.', 'Make sure the glass does not sit in standing water inside the frame.', 'Send us a photo of the fogging and the glass size on WhatsApp and we will arrange the replacement.']],
+      ],
+      faq: [
+        ['Does fog affect insulation?', 'Yes, it means the unit has lost its seal, and insulation weakens over time.'],
+        ['Do I need to replace the whole window?', 'Usually not; replacing the glass unit is enough if the frame is sound.'],
+      ],
+    },
+  },
+  {
+    slug: 'shower-glass-breaking-causes',
+    services: ['shower-cabins', 'maintenance', 'glass-partitions'],
+    ar: {
+      title: 'لماذا ينكسر زجاج الشاور بعد فترة؟ الأسباب وكيف تتجنبها',
+      desc: 'انكسار زجاج الشاور بعد مدة غالباً سببه تركيب غير صحيح. تعرّف على الأسباب الشائعة وكيف تتجنبها عند تركيب كبينة شاور زجاجية.',
+      h1: 'كسر زجاج الشاور بعد فترة: السبب غالباً التركيب',
+      lead: 'قد يمر عام أو أكثر ثم ينكسر زجاج الشاور فجأة. الزجاج المقسّى متين، وفي أغلب الحالات يكون سبب الكسر عدم التركيب الصحيح لا جودة الزجاج وحدها.',
+      sections: [
+        ['أسباب الكسر الشائعة', [
+          'تركيب غير صحيح: ضغط على الزجاج من المثبتات أو ملامسته للجدار أو الأرض أو معدن آخر.',
+          'عدم ترك الفراغ اللازم حول اللوح، فيتعرض لشدّ عند تغير الحرارة والرطوبة.',
+          'مثبتات ومفصلات ضعيفة لا تتحمل وزن الباب فيهبط ويضغط على الحواف.',
+          'حواف مخدوشة أو مقطوعة بعد التقسية فتصير نقطة ضعف.',
+        ]],
+        ['كيف يُمنع ذلك؟', [
+          'قياس دقيق للجدران وترك فراغات مناسبة، وحسابها عند تفصيل الزجاج.',
+          'مثبتات ومفصلات متينة مناسبة لوزن الزجاج وسماكته.',
+          'عدم تلامس الزجاج مع الجدار أو الأرضية مباشرة، واستعمال فواصل مطاطية أو بلاستيكية.',
+          'تركيب بيد خبيرة وليس على عجل.',
+        ]],
+        ['نصائح بعد التركيب', [
+          'لا تعلّق أوزاناً على باب الزجاج أو تضغط عليه بقوة.',
+          'تأكد من حركة الباب بسلاسة وعدم احتكاكه بشيء.',
+          'عند ظهور خدش على الحافة أو اهتزاز أو هبوط في الباب، عالجه فوراً.',
+        ]],
+        ['متى تتصل بفني؟', [
+          'باب يحتك أو لا يُغلق كما كان.',
+          'مثبت أو مفصل مرتخٍ.',
+          'خدش أو شق صغير في حافة الزجاج.',
+        ]],
+      ],
+      faq: [
+        ['هل الزجاج المقسّى يتكسر لوحده؟', 'نادراً ما يتكسر دون سبب، وغالباً يكون وراءه ضغط أو احتكاك أو حافة متضررة أو تركيب غير سليم.'],
+        ['هل يمكن إصلاح لوح مكسور؟', 'لا، الزجاج المقسّى المكسور يُبدَّل كاملاً بلوح جديد بنفس القياس.'],
+      ],
+    },
+    en: {
+      title: 'Why Shower Glass Breaks Later: Causes and Fixes',
+      desc: 'Shower glass that breaks after some time is usually caused by incorrect installation. Learn the common causes and how to avoid them when fitting a glass shower cabin.',
+      h1: 'Shower glass breaking later: the cause is usually installation',
+      lead: 'A year or more may pass and then shower glass suddenly breaks. Tempered glass is strong, and in most cases the cause is incorrect installation rather than glass quality alone.',
+      sections: [
+        ['Common causes of breakage', ['Incorrect installation: pressure on the glass from fittings, or it touching the wall, floor or other metal.', 'Not leaving the needed gap around the panel, so it is stressed by temperature and moisture changes.', 'Weak fittings and hinges that cannot carry the door weight, so it sags and presses on the edges.', 'Edges scratched or cut after tempering, which become a weak point.']],
+        ['How to prevent it', ['Accurate wall measuring and suitable gaps, allowed for when the glass is made.', 'Strong fittings and hinges suited to the glass weight and thickness.', 'Glass not touching the wall or floor directly, with rubber or plastic spacers used.', 'Installation by a skilled hand, not in a rush.']],
+        ['Tips after installation', ['Do not hang weights on the glass door or press it hard.', 'Make sure the door moves smoothly and rubs on nothing.', 'If a scratch appears on an edge, or the door shakes or sags, deal with it at once.']],
+        ['When to call a technician', ['A door that rubs or no longer closes as before.', 'A loose fitting or hinge.', 'A scratch or small chip on a glass edge.']],
+      ],
+      faq: [
+        ['Does tempered glass break by itself?', 'Rarely without a cause; usually pressure, rubbing, a damaged edge or incorrect installation is behind it.'],
+        ['Can a broken panel be repaired?', 'No, broken tempered glass is replaced entirely with a new panel of the same size.'],
+      ],
+    },
+  },
+  {
+    slug: 'window-gaskets-replacement-maintenance',
+    services: ['maintenance', 'windows-doors', 'sliding-systems'],
+    ar: {
+      title: 'تبديل جوانات (ربرات) النوافذ: متى ولماذا وأي نوع؟',
+      desc: 'الجوانات أو الربرات (الجلود) تتصلب مع الوقت فيدخل الهواء والغبار. تعرّف على علامات تلفها ومتى تبدّلها وأهمية اختيار النوعية الصحيحة.',
+      h1: 'جوانات النوافذ: تبديلها يعيد الإحكام',
+      lead: 'الجوان (الربر أو الجلد) هو الشريط المطاطي حول الضلفة والزجاج، وهو ما يمنع الهواء والغبار والماء والصوت. ومع الأيام يتصلب أو يتشقق فيحتاج إلى تبديل.',
+      sections: [
+        ['علامات التلف', [
+          'دخول هواء أو غبار أو صوت من حول الضلفة وهي مغلقة.',
+          'مطاط متصلب أو متشقق أو منكمش أو مفصول عن مكانه.',
+          'تسرب ماء عند المطر من حول الزجاج أو الضلفة.',
+        ]],
+        ['لماذا النوعية مهمة؟', [
+          'الجوان الرديء يتصلب ويتشقق بسرعة تحت الشمس والحرارة، فنعود إلى المشكلة.',
+          'استعمال المقاس والنوع الصحيحين لكل قطاع يضمن إحكاماً يدوم.',
+          'الجوان الجيد يحافظ على مرونته سنوات طويلة.',
+        ]],
+        ['كيف يتم التبديل؟', [
+          'تُنزع الجوانات القديمة بحذر دون خدش الإطار، ويُنظَّف مكانها.',
+          'يُركَّب الجوان الجديد المناسب لنوع القطاع بشكل متصل حول المحيط.',
+          'يُختبر إغلاق الضلفة ويُضبط عند الحاجة.',
+        ]],
+        ['نصائح للعناية', [
+          'نظّف الجوانات بماء وصابون خفيف، وتجنب المذيبات التي تُتلفها.',
+          'افحصها سنوياً قبل الشتاء.',
+          'أرسل لنا صورة للجوان القديم ونوع النظام على واتساب لنحدد البديل المناسب.',
+        ]],
+      ],
+      faq: [
+        ['كم يعيش الجوان؟', 'يختلف بحسب النوعية والتعرض للشمس والحرارة، والنوعية الجيدة تدوم سنوات طويلة.'],
+        ['هل يكفي تبديل الجوانات دون الشباك؟', 'نعم، غالباً إذا كان الإطار سليماً والضلفة مضبوطة، فهو أرخص حل لتحسين الإحكام.'],
+      ],
+    },
+    en: {
+      title: 'Replacing Window Gaskets (Rubbers): When, Why and Which Type',
+      desc: 'Gaskets (rubber seals) harden over time and let in air and dust. Learn the signs of wear, when to replace them and why the right quality matters.',
+      h1: 'Window gaskets: replacing them restores sealing',
+      lead: 'A gasket (rubber seal) is the rubber strip around the sash and glass, which keeps out air, dust, water and sound. Over time it hardens or cracks and needs replacing.',
+      sections: [
+        ['Signs of wear', ['Air, dust or sound entering around the sash while it is closed.', 'Rubber that is hardened, cracked, shrunk or detached from its place.', 'Water leaking in rain around the glass or sash.']],
+        ['Why quality matters', ['A poor gasket hardens and cracks quickly in sun and heat, so the problem returns.', 'Using the right size and type for each profile gives sealing that lasts.', 'A good gasket keeps its elasticity for many years.']],
+        ['How is it replaced?', ['The old gaskets are removed carefully without scratching the frame, and the place is cleaned.', 'The new gasket suited to the profile type is fitted continuously around the perimeter.', 'The sash closing is tested and adjusted if needed.']],
+        ['Care tips', ['Clean gaskets with water and mild soap, and avoid solvents that damage them.', 'Check them yearly before winter.', 'Send us a photo of the old gasket and the system type on WhatsApp and we will pick the right replacement.']],
+      ],
+      faq: [
+        ['How long does a gasket last?', 'It varies with quality and exposure to sun and heat, and good quality lasts many years.'],
+        ['Is replacing gaskets without the window enough?', 'Yes, often, if the frame is sound and the sash is aligned; it is the cheapest way to improve sealing.'],
+      ],
+    },
+  },
+  {
+    slug: 'glass-aluminum-iron-railings-choice',
+    services: ['railings', 'glass-partitions', 'maintenance'],
+    ar: {
+      title: 'درابزين زجاج أم ألمنيوم أم حديد؟ أيهما تختار لبيتك؟',
+      desc: 'مقارنة بين درابزين الزجاج والألمنيوم والحديد: الجمال والمتانة والصدأ والأسلوب. الزجاج للفخامة والحداثة، والألمنيوم والحديد للتصاميم الكلاسيكية.',
+      h1: 'درابزين الدرج والشرفة: زجاج أم ألمنيوم أم حديد؟',
+      lead: 'اختيار مادة الدرابزين يحدد مظهر الدرج والشرفة وعمره. ولكل مادة أسلوبها ومكانها.',
+      sections: [
+        ['الزجاج', [
+          'جميل ويعطي فخامة وإيحاءً بالحداثة، ويُدخل الضوء ولا يحجب الإطلالة.',
+          'يناسب البيوت والفلل ذات التصميم العصري.',
+          'يحتاج تنظيفاً دورياً، ويُفضّل أن يكون سيكوريت أو لامينيت للأمان.',
+        ]],
+        ['الألمنيوم', [
+          'يصلح للتصاميم الكلاسيكية والحديثة معاً، بأشكال وزخارف متعددة.',
+          'لا يصدأ، وخفيف الوزن، وعمره طويل بعناية قليلة.',
+          'يتوفر بألوان مدهونة ثابتة.',
+        ]],
+        ['الحديد', [
+          'يصلح للتصاميم القديمة والكلاسيكية والأعمال المشغولة.',
+          'ثقيل الوزن، وقابل للصدأ إن لم يُحمَ ويُصان باستمرار.',
+          'يحتاج دهاناً دورياً خاصة في الأماكن المكشوفة للمطر والرطوبة.',
+        ]],
+        ['كيف تختار؟', [
+          'تريد مظهراً عصرياً فخماً ومفتوحاً: زجاج.',
+          'تريد مظهراً كلاسيكياً مع متانة وبلا صدأ: ألمنيوم.',
+          'تريد أسلوباً قديماً مشغولاً وتقبل الصيانة الدورية: حديد.',
+          'يمكن الجمع بين المواد، كقوائم ألمنيوم مع زجاج.',
+        ]],
+      ],
+      faq: [
+        ['أيهما أمتن؟', 'الجودة والتثبيت أهم من المادة وحدها. التنفيذ الجيد يدوم في الثلاثة، والفرق الأكبر في الصدأ والوزن والصيانة.'],
+        ['هل يصدأ الألمنيوم؟', 'لا يصدأ كالحديد، ويحميه الدهان من التأكسد السطحي.'],
+      ],
+    },
+    en: {
+      title: 'Glass, Aluminum or Iron Railings: Which to Choose for Your Home?',
+      desc: 'Comparing glass, aluminum and iron railings: beauty, durability, rust and style. Glass for luxury and modern feel, aluminum and iron for classic designs.',
+      h1: 'Stair and balcony railings: glass, aluminum or iron?',
+      lead: 'The railing material sets the look of the stairs and balcony and how long they last. Each material has its style and place.',
+      sections: [
+        ['Glass', ['Beautiful, giving a luxurious and modern feel, letting in light and not blocking the view.', 'Suits homes and villas with a contemporary design.', 'Needs regular cleaning, and should be tempered or laminated for safety.']],
+        ['Aluminum', ['Suits classic and modern designs alike, in many shapes and ornaments.', 'It does not rust, is light and lasts long with little care.', 'Available in painted colors that stay stable.']],
+        ['Iron', ['Suits old and classic designs and crafted work.', 'It is heavy and can rust if not protected and maintained constantly.', 'It needs periodic painting, especially where exposed to rain and moisture.']],
+        ['How to choose', ['Want a modern, luxurious and open look: glass.', 'Want a classic look with durability and no rust: aluminum.', 'Want an old crafted style and accept regular maintenance: iron.', 'Materials can be combined, such as aluminum posts with glass.']],
+      ],
+      faq: [
+        ['Which is strongest?', 'Quality and fixing matter more than the material alone. Good work lasts in all three; the biggest differences are rust, weight and maintenance.'],
+        ['Does aluminum rust?', 'It does not rust like iron, and paint protects it from surface oxidation.'],
+      ],
+    },
+  },
+  {
+    slug: 'aluminum-vs-pvc-large-glass-heavy-use',
+    services: ['windows-doors', 'sliding-systems', 'curtain-wall'],
+    ar: {
+      title: 'لماذا الألمنيوم أفضل من PVC للزجاج الكبير والاستعمال الثقيل؟',
+      desc: 'الألمنيوم معدن قوي يتحمل كميات زجاج كبيرة ومواصفات عالية وحرارة وأوزاناً لسنوات، بينما PVC مادة شبه بلاستيكية محدودة التحمل. تعرّف على الفرق وأهمية الإكسسوارات.',
+      h1: 'الألمنيوم أم PVC: الفرق عند الزجاج الكبير',
+      lead: 'كثيرون يسألون عن الفرق بين الألمنيوم وPVC. الفرق الأهم يظهر عندما يكبر الزجاج وتزداد المواصفات: هنا يتفوق الألمنيوم بوضوح.',
+      sections: [
+        ['طبيعة المادة', [
+          'الألمنيوم معدن، أما PVC فمادة شبه بلاستيكية.',
+          'PVC لا تتحمل كميات زجاج كبيرة ومواصفات عالية كما يتحمل الألمنيوم.',
+          'الألمنيوم يحمل الألواح الكبيرة والثقيلة بقطاعات نحيفة نسبياً.',
+        ]],
+        ['المتانة والعمر', [
+          'الألمنيوم يدوم وألوانه ثابتة، ويتحمل الحرارة والأوزان على فترات طويلة.',
+          'يبقى شكله ثابتاً ولا يتشوه بسهولة مع الحرارة.',
+          'الإكسسوارات الصحيحة والممتازة تجعل الألمنيوم أفضل أداءً وأطول عمراً.',
+        ]],
+        ['متى يستحق الألمنيوم؟', [
+          'الواجهات الزجاجية الكبيرة والشرفات والأبواب السحّابة والفولدينغ.',
+          'الأماكن التي تتعرض للشمس والحرارة العالية.',
+          'المشاريع التي تحتاج مواصفات عالية وعمراً طويلاً.',
+        ]],
+        ['ملاحظة', [
+          'لـ PVC عزل جيد بطبيعتها وتناسب فتحات صغيرة بسيطة، لكن عند الزجاج الكبير والاستعمال الثقيل فالألمنيوم هو الخيار الأقوى.',
+          'أرسل لنا صور مشروعك وسنقترح عليك الأنسب.',
+        ]],
+      ],
+      faq: [
+        ['هل يعزل الألمنيوم مثل PVC؟', 'الألمنيوم العادي يوصل الحرارة، لكن القطاع ذو القطع الحراري مع زجاج مزدوج يعطي عزلاً جيداً. راجع مقالنا عن الثيرمال بريك.'],
+        ['لماذا الإكسسوارات مهمة مع الألمنيوم؟', 'لأنها هي التي تحمل الحركة والوزن، والإكسسوارات الممتازة تجعل الألمنيوم يدوم سنوات طويلة.'],
+      ],
+    },
+    en: {
+      title: 'Why Aluminum Beats PVC for Large Glass and Heavy Use',
+      desc: 'Aluminum is a strong metal that carries large glass areas, high specifications, heat and weight for years, while PVC is a semi-plastic material with limited capacity. Learn the difference and why accessories matter.',
+      h1: 'Aluminum or PVC: the difference with large glass',
+      lead: 'Many ask about the difference between aluminum and PVC. The key difference shows when glass gets larger and specifications rise: here aluminum clearly leads.',
+      sections: [
+        ['The nature of the material', ['Aluminum is a metal, while PVC is a semi-plastic material.', 'PVC cannot carry large amounts of glass and high specifications the way aluminum can.', 'Aluminum carries large heavy panes with relatively slim profiles.']],
+        ['Durability and life', ['Aluminum lasts and its colors stay stable, and it tolerates heat and weight over long periods.', 'It keeps its shape and does not warp easily with heat.', 'Correct, excellent accessories make aluminum perform better and last longer.']],
+        ['When is aluminum worth it?', ['Large glass facades, balconies, sliding doors and folding systems.', 'Places exposed to sun and high heat.', 'Projects needing high specifications and a long life.']],
+        ['A note', ['PVC insulates well by nature and suits small simple openings, but with large glass and heavy use aluminum is the stronger choice.', 'Send us photos of your project and we will suggest the best fit.']],
+      ],
+      faq: [
+        ['Does aluminum insulate like PVC?', 'Ordinary aluminum conducts heat, but a thermal break profile with double glass gives good insulation. See our article on thermal break.'],
+        ['Why do accessories matter with aluminum?', 'Because they carry the movement and weight, and excellent accessories make aluminum last for many years.'],
+      ],
+    },
+  },
+];
+
+// توسعة: أقسام وأسئلة إضافية لكل مقال
+const X = {
+  'aluminum-glass-project-duration': {
+    ar: [['مراحل المشروع من الطلب إلى التسليم', ['المعاينة وأخذ القياسات في الموقع، ثم الاتفاق على المواصفات (النظام والزجاج واللون والإكسسوارات).', 'التصنيع: قص القطاعات وتجميعها، وفي الوقت نفسه يُطلب الزجاج بالمقاسات النهائية.', 'التركيب في الموقع وضبط الضلف والجوانات والأقفال.', 'التسليم والفحص: تجربة الفتح والإغلاق والتأكد من الإحكام والتشطيب.']]],
+    en: [['Project stages from order to handover', ['Site visit and measuring, then agreeing the specifications (system, glass, color and accessories).', 'Manufacturing: profiles are cut and assembled while the glass is ordered to final sizes.', 'Installation on site and adjusting sashes, gaskets and locks.', 'Handover and inspection: testing opening and closing and checking sealing and finish.']]],
+    arFaq: ['هل التعديل بعد بدء التصنيع يؤخر المشروع؟', 'نعم غالباً، خاصة إذا تغيّر الزجاج أو القياس، فهذه تعيد خطوات التصنيع من جديد، لذلك نؤكد كل شيء قبل البدء.'],
+    enFaq: ['Does a change after manufacturing starts delay the project?', 'Usually yes, especially if the glass or size changes, since that repeats manufacturing steps, so we confirm everything before starting.'],
+  },
+  'install-aluminum-before-finishing-works': {
+    ar: [['أخطاء شائعة في ترتيب الأعمال', ['تأخير الشبابيك إلى ما بعد الأرضيات والدهان، فيدخل الغبار والرطوبة ويتلف التشطيب.', 'ترك الفتحات مكشوفة أياماً طويلة في الشتاء فتتسرب مياه المطر إلى الجدران والأرضيات.', 'تركيب الإطار قبل انتهاء البياض حول الفتحة فيُضطر العمال لقصّ أو ترقيع التشطيب.', 'عدم تنسيق الموعد مع الدهان والبلاط فيحدث تداخل بين الفرق.']]],
+    en: [['Common mistakes in work order', ['Leaving windows until after floors and paint, so dust and moisture get in and damage the finish.', 'Leaving openings exposed for many days in winter, so rain water seeps into walls and floors.', 'Fitting the frame before plastering around the opening is done, forcing workers to cut or patch the finish.', 'Not coordinating the date with painters and tilers, so trades clash.']]],
+    arFaq: ['ماذا لو سكنت قبل تركيب الشبابيك؟', 'يمكن إغلاق الفتحات مؤقتاً، لكن الأفضل تركيبها قبل السكن لحماية البيت من البرد والغبار والخصوصية.'],
+    enFaq: ['What if I move in before the windows are fitted?', 'Openings can be closed temporarily, but it is better to fit them before moving in to protect the house from cold, dust and for privacy.'],
+  },
+  'common-mistakes-aluminum-fabrication-installation': {
+    ar: [['أسئلة تطرحها قبل أن تدفع', ['ما نوع القطاع وسماكته، وهل هو بقطع حراري؟', 'ما ماركة العجلات والأقفال والمفصلات والجوانات؟', 'هل القياس النهائي يؤخذ في الموقع قبل التصنيع؟', 'ما نوع الزجاج وسماكته، وهل هو سيكوريت أو مزدوج؟', 'ما طريقة تثبيت الإطار في الجدار؟', 'ما الذي يشمله العرض، وهل التركيب ضمنه؟']]],
+    en: [['Questions to ask before you pay', ['What is the profile type and thickness, and does it have a thermal break?', 'What make are the wheels, locks, hinges and gaskets?', 'Is the final measurement taken on site before manufacturing?', 'What is the glass type and thickness: tempered or double?', 'How is the frame fixed to the wall?', 'What does the quote include, and is installation part of it?']]],
+    arFaq: ['هل السعر الأرخص يعني شغلاً أسوأ؟', 'ليس دائماً، لكنه قد يعني قطاعاً أرق أو إكسسوارات أبسط. قارن المواصفات المكتوبة قبل السعر.'],
+    enFaq: ['Does the cheapest price mean worse work?', 'Not always, but it may mean a thinner profile or simpler accessories. Compare written specifications before price.'],
+  },
+  'fogged-double-glazing-moisture-inside': {
+    ar: [['الفرق بين ندى السطح وضباب الداخل', ['الندى على سطح الزجاج من جهة الغرفة يحدث عند البرد الشديد أو الرطوبة العالية، ويزول بمسحه، وهو طبيعي.', 'الضباب بين اللوحين لا يزول بالمسح، وهو علامة فقدان الإحكام داخل الوحدة.', 'إن كثر الندى على الإطار أو الزجاج من الداخل، فقد يدل على ضعف العزل أو رطوبة عالية في الغرفة، وتحسّنه التهوية والقطع الحراري.']]],
+    en: [['Surface condensation vs internal fog', ['Condensation on the room-side glass surface happens in severe cold or high humidity and wipes off; it is normal.', 'Fog between the panes does not wipe off and signals a lost seal inside the unit.', 'Heavy condensation on the frame or glass inside may point to weak insulation or high room humidity, and ventilation and a thermal break help.']]],
+    arFaq: ['هل يزول الضباب من تلقائه؟', 'قد يخف مؤقتاً مع الطقس الجاف ثم يعود، لأن الإحكام مفقود وتعود الرطوبة مع الوقت.'],
+    enFaq: ['Does the fog go away by itself?', 'It may ease temporarily in dry weather and return, because the seal is lost and moisture comes back over time.'],
+  },
+  'shower-glass-breaking-causes': {
+    ar: [['اختيار الزجاج والمثبتات للشاور', ['استعمل زجاجاً مقسّى (سيكوريت) بسماكة مناسبة لحجم اللوح، وهو الأمان الأساسي في الحمامات.', 'اختر مفصلات ومثبتات من معدن مقاوم للصدأ والرطوبة.', 'احرص على جوانات مائية تمنع تسرب الماء وتخفف احتكاك الزجاج.', 'نظّف الزجاج بانتظام من الكلس والصابون بمنظف خفيف دون أدوات حادة.']]],
+    en: [['Choosing glass and fittings for a shower', ['Use tempered glass of a thickness suited to the panel size; it is the basic safety in bathrooms.', 'Choose hinges and fittings of rust-resistant, moisture-resistant metal.', 'Use water gaskets that stop leaks and soften glass friction.', 'Clean the glass regularly of limescale and soap with a mild cleaner and no sharp tools.']]],
+    arFaq: ['كم يعيش زجاج الشاور؟', 'مع تركيب صحيح وإكسسوارات جيدة يدوم سنوات طويلة، والعناية بالمفصلات والحواف تطيل عمره.'],
+    enFaq: ['How long does shower glass last?', 'With correct installation and good accessories it lasts many years, and caring for hinges and edges extends its life.'],
+  },
+  'window-gaskets-replacement-maintenance': {
+    ar: [['أنواع الجوانات', ['جوان الزجاج: يثبّت اللوح داخل الضلفة ويمنع تسرب الماء من حوله.', 'جوان الضلفة: شريط مطاطي حول محيط الضلفة يضغط على الإطار عند الإغلاق.', 'فرشاة (وبر) السحّاب: شريط من الألياف على الضلف السحّابة يسد الفراغ ويمنع الغبار دون إعاقة الحركة.', 'لكل نظام ألمنيوم جوانه الخاص، فلا يصلح أي جوان لأي نظام.']]],
+    en: [['Types of gaskets', ['Glass gasket: holds the pane inside the sash and keeps water out around it.', 'Sash gasket: a rubber strip around the sash perimeter that presses on the frame when closed.', 'Sliding brush (weatherstrip pile): a fiber strip on sliding sashes that closes the gap and stops dust without blocking movement.', 'Each aluminum system has its own gasket, so not every gasket fits every system.']]],
+    arFaq: ['هل أبدّل الجوانات كلها أم التالف فقط؟', 'يُفضّل تبديل الجوان المتصلب بالكامل حول الضلفة لأن ترقيعه لا يعطي إحكاماً متصلاً.'],
+    enFaq: ['Should I replace all gaskets or only the damaged part?', 'It is better to replace the hardened gasket fully around the sash, since patching does not give continuous sealing.'],
+  },
+  'glass-aluminum-iron-railings-choice': {
+    ar: [['نصائح الأمان والتنفيذ للدرابزين', ['يجب أن يكون الدرابزين بارتفاع آمن وتثبيت متين، فهو يحمي من السقوط خاصة للأطفال.', 'في الزجاج استعمل السيكوريت أو اللامينيت، وللأماكن المرتفعة يفضَّل اللامينيت لأن القطع تبقى متماسكة.', 'تجنّب الفراغات الواسعة بين القوائم في الألمنيوم والحديد إن كان في البيت أطفال.', 'التثبيت في الأرضية أو جانب الدرج يحدد المظهر والمتانة، فاختر الأنسب لبنية البيت.']]],
+    en: [['Safety and execution tips for railings', ['The railing must have a safe height and solid fixing, since it protects against falls, especially for children.', 'In glass use tempered or laminated; for high places laminated is preferred since pieces stay together.', 'Avoid wide gaps between posts in aluminum and iron if children are in the house.', 'Fixing to the floor or the stair side sets the look and strength, so choose what suits the structure.']]],
+    arFaq: ['أي نوع أنسب للشرفات المطلة على الشارع؟', 'ألمنيوم أو زجاج لامينيت، فهما أقل صيانة من الحديد في الأماكن المعرضة للمطر والشمس.'],
+    enFaq: ['Which suits balconies facing the street?', 'Aluminum or laminated glass, as they need less maintenance than iron in places exposed to rain and sun.'],
+  },
+  'aluminum-vs-pvc-large-glass-heavy-use': {
+    ar: [['كيف تحافظ على ألمنيوم يدوم؟', ['اطلب إكسسوارات ممتازة: عجلات وأقفال ومفصلات متينة تتحمل وزن الضلف.', 'اختر دهاناً أو أنودايز بجودة جيدة لثبات اللون.', 'استعمل جوانات سليمة بنوعية جيدة وبدّلها عند التصلب.', 'نظّف السكك والإطارات بانتظام دون مواد كاشطة.', 'اطلب تركيباً دقيقاً وقياساً نهائياً في الموقع قبل التصنيع.']]],
+    en: [['How to keep aluminum lasting', ['Ask for excellent accessories: wheels, locks and hinges strong enough for the sash weight.', 'Choose a good-quality paint or anodizing for color stability.', 'Use sound, good-quality gaskets and replace them when they harden.', 'Clean tracks and frames regularly without abrasive materials.', 'Insist on accurate installation and a final site measurement before manufacturing.']]],
+    arFaq: ['هل يتغير لون الألمنيوم مع الشمس؟', 'الدهان الجيد يحافظ على لونه سنوات، ويختلف الأمر بحسب جودة الدهان.'],
+    enFaq: ['Does aluminum color change in the sun?', 'Good paint keeps its color for years, and it varies with the paint quality.'],
+  },
+};
+for (const a of articlesBatch4) {
+  const x = X[a.slug];
+  if (!x) continue;
+  a.ar.sections.push(...x.ar);
+  a.en.sections.push(...x.en);
+  a.ar.faq.push(x.arFaq);
+  a.en.faq.push(x.enFaq);
+}
