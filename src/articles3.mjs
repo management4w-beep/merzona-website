@@ -338,7 +338,7 @@ export const articlesBatch2 = [
       ],
     },
     en: {
-      title: 'How to Measure Windows and Doors Yourself Before Asking for a Quote',
+      title: 'How to Measure Windows and Doors Before a Quote',
       desc: 'Simple steps to measure openings (width and height) accurately and photograph them, and mistakes to avoid, so you get a quote closer to reality before the site visit.',
       h1: 'Measuring openings yourself: simple steps',
       lead: 'You do not need to be an engineer to take good approximate measurements. A few photos and correct sizes help us give a quote closer to reality before the visit.',

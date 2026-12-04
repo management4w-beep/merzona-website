@@ -252,7 +252,7 @@ export const articlesBatch3 = [
       ],
     },
     en: {
-      title: 'Securing Windows and Doors: Protecting Your Home or Shop with Aluminum and Glass',
+      title: 'Securing Windows and Doors: Locks, Glass and Fixing',
       desc: 'Security elements in windows and doors: multi-point locks, laminated glass, hinges, and shutters for shops, and what to ask about.',
       h1: 'Window and door security',
       lead: 'Security is not just frame thickness but a set of elements: the lock, hinges, glass type and the way the frame is fixed to the wall.',
