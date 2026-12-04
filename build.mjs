@@ -301,7 +301,7 @@ function guideVisuals(lang) {
 }
 function homeAbout(lang, noLink = false) {
   const t = ui[lang];
-  return `<section class="sec about" aria-labelledby="ab-h"><div class="wrap about-in"><div class="about-t">${noLink ? '' : `<h2 id="ab-h">${esc(t.homeAboutH)}</h2>`}<p class="about-lead">${esc(t.aboutLead)}</p>${t.aboutP.map((x) => `<p>${esc(x)}</p>`).join('')}${noLink ? '' : `<p><a class="more" href="${href(lang, '/about/')}">${esc(t.moreAbout)}</a></p>`}</div><div class="about-s"><dl class="about-facts">${t.aboutFacts.map(([n, l]) => `<div><dt>${esc(n)}</dt><dd>${esc(l)}</dd></div>`).join('')}</dl></div></div><div class="wrap"><ul class="about-pil">${t.aboutPillars.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('')}</ul></div></section>`;
+  return `<section class="sec about" aria-labelledby="ab-h"><div class="wrap about-in"><div class="about-t">${noLink ? '' : `<h2 id="ab-h">${esc(t.homeAboutH)}</h2>`}<p class="about-lead">${esc(t.aboutLead)}</p>${t.aboutP.map((x) => `<p>${esc(x)}</p>`).join('')}${noLink ? '' : `<p><a class="more" href="${href(lang, '/about/')}">${esc(t.moreAbout)}</a></p>`}</div><div class="about-s"><dl class="about-facts">${t.aboutFacts.map(([n, l]) => `<div><dt>${esc(n)}</dt><dd>${esc(l)}</dd></div>`).join('')}</dl></div></div>${t.aboutPillars.length ? `<div class="wrap"><ul class="about-pil">${t.aboutPillars.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('')}</ul></div>` : ''}</section>`;
 }
 function projectsTeaser(lang) {
   const u = projectsPage[lang];
