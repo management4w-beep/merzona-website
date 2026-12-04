@@ -63,7 +63,7 @@ export const extraUi = {
     homeAboutH: 'من نحن',
     aboutLead: 'ميرزونا شركة مقاولات متخصصة بالألمنيوم والزجاج: شبابيك وأبواب، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا وغيرها. تصميم وتوريد وتركيب، بفرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة.',
     aboutP: [
-      'نخدم مشاريع البيوت والفلل والمحال والمباني بأنظمة منها الغرير وفيتروماكس.',
+      'نخدم مشاريع البيوت والفلل والمحال والمباني بأنظمة منها مدار والغرير وفيتروماكس.',
       'ولكل مشروع صفحة فيها مكانه ومواصفاته كما نُفّذ فعلاً.',
     ],
     aboutFacts: [['2023', 'عام تأسيس الشركة'], ['+66', 'مشروعاً موثّقاً بالفيديو'], ['فرعان', 'دمشق والشارقة']],
@@ -87,7 +87,7 @@ export const extraUi = {
     homeAboutH: 'Who we are',
     aboutLead: 'Merzona is a contracting company specialized in aluminum and glass: windows and doors, glass facades, railings, shower cabins, pergolas and more. Design, supply and installation, with a branch in the Syrian Arab Republic and a branch in the United Arab Emirates.',
     aboutP: [
-      'We serve homes, villas, shops and buildings with systems that include Al Ghurair and Vetromax.',
+      'We serve homes, villas, shops and buildings with systems that include Madar, Al Ghurair and Vetromax.',
       'Every project has a page with its location and specifications as actually built.',
     ],
     aboutFacts: [['2023', 'year the company was founded'], ['66+', 'projects documented on video'], ['2 branches', 'Damascus and Sharjah']],
