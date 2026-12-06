@@ -458,3 +458,12 @@ html[lang=en] .prog{transform-origin:left}
 .nd b{font-weight:700}
 .nd-f{flex:none;height:auto;outline:1px solid rgba(255,255,255,.4)}
 .sd-f{display:block;margin:0 auto 1.2rem;max-width:42vw;height:auto;outline:1px solid rgba(255,255,255,.4);box-shadow:0 6px 24px rgba(0,0,0,.5)}
+
+/* علم يرفرف فوق شرائح الهيرو (الصفحة الرئيسية، 6-9 كانون الأول فقط). الصور تبقى تتبدّل من خلفه */
+.hflag{position:absolute;inset:0;z-index:2;overflow:hidden;opacity:.5;pointer-events:none}
+.hflag[hidden]{display:none}
+.hflag svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hf-shade{position:absolute;inset:0;background:repeating-linear-gradient(100deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.14) 9%,rgba(0,0,0,.28) 18%);background-size:200% 100%;mix-blend-mode:overlay;animation:hfwave 7s linear infinite}
+@keyframes hfwave{from{background-position:0 0}to{background-position:-200% 0}}
+.hero-t h1,.hero-t .lead{text-shadow:0 2px 14px rgba(0,0,0,.75)}
+@media (prefers-reduced-motion:reduce){.hf-shade{animation:none}}

@@ -176,6 +176,6 @@
     if (!el) return;
     var d = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Damascus' });
     var preview = /[?&]nd=1(&|$)/.test(location.search);
-    if (preview || (d >= '2026-12-06' && d <= '2026-12-09')) el.hidden = false;
+    if (preview || (d >= '2026-12-06' && d <= '2026-12-09')) { el.hidden = false; var hf = document.getElementById('hflag'); if (hf) hf.hidden = false; }
   } catch (e) {}
 })();

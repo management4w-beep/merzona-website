@@ -83,6 +83,11 @@ function navLinks(lang, activeKey) {
 }
 
 // علم الثورة السورية: أخضر وأبيض وأسود وثلاث نجوم حمراء على الشريط الأبيض (SVG مرسوم بالكود)
+function flagWave() {
+  const star = (cx, cy, R) => Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? R * 0.382 : R; return `${(cx + r * Math.cos(a)).toFixed(1)},${(cy + r * Math.sin(a)).toFixed(1)}`; }).join(' ');
+  // الشرائح تمتد على عرض الهيرو كله، والنجوم الثلاث دائرية بالوسط. الرفرفة: تشويه خفيف متحرك + ظل موجي
+  return `<div class="hflag" id="hflag" hidden aria-hidden="true"><svg viewBox="0 0 1280 340" preserveAspectRatio="xMidYMid slice"><defs><filter id="fw" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="turbulence" baseFrequency="0.0025 0.012" numOctaves="1" seed="3" result="t"><animate attributeName="baseFrequency" dur="9s" values="0.0025 0.012;0.005 0.018;0.0025 0.012" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="t" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#fw)"><g transform="translate(640 170) scale(1.08) translate(-640 -170)"><rect width="1280" height="114" fill="#007a3d"/><rect y="113" width="1280" height="114" fill="#fff"/><rect y="226" width="1280" height="114" fill="#000"/>${[430, 640, 850].map((x) => `<polygon points="${star(x, 170, 52)}" fill="#ce1126"/>`).join('')}</g></g></svg><i class="hf-shade"></i></div>`;
+}
 function flagSvg(cls, w) {
   const star = (cx, cy, R) => Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? R * 0.382 : R; return `${(cx + r * Math.cos(a)).toFixed(2)},${(cy + r * Math.sin(a)).toFixed(2)}`; }).join(' ');
   return `<svg class="${cls}" viewBox="0 0 90 60" width="${w}" height="${Math.round(w * 2 / 3)}" role="img" aria-label="Syria"><rect width="90" height="20" fill="#007a3d"/><rect y="20" width="90" height="20" fill="#fff"/><rect y="40" width="90" height="20" fill="#000"/>${[25, 45, 65].map((x) => `<polygon points="${star(x, 30, 7.2)}" fill="#ce1126"/>`).join('')}</svg>`;
@@ -270,7 +275,7 @@ function heroSlides() {
 
 function bodyHome(lang) {
   const t = ui[lang], c = pages.home[lang];
-  return `<section class="hero hero-compact"><div class="hero-bg" aria-hidden="true">${heroSlides()}<i class="gl g1"></i><i class="gl g2"></i><i class="gl g3"></i></div><div class="wrap hero-in"><div class="hero-t"><h1>${esc(c.h1)}</h1>${c.lead ? `<p class="lead">${esc(c.lead)}</p>` : ''}</div></div></section>
+  return `<section class="hero hero-compact"><div class="hero-bg" aria-hidden="true">${heroSlides()}${flagWave()}<i class="gl g1"></i><i class="gl g2"></i><i class="gl g3"></i></div><div class="wrap hero-in"><div class="hero-t"><h1>${esc(c.h1)}</h1>${c.lead ? `<p class="lead">${esc(c.lead)}</p>` : ''}</div></div></section>
 ${homeAbout(lang)}
 <section class="sec sec-alt" aria-labelledby="svc-h"><div class="wrap"><h2 id="svc-h">${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p>${mosaic(lang, 5)}<p class="more-c"><a href="${href(lang, '/services/')}">${esc(t.moreBtn)}</a></p></div></section>
 ${projectsTeaser(lang)}
