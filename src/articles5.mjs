@@ -560,7 +560,7 @@ articlesBatch4.push({
 
 articlesBatch4.push({
   slug: 'movable-openable-aluminum-ceiling-system',
-  services: ['pergolas-shades', 'glass-majlis', 'folding-systems'],
+  services: ['pergolas-shades', 'skylights'],
   ar: {
     title: 'سقف ألمنيوم متحرك وقابل للفتح: بيرغولا بيوكلايماتيك',
     desc: 'سقف ألمنيوم بشرائح تدور وتنفتح وتنغلق بالريموت: ظل وتهوية وحماية من المطر. كيف يعمل، ومميزاته، وما يناسب بيوت وفلل دمشق وسوريا.',
@@ -583,7 +583,6 @@ articlesBatch4.push({
         'يتحول الفناء أو التراس إلى مساحة قابلة للاستخدام معظم أيام السنة.',
         'شرائح بعضها معزول بالفوم لتقليل الحرارة الواصلة تحتها.',
         'إضاءة LED مخفية في الإطار تعطي جلسة مريحة ليلاً، كما في الفيديو الذي صوّرناه.',
-        'يمكن إضافة جوانب زجاج فولدينغ أو سحّاب أو ستائر لتصير الجلسة غرفة مغلقة عند الحاجة.',
       ]],
       ['لماذا يناسب بيوت سوريا؟', [
         'صيف دمشق حار ومشمس، والشرائح المائلة تخفف الشمس المباشرة وتبقي الهواء يتحرك.',
@@ -594,7 +593,6 @@ articlesBatch4.push({
       ]],
       ['خيارات يمكن إضافتها', [
         'إضاءة LED بيضاء أو دافئة، وبعض الأنظمة تدعم الألوان.',
-        'جوانب زجاج فولدينغ أو سحّاب أو ستائر زيب لإغلاق الجلسة.',
         'حساس مطر يغلق السقف تلقائياً وحساس رياح وحرارة في الأنظمة المتقدمة.',
         'لون الألمنيوم حسب رغبتك، والأسود والرمادي الفحمي من الأكثر طلباً.',
         'مجموعة وحدات متجاورة للمساحات الكبيرة، والسقف قد يكون مستقلاً أو متصلاً بالجدار.',
@@ -602,7 +600,6 @@ articlesBatch4.push({
       ['ما نحتاجه منك لنعطيك عرض سعر', [
         'عرض وعمق المكان بالمتر، وهل هو متصل بجدار البيت أم مستقل.',
         'صورة للمكان مع تحديد وجهة الشمس إن أمكن.',
-        'هل تريد جوانب زجاج، وهل تريد إضاءة.',
         'مكان تصريف المياه المتاح قرب الأعمدة.',
         'المحافظة والحي لنحدد موعد الزيارة والقياس.',
       ]],
@@ -637,7 +634,6 @@ articlesBatch4.push({
         'The courtyard or terrace becomes usable most days of the year.',
         'Some louvers are foam-insulated to reduce the heat that reaches below.',
         'Hidden LED lighting in the frame makes the seating comfortable at night, as in the video we filmed.',
-        'Folding or sliding glass sides or blinds can turn the space into a closed room when needed.',
       ]],
       ['Why it suits homes in Syria', [
         'Damascus summers are hot and sunny, and tilted louvers cut direct sun while air keeps moving.',
@@ -648,7 +644,6 @@ articlesBatch4.push({
       ]],
       ['Options you can add', [
         'White or warm LED lighting, and in some systems colors.',
-        'Folding or sliding glass sides, or zip blinds, to close the space.',
         'A rain sensor that closes the roof automatically, and wind and temperature sensors in advanced systems.',
         'Aluminum in the color you want; black and charcoal grey are among the most requested.',
         'Several adjacent modules for large areas; the roof may be freestanding or attached to a wall.',
@@ -656,7 +651,6 @@ articlesBatch4.push({
       ['What we need for a quote', [
         'The width and depth of the space in meters, and whether it is attached to the house wall or freestanding.',
         'A photo of the place, with the sun direction if possible.',
-        'Whether you want glass sides and lighting.',
         'Where water can drain near the posts.',
         'The governorate and neighborhood so we can book a site visit.',
       ]],
