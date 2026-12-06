@@ -94,7 +94,7 @@ export const articles = [
     slug: 'aluminum-windows-doors-damascus',
     services: ['windows-doors', 'sliding-systems', 'folding-systems'],
     ar: {
-      title: 'شبابيك وأبواب ألمنيوم: الأنواع وكيف تختار',
+      title: 'شبابيك ونوافذ ألمنيوم وأبواب: الأنواع وكيف تختار',
       desc: 'دليل اختيار شبابيك وأبواب الألمنيوم في دمشق: الفرق بين المفصلي والسحّاب والقلّاب والفولدينغ، وأنواع القطاعات والزجاج والعزل، وماذا تحضّر قبل التسعير.',
       h1: 'شبابيك وأبواب ألمنيوم: كيف تختار النوع المناسب',
       lead: 'يُكتب «ألمنيوم» و«ألومنيوم» و«المنيوم»، ويُسمّى الشغل «منجور ألمنيوم» أو «نوافذ وأبواب ألمنيوم». المهم أن تعرف أنواع الفتح والقطاعات لتطلب ما يناسب بيتك.',
@@ -120,6 +120,7 @@ export const articles = [
       ],
       faq: [
         ['ما الفرق بين الشباك المفصلي والسحّاب؟', 'المفصلي يفتح بالتأرجح على مفصلات، والسحّاب ينزلق على سكّة ولا يحتاج مساحة، ويناسب الفتحات العريضة.'],
+        ['هل الشباك والنافذة نفس الشيء؟', 'نعم، «شباك» و«نافذة» اسمان لنفس الشيء، وتشمل شبابيك ونوافذ الألمنيوم المفصلي والسحّاب والقلّاب.'],
         ['هل ألمنيوم وألومنيوم نفس الشيء؟', 'نعم، هي كتابتان لنفس المعدن، والاسم الشائع في الأسواق «ألمنيوم».'],
         ['هل يلزم قياس الفتحات بنفسي؟', 'أرسل لنا القياسات التقريبية وصورة المكان، ويتم تأكيد القياس النهائي قبل التصنيع.'],
       ],
@@ -161,10 +162,10 @@ export const articles = [
       ],
     },
     en: {
-      title: 'Double Glazing (Double Glass): What It Is and When You Need It',
+      title: 'Double Glazed Glass (Double Glazing): What It Is and When You Need It',
       desc: 'Double glazing, double glass or insulated glass: two panes with a sealed gap that reduces heat and sound transfer. Learn its benefits and how it differs from laminated and tempered glass.',
       h1: 'Double glazing: thermal and sound insulation for windows',
-      lead: 'It is called "double glass", double glazing, insulated glass or IGU in the trade. It means two panes of glass with a sealed gap between them.',
+      lead: 'It is called double glazed glass, "double glass", double glazing, insulated glass or IGU in the trade. It means two panes of glass with a sealed gap between them.',
       sections: [
         ['How does it work?', ['The sealed gap between the panes slows heat and sound transfer, so less cold gets in during winter and less heat in summer.']],
         ['When do you need it?', ['Rooms facing busy streets, because of noise.', 'Large glass facades and glass majlis.', 'Homes that want lower heating and cooling cost.']],
@@ -172,6 +173,7 @@ export const articles = [
       ],
       faq: [
         ['What is double glazing?', 'Two panes with a sealed gap, to improve thermal and sound insulation.'],
+        ['What is double glazed glass?', 'Another name for double glazing: two panes of glass with a sealed gap between them, used in windows, doors and glass facades.'],
       ],
     },
   },
@@ -213,7 +215,7 @@ export const articles = [
     slug: 'glass-railings-aluminum-balustrades',
     services: ['railings', 'glass-partitions'],
     ar: {
-      title: 'درابزين زجاج وألمنيوم: دربزين أم درابزين؟ الأنواع',
+      title: 'درابزين ألمنيوم وزجاج للدرج والشرفات: دربزين أم درابزين؟ الأنواع',
       desc: 'دربزين أو درابزين أو هاندريل: الأنواع الرئيسية (ألمنيوم مصبوب، ألمنيوم قطاعات، زجاج سيكوريت)، وأين يناسب كل نوع في الدرج والشرفة والتراس.',
       h1: 'درابزين الزجاج والألمنيوم للدرج والشرفات',
       lead: 'تُكتب الكلمة «درابزين» و«دربزين» و«دريزين» و«هاندريل» (Handrail)، وكلها تدل على الحاجز الذي يحمي حافة الدرج أو الشرفة أو التراس.',
@@ -225,6 +227,7 @@ export const articles = [
       ],
       faq: [
         ['ما الفرق بين الدربزين والدرابزين؟', 'نفس الكلمة بكتابتين، والمقصود الحاجز الذي يحمي حافة الدرج أو الشرفة.'],
+        ['ما أنواع درابزين الألمنيوم؟', 'ألمنيوم مصبوب بزخارف وأشكال كلاسيكية، وألمنيوم بالقطاعات بخطوط بسيطة وحديثة، ويمكن دمج كليهما مع الزجاج.'],
         ['أي نوع أنسب لشرفة تطل على الشارع؟', 'يعتمد على الذوق والخصوصية: المصبوب يعطي حجباً جزئياً وطابعاً زخرفياً، والزجاج يعطي إطلالة مفتوحة، ويمكن الجمع بينهما.'],
       ],
     },
@@ -265,7 +268,7 @@ export const articles = [
       ],
     },
     en: {
-      title: 'Glass Shower Cabins (Shower Box): Types and How to Choose',
+      title: 'Shower Cabin and Shower Box: Glass Types and How to Choose',
       desc: 'Shower cabin, shower box or shower screen: corner, straight and walk-in layouts, hinged and sliding doors, and clear or frosted tempered glass.',
       h1: 'Glass shower cabins: choosing the layout and glass',
       lead: 'Also called a shower box, shower screen or shower enclosure. In every case the glass should be tempered.',
@@ -276,6 +279,7 @@ export const articles = [
       ],
       faq: [
         ['Which glass is right for a shower?', 'Tempered glass, because it is stronger than ordinary glass and breaks into small pieces.'],
+        ['What is a shower box?', 'Another name for a glass shower cabin: a tempered glass enclosure around the shower area, in corner, straight or walk-in layouts.'],
       ],
     },
   },
