@@ -168,3 +168,14 @@
     requestAnimationFrame(tick);
   } catch (e) {}
 })();
+
+/* شريط اليوم الوطني السوري: يظهر من 6 إلى 9 كانون الأول 2026 بتوقيت دمشق ثم يختفي وحده. ?nd=1 للمعاينة. */
+(function () {
+  try {
+    var el = document.getElementById('nd');
+    if (!el) return;
+    var d = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Damascus' });
+    var preview = /[?&]nd=1(&|$)/.test(location.search);
+    if (preview || (d >= '2026-12-06' && d <= '2026-12-09')) el.hidden = false;
+  } catch (e) {}
+})();

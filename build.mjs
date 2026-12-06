@@ -11,6 +11,7 @@ import { arTitles, seoExtra, branchSeo } from './src/seo.mjs';
 const sa = (b, lang) => (b.streetAddress && typeof b.streetAddress === 'object' ? b.streetAddress[lang] : b.streetAddress);
 import { extra } from './src/services-extra.mjs';
 import { projects, projectsPage, IG_REEL } from './src/projects.mjs';
+import { syriaDayPage, syriaBanner } from './src/syria-day.mjs';
 import { labels as artUi, articlesIndex, articles, glossaryPage } from './src/articles.mjs';
 import { infographicsPage } from './src/infographics.mjs';
 for (const e of extra) { services.push(e.svc); checklists[e.svc.slug] = e.check; seoExtra[e.svc.slug] = e.seo; arTitles[e.svc.slug] = e.arTitle; }
@@ -65,6 +66,7 @@ const PAGES = [
   { key: 'damascus', path: '/damascus/', copy: pages.damascus, wa: 'sy' },
   { key: 'uae', path: '/uae/', copy: pages.uae, wa: 'ae' },
   { key: 'contact', path: '/contact/', copy: pages.contact, wa: null },
+  { key: 'syriaDay', path: '/syria/', copy: syriaDayPage, wa: null, noindex: true, noSitemap: true },
 ];
 
 // ---------- الرأس والتذييل ----------
@@ -80,12 +82,20 @@ function navLinks(lang, activeKey) {
   return items.map(([k, p, label]) => `<a href="${href(lang, p)}"${activeKey === k || (k === 'servicesIndex' && activeKey === 'svc') || (k === 'projects' && activeKey === 'project') || (k === 'about' && (activeKey === 'damascus' || activeKey === 'uae')) || (k === 'articlesIndex' && (activeKey === 'article' || activeKey === 'glossary' || activeKey === 'infographics')) ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('');
 }
 
+// علم الثورة السورية: أخضر وأبيض وأسود وثلاث نجوم حمراء على الشريط الأبيض (SVG مرسوم بالكود)
+function flagSvg(cls, w) {
+  const star = (cx, cy, R) => Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? R * 0.382 : R; return `${(cx + r * Math.cos(a)).toFixed(2)},${(cy + r * Math.sin(a)).toFixed(2)}`; }).join(' ');
+  return `<svg class="${cls}" viewBox="0 0 90 60" width="${w}" height="${Math.round(w * 2 / 3)}" role="img" aria-label="Syria"><rect width="90" height="20" fill="#007a3d"/><rect y="20" width="90" height="20" fill="#fff"/><rect y="40" width="90" height="20" fill="#000"/>${[25, 45, 65].map((x) => `<polygon points="${star(x, 30, 7.2)}" fill="#ce1126"/>`).join('')}</svg>`;
+}
 function header(lang, page) {
   const t = ui[lang];
   const other = lang === 'ar' ? 'en' : 'ar';
   const brandName = company.nameEn; // الاسم جانب الشعار يبقى Merzona بكل اللغات
   const links = navLinks(lang, page.key);
+  const sb = syriaBanner[lang];
+  const banner = `<div class="nd" id="nd" hidden><a href="${href(lang, '/syria/')}">${flagSvg('nd-f', 36)} ${esc(sb.text)} <b>${esc(sb.link)}</b></a></div>`;
   return `<a class="skip" href="#main">${esc(t.skip)}</a>
+${banner}
 <header class="hd"><div class="wrap hd-in">
 <a class="brand" href="${href(lang, '/')}" aria-label="${esc(company.fullEn)}">${BRAND_SVG}</a>
 <nav class="nav" aria-label="${esc(t.menu)}">${links}</nav>
@@ -207,7 +217,7 @@ function crumbTrail(lang, page) {
   if (page.key === 'projects') return [[projectsPage[lang].breadcrumb, page.path]];
   if (page.key === 'glossary') return [[artUi[lang].breadcrumb, '/articles/'], [artUi[lang].breadcrumbGlossary, page.path]];
   if (page.key === 'infographics') return [[artUi[lang].breadcrumb, '/articles/'], [infographicsPage[lang].h1, page.path]];
-  const label = { damascus: t.nav.damascus, uae: t.nav.uae, contact: t.nav.contact, about: t.breadcrumbAbout, guide: t.breadcrumbGuide }[page.key];
+  const label = { syriaDay: syriaDayPage[lang].breadcrumb, damascus: t.nav.damascus, uae: t.nav.uae, contact: t.nav.contact, about: t.breadcrumbAbout, guide: t.breadcrumbGuide }[page.key];
   return [[label, page.path]];
 }
 
@@ -306,6 +316,13 @@ function homeAbout(lang, noLink = false) {
 function projectsTeaser(lang) {
   const u = projectsPage[lang];
   return `<section class="sec" aria-labelledby="pj-h"><div class="wrap"><h2 id="pj-h">${esc(u.home)}</h2><p class="muted">${esc(u.homeP)}</p><div class="pgrid">${projects.slice(0, 8).map((p) => projectCard(lang, p)).join('')}</div><p class="more-c"><a href="${href(lang, '/projects/')}">${esc(u.all)}</a></p></div></section>`;
+}
+function bodySyriaDay(lang) {
+  const u = syriaDayPage[lang];
+  const list = projects.filter((p) => /يعفور|Yafour/.test(p.ar + p.en)).slice(0, 4);
+  return `<section class="phero sd-hero"><div class="wrap">${flagSvg('sd-f', 168)}<h1>${esc(u.h1)}</h1><p class="lead">${esc(u.lead)}</p></div></section>
+<section class="sec"><div class="wrap"><h2>${esc(u.worksH)}</h2><p class="muted">${esc(u.worksP)}</p><div class="pgrid">${list.map((p) => projectCard(lang, p)).join('')}</div><p class="more-c"><a href="${href(lang, '/projects/')}">${esc(projectsPage[lang].all)}</a></p></div></section>
+${ctaBand(lang, u.ctaH, u.ctaP, null)}`;
 }
 function bodyProjects(lang) {
   const u = projectsPage[lang];
@@ -504,7 +521,7 @@ function head(lang, page, c) {
 <link rel="alternate" hreflang="ar" href="${abs('ar', page.path)}">
 <link rel="alternate" hreflang="en" href="${abs('en', page.path)}">
 <link rel="alternate" hreflang="x-default" href="${abs('ar', page.path)}">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="${page.noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large'}">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${esc(lang === 'ar' ? company.fullAr : company.fullEn)}">
@@ -543,6 +560,7 @@ function render(lang, page) {
     case 'infographics': body = bodyInfographics(lang); break;
     case 'projects': body = bodyProjects(lang); break;
     case 'project': body = bodyProject(lang, page); break;
+    case 'syriaDay': body = bodySyriaDay(lang); break;
   }
   const t = ui[lang];
   return `<!doctype html>
@@ -620,7 +638,7 @@ for (const page of PAGES) {
     write(`${lang === 'en' ? 'en' : ''}${page.path}index.html`.replace(/^\//, ''), render(lang, page));
   }
   const alt = (l, p) => `<xhtml:link rel="alternate" hreflang="${l}" href="${abs(l, p)}"/>`;
-  for (const lang of LANGS) {
+  if (!page.noSitemap) for (const lang of LANGS) {
     sitemapUrls.push(`<url><loc>${abs(lang, page.path)}</loc><lastmod>${BUILD_DATE}</lastmod>${alt('ar', page.path)}${alt('en', page.path)}<xhtml:link rel="alternate" hreflang="x-default" href="${abs('ar', page.path)}"/></url>`);
   }
 }
