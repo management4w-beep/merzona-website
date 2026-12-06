@@ -316,6 +316,8 @@ export const articlesBatch3 = [
       faq: [
         ['Does a motorized shutter work during a power cut?', 'It is best to have an emergency manual release; ask about it when ordering according to the power situation in your area.'],
         ['Can it be fitted over a glass front?', 'Yes, and it is common for protecting shop fronts.'],
+        ['What is a roller window shutter?', 'It is a roller shutter of connected metal slats that rolls into a box above the window or door opening and is lowered to close it, operated manually or with an electric motor.'],
+        ['Do you supply roller shutters in Sharjah and Dubai?', 'Our Sharjah branch serves Dubai and the whole UAE. Send the opening width and height and whether you want manual or motorized operation, and we will reply with a quote.'],
       ],
     },
   },
@@ -402,6 +404,7 @@ export const articlesBatch3 = [
       faq: [
         ['هل الباب المحوري صعب الاستعمال؟', 'لا، لكنه أثقل ويحتاج تركيباً دقيقاً وإكسسوارات مناسبة لوزن الضلفة.'],
         ['هل يمكن عمل باب زجاجي في بيت؟', 'نعم، تُستعمل الأبواب الزجاجية للمداخل الداخلية والحمامات وقواطع الصالونات.'],
+        ['ما هو القاطع الزجاجي بدون إطار؟', 'جدار زجاجي يقسم المكان مع بقاء الضوء الطبيعي، ويكاد لا يظهر له إطار. ويناسبه باب Ghost لأنه يبدو كأنه جزء من الجدار الزجاجي.'],
       ],
     },
     en: {
@@ -418,6 +421,7 @@ export const articlesBatch3 = [
       faq: [
         ['Is a pivot door hard to use?', 'No, but it is heavier and needs accurate installation and accessories suited to the panel weight.'],
         ['Can a glass door be used in a home?', 'Yes, glass doors are used for interior entrances, bathrooms and lounge partitions.'],
+        ['What is a frameless glass partition?', 'It is a glass wall that divides a space while keeping natural light, with almost no visible frame. A Ghost door suits it, as it appears as part of the glass wall.'],
       ],
     },
   },
