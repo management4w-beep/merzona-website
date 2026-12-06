@@ -560,12 +560,12 @@ articlesBatch4.push({
 
 articlesBatch4.push({
   slug: 'movable-openable-aluminum-ceiling-system',
-  services: ['pergolas-shades', 'skylights'],
+  services: ['glass-majlis', 'pergolas-shades', 'skylights'],
   ar: {
     title: 'سقف ألمنيوم متحرك وقابل للفتح: بيرغولا بيوكلايماتيك',
-    desc: 'سقف ألمنيوم بشرائح تدور وتنفتح وتنغلق بالريموت: ظل وتهوية وحماية من المطر. كيف يعمل، ومميزاته، وما يناسب بيوت وفلل دمشق وسوريا.',
+    desc: 'سقف ألمنيوم متحرك للغرف الزجاجية والمجالس: شرائح تدور وتنفتح وتنغلق بالريموت لظل وتهوية وحماية من المطر. كيف يعمل ولماذا يناسب سوريا.',
     h1: 'سقف الألمنيوم المتحرك والقابل للفتح',
-    lead: 'هو سقف من شرائح ألمنيوم تدور بمحرّك وريموت: تفتحها فيدخل الهواء والضوء، وتميلها فتحصل على ظل، وتغلقها فتصبح سقفاً يصرّف مياه المطر. يُعرف أيضاً بالبيرغولا البيوكلايماتيك، وقد أضفناه إلى أنظمتنا.',
+    lead: 'هو سقف من شرائح ألمنيوم تدور بمحرّك وريموت: تفتحها فيدخل الهواء والضوء، وتميلها فتحصل على ظل، وتغلقها فتصبح سقفاً يصرّف مياه المطر. وهو السقف المطلوب للغرف الزجاجية والمجالس الزجاج. يُعرف أيضاً بالبيرغولا البيوكلايماتيك، وقد أضفناه إلى أنظمتنا.',
     sections: [
       ['ما هو بالضبط؟', [
         'هيكل ألمنيوم بأربعة أعمدة وسقف من شرائح متحركة بدل السقف الثابت.',
@@ -578,16 +578,21 @@ articlesBatch4.push({
         'الشرائح المغلقة: سقف متراكب يصرّف الماء إلى مزراب داخلي ينزل عبر الأعمدة.',
         'حسب النظام يمكن أن تدور الشرائح من صفر إلى نحو تسعين درجة أو أكثر.',
       ]],
-      ['ما الذي يميّزه عن البيرغولا العادية؟', [
+      ['ما الذي يميّزه عن السقف الثابت؟', [
         'سقف يُتحكّم به، ففي الشتاء تفتحه للشمس وفي الصيف تظلّل وفي المطر تغلق.',
         'يتحول الفناء أو التراس إلى مساحة قابلة للاستخدام معظم أيام السنة.',
         'شرائح بعضها معزول بالفوم لتقليل الحرارة الواصلة تحتها.',
         'إضاءة LED مخفية في الإطار تعطي جلسة مريحة ليلاً، كما في الفيديو الذي صوّرناه.',
       ]],
+      ['سقف الغرف الزجاجية والمجالس', [
+        'الغرفة الزجاجية بسقف زجاج ثابت تسخن صيفاً، والسقف المتحرك يتحكم بالشمس والتهوية.',
+        'تفتحه فيصير المجلس مفتوحاً للسماء، وتغلقه فيصير غرفة محمية من المطر.',
+        'يُركّب على هيكل المجلس الزجاجي فوق الجدران الزجاجية.',
+      ]],
       ['لماذا يناسب بيوت سوريا؟', [
         'صيف دمشق حار ومشمس، والشرائح المائلة تخفف الشمس المباشرة وتبقي الهواء يتحرك.',
         'الشتاء ماطر أحياناً، والسقف المغلق يمنع تبلل الجلسة والأثاث.',
-        'ممتاز للتراسات وأسطح الفلل والحدائق والمقاهي والمطاعم الصغيرة.',
+        'مناسب لمجالس الفلل والغرف الزجاجية على الأسطح والحدائق والمقاهي.',
         'يستبدل الأسقف الخشبية والقماشية التي تتلف بسرعة بالشمس والمطر.',
         'ننصح بسؤال المورّد عن التشغيل اليدوي أو البطارية عند انقطاع الكهرباء.',
       ]],
@@ -608,15 +613,15 @@ articlesBatch4.push({
       ['هل يمنع المطر كلياً؟', 'عند إغلاق الشرائح يتصرّف السقف كسقف يصرّف الماء إلى مزراب داخلي عبر الأعمدة. يلزم تركيب وتصريف صحيحين، وننفّذهما لك.'],
       ['هل يعمل عند انقطاع الكهرباء؟', 'هو بمحرّك كهربائي، فاسأل عن خيار البطارية أو التشغيل اليدوي عند الطلب، لأن الكهرباء في سوريا غير مستقرة.'],
       ['ما المساحة التي يغطيها؟', 'تُصمَّم حسب المكان. للمساحات الكبيرة نقسمها إلى وحدات، ونعطيك الأبعاد الممكنة بعد المعاينة.'],
-      ['هل يمكن تركيبه على تراس موجود؟', 'غالباً نعم، ما دامت الأرضية تتحمل الأعمدة ويمكن تصريف الماء. نعاين المكان أولاً.'],
+      ['هل يمكن تركيبه على غرفة أو مجلس زجاجي موجود؟', 'غالباً نعم، ما دام الهيكل يتحمل السقف ويمكن تصريف الماء. نعاين المكان أولاً.'],
       ['كيف أحصل على سعر؟', 'أرسل أبعاد المكان وصوره على واتساب فرع سوريا، ونرد بعرض سعر.'],
     ],
   },
   en: {
     title: 'Movable and Openable Aluminum Roof: Bioclimatic Pergola',
-    desc: 'An aluminum roof of rotating louvers that opens and closes by remote: shade, ventilation and rain protection. How it works and what suits homes in Damascus and Syria.',
+    desc: 'A movable aluminum roof for glass rooms and majlis: louvers that rotate, open and close by remote for shade, ventilation and rain protection. How it works and why it suits Syria.',
     h1: 'The movable, openable aluminum roof',
-    lead: 'It is a roof made of aluminum louvers that a motor and a remote rotate: open them for air and light, tilt them for shade, close them and the roof sheds rain. It is also called a bioclimatic pergola, and it is now part of our systems.',
+    lead: 'It is a roof made of aluminum louvers that a motor and a remote rotate: open them for air and light, tilt them for shade, close them and the roof sheds rain. It is also called a bioclimatic pergola, and it is the roof requested for glass rooms and glass majlis. It is now part of our systems.',
     sections: [
       ['What exactly is it?', [
         'An aluminum frame on four posts with a roof of movable louvers instead of a fixed roof.',
@@ -629,16 +634,21 @@ articlesBatch4.push({
         'Closed louvers: an overlapping roof that sends water into an internal gutter running down the posts.',
         'Depending on the system, the louvers can rotate from zero to about ninety degrees or more.',
       ]],
-      ['What sets it apart from a normal pergola?', [
+      ['What sets it apart from a fixed roof?', [
         'A controllable roof: open for winter sun, tilt for summer shade, close for rain.',
         'The courtyard or terrace becomes usable most days of the year.',
         'Some louvers are foam-insulated to reduce the heat that reaches below.',
         'Hidden LED lighting in the frame makes the seating comfortable at night, as in the video we filmed.',
       ]],
+      ['The roof for glass rooms and majlis', [
+        'A glass room with a fixed glass roof heats up in summer; a movable roof controls sun and ventilation.',
+        'Open it and the majlis is under the sky; close it and it is a room protected from rain.',
+        'It sits on the glass majlis frame above the glass walls.',
+      ]],
       ['Why it suits homes in Syria', [
         'Damascus summers are hot and sunny, and tilted louvers cut direct sun while air keeps moving.',
         'Winters can be rainy, and the closed roof keeps the seating and furniture dry.',
-        'Excellent for villa terraces and rooftops, gardens, cafes and small restaurants.',
+        'Suits villa majlis, glass rooms on rooftops and gardens, and cafes.',
         'It replaces wooden or fabric roofs that wear out quickly in sun and rain.',
         'We advise asking the supplier about manual or battery operation for power cuts.',
       ]],
@@ -659,7 +669,7 @@ articlesBatch4.push({
       ['Does it fully stop rain?', 'When the louvers are closed the roof sheds water into an internal gutter through the posts. Correct installation and drainage are required, and we do both.'],
       ['Does it work during a power cut?', 'It has an electric motor, so ask about a battery or manual option, since electricity in Syria is not steady.'],
       ['What area can it cover?', 'It is designed to the space. For large areas we split it into modules and give you the possible dimensions after a site visit.'],
-      ['Can it be installed on an existing terrace?', 'Usually yes, as long as the floor takes the posts and water can drain. We inspect the place first.'],
+      ['Can it be installed on an existing glass room or majlis?', 'Usually yes, as long as the frame takes the roof and water can drain. We inspect the place first.'],
       ['How do I get a price?', 'Send the space dimensions and photos on WhatsApp to the Syria branch and we reply with a quote.'],
     ],
   },
