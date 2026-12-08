@@ -631,7 +631,7 @@ export const articlesBatch3 = [
   },
   {
     slug: 'madar-aluminum-abajour-shutters',
-    services: ['shutters', 'windows-doors', 'shopfronts'],
+    services: ['madar-abajour', 'shutters', 'windows-doors'],
     ar: {
       title: 'أباجور مدار ألمنيوم: الشرائح والمقاسات والأقصى المسموح',
       desc: 'مواصفات أباجور مدار الألمنيوم: شرائح الفوم 40 و45 و46 و55 و58 ملم، أباجور الحماية 55 ملم، أغلاق 100 ملم، والأبعاد القصوى والمجاري وصناديق الأباجور.',
