@@ -674,3 +674,114 @@ articlesBatch4.push({
     ],
   },
 });
+
+articlesBatch4.push({
+  slug: 'aluminum-louver-privacy-fence-screen',
+  services: ['railings', 'windows-doors'],
+  ar: {
+    title: 'فاصل خصوصية وسور ألمنيوم لوفر: الأنواع والاستخدام',
+    desc: 'فاصل الخصوصية وسور الألمنيوم لوفر: شرائح أفقية مائلة تحجب النظر وتمرّر الهواء. أين يُستخدم في سوريا، والأنواع والألوان، وما نحتاجه للتسعير.',
+    h1: 'فاصل خصوصية وسور ألمنيوم لوفر',
+    lead: 'هو سور أو فاصل من شرائح ألمنيوم أفقية مائلة (لوفر) على هيكل ألمنيوم: تحجب النظر من الخارج وتمرّر الهواء والضوء. يصلح للسور والبلكون والسطح وفاصل الجيران، وأضفناه حديثاً إلى أعمالنا.',
+    sections: [
+      ['ما هو سور الألمنيوم لوفر؟', [
+        'شرائح ألمنيوم أفقية بزاوية ميلان ثابتة، مركّبة فوق بعضها بفراغ بسيط.',
+        'الهيكل من ألمنيوم أيضاً، فالسور كله خفيف ولا يصدأ.',
+        'يُشاهَد منه الخارج بصعوبة من زاوية النظر العادية، فتحصل على خصوصية مع تهوية.',
+      ]],
+      ['أين يُستخدم؟', [
+        'سور الفلل والبيوت، مع بوابة سحّابة أو مفصلية بنفس الشكل.',
+        'فاصل خصوصية بين الجيران على السطح أو التراس.',
+        'إخفاء مناظر غير مرغوبة على السطح، مثل خزانات المياه والسخانات الشمسية ووحدات التكييف.',
+        'حماية البلكون والجلسات الخارجية من النظر المباشر.',
+        'تغطية جانب من المجلس الزجاجي أو البيرغولا عند الحاجة للخصوصية.',
+      ]],
+      ['لماذا الألمنيوم بدل الحديد أو الخشب؟', [
+        'لا يصدأ ولا يحتاج دهاناً كل سنة كالحديد.',
+        'لا يتعفن ولا ينتفخ بالرطوبة كالخشب.',
+        'خفيف، فالتركيب أسهل والحمل على الأعمدة أقل.',
+        'يُدهَن بالبودرة بألوان ثابتة، والرمادي الفحمي والأسود والأبيض من الأكثر طلباً.',
+        'شكله عصري ومرتب ويناسب البيوت الحديثة.',
+      ]],
+      ['الأنواع التي نعمل بها', [
+        'لوفر ثابت: شرائح بزاوية ثابتة، وهو الأكثر استخداماً للأسوار والفواصل.',
+        'مع فراغ أكبر أو أصغر بين الشرائح حسب مقدار الخصوصية والتهوية المطلوبة.',
+        'سور كامل مع بوابة سحّابة أو مفصلية بنفس الشرائح.',
+        'ألواح لوفر تُثبَّت على سور موجود أو على هيكل جديد.',
+      ]],
+      ['كيف نختار الشكل المناسب؟', [
+        'إن أردت خصوصية عالية فاختر شرائح أقرب لبعضها.',
+        'إن أردت تهوية وضوء أكثر فاترك فراغاً أكبر.',
+        'ارتفاع السور وعرضه يحددان عدد الأعمدة وسماكة الهيكل.',
+        'اللون يُختار ليناسب ألوان الشبابيك والأبواب فيظهر البيت كله منسجماً.',
+      ]],
+      ['ما نحتاجه منك للتسعير', [
+        'الطول والارتفاع بالمتر، وهل هو سور أم فاصل أم تغطية لجدار.',
+        'هل تريد بوابة، ونوعها (سحّابة أو مفصلية).',
+        'صورة للمكان، واللون المطلوب.',
+        'درجة الخصوصية المطلوبة.',
+        'المحافظة والحي لنحدد موعد الزيارة والقياس.',
+      ]],
+    ],
+    faq: [
+      ['هل يحجب النظر كلياً؟', 'يحجب النظر المباشر من زوايا النظر العادية حسب ميلان الشرائح والفراغ بينها، وقد يظهر شيء من الزاوية الحادة. نختار لك الميلان حسب ما تريد.'],
+      ['هل يصدأ؟', 'لا، الألمنيوم لا يصدأ، والدهان بالبودرة يحميه ويثبّت اللون.'],
+      ['هل يمكن تركيبه على سور بيتون موجود؟', 'غالباً نعم، بتثبيت هيكل ألمنيوم على السور أو بين أعمدة. نعاين المكان أولاً.'],
+      ['هل تعملون البوابة بنفس الشكل؟', 'نعم، بوابة سحّابة أو مفصلية بنفس الشرائح ليظهر السور والبوابة كقطعة واحدة.'],
+      ['كيف أحصل على سعر؟', 'أرسل الطول والارتفاع وصورة المكان على واتساب فرع سوريا ونرد بعرض سعر.'],
+    ],
+  },
+  en: {
+    title: 'Aluminum Louver Privacy Screen and Fence: Types and Uses',
+    desc: 'Aluminum louver privacy screens and fences: angled horizontal slats that block sight and let air through. Where they are used in Syria, types, colors and what we need to quote.',
+    h1: 'Aluminum louver privacy screen and fence',
+    lead: 'It is a fence or screen of angled horizontal aluminum slats (louvers) on an aluminum frame: it blocks the view from outside and lets air and light through. It suits fences, balconies, rooftops and neighbor separators, and we have added it to our work.',
+    sections: [
+      ['What is an aluminum louver fence?', [
+        'Horizontal aluminum slats at a fixed angle, stacked with a small gap.',
+        'The frame is aluminum too, so the whole fence is light and does not rust.',
+        'From an ordinary viewing angle it is hard to see through, so you get privacy with ventilation.',
+      ]],
+      ['Where is it used?', [
+        'Villa and house fences, with a sliding or hinged gate in the same style.',
+        'A privacy screen between neighbors on a roof or terrace.',
+        'Hiding unwanted sights on the roof such as water tanks, solar heaters and AC units.',
+        'Shielding a balcony or outdoor seating from direct view.',
+        'Covering one side of a glass majlis or pergola when privacy is needed.',
+      ]],
+      ['Why aluminum rather than iron or wood?', [
+        'It does not rust and needs no yearly repainting like iron.',
+        'It does not rot or swell with humidity like wood.',
+        'It is light, so installation is easier and the load on posts is lower.',
+        'It is powder coated in lasting colors; charcoal grey, black and white are among the most requested.',
+        'It looks modern and neat and suits contemporary homes.',
+      ]],
+      ['The types we work with', [
+        'Fixed louver: slats at a fixed angle, the most used for fences and screens.',
+        'A larger or smaller gap between slats depending on the privacy and ventilation you want.',
+        'A full fence with a sliding or hinged gate in the same slats.',
+        'Louver panels fixed to an existing fence or to a new frame.',
+      ]],
+      ['How to choose the right look', [
+        'For high privacy choose slats closer together.',
+        'For more air and light leave a larger gap.',
+        'Fence height and length decide the number of posts and the frame thickness.',
+        'Pick a color that matches your windows and doors so the whole house looks consistent.',
+      ]],
+      ['What we need for a quote', [
+        'Length and height in meters, and whether it is a fence, a screen or a wall cover.',
+        'Whether you want a gate, and its type (sliding or hinged).',
+        'A photo of the place and the color you want.',
+        'The level of privacy you need.',
+        'The governorate and neighborhood so we can book a site visit.',
+      ]],
+    ],
+    faq: [
+      ['Does it block the view completely?', 'It blocks direct view from ordinary angles depending on the slat angle and gap, though something may show at a sharp angle. We choose the angle for what you want.'],
+      ['Does it rust?', 'No. Aluminum does not rust, and powder coating protects it and holds the color.'],
+      ['Can it be fitted on an existing concrete fence?', 'Usually yes, by fixing an aluminum frame on the fence or between posts. We inspect the place first.'],
+      ['Do you make the gate in the same style?', 'Yes, a sliding or hinged gate in the same slats so the fence and gate read as one piece.'],
+      ['How do I get a price?', 'Send the length, height and a photo of the place on WhatsApp to the Syria branch and we reply with a quote.'],
+    ],
+  },
+});
