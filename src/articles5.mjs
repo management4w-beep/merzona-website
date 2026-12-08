@@ -560,7 +560,7 @@ articlesBatch4.push({
 
 articlesBatch4.push({
   slug: 'movable-openable-aluminum-ceiling-system',
-  services: ['glass-majlis', 'pergolas-shades', 'skylights'],
+  services: ['movable-aluminum-roof', 'glass-majlis', 'pergolas-shades'],
   ar: {
     title: 'سقف ألمنيوم متحرك وقابل للفتح: بيرغولا بيوكلايماتيك',
     desc: 'سقف ألمنيوم متحرك للغرف الزجاجية والمجالس: شرائح تدور وتنفتح وتنغلق بالريموت لظل وتهوية وحماية من المطر. كيف يعمل ولماذا يناسب سوريا.',
@@ -677,7 +677,7 @@ articlesBatch4.push({
 
 articlesBatch4.push({
   slug: 'aluminum-louver-privacy-fence-screen',
-  services: ['railings', 'windows-doors'],
+  services: ['louver-privacy-screens', 'railings', 'shutters'],
   ar: {
     title: 'فاصل خصوصية وسور ألمنيوم لوفر: الأنواع والاستخدام',
     desc: 'فاصل الخصوصية وسور الألمنيوم لوفر: شرائح أفقية مائلة تحجب النظر وتمرّر الهواء. أين يُستخدم في سوريا، والأنواع والألوان، وما نحتاجه للتسعير.',
