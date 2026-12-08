@@ -127,5 +127,29 @@
     "id": "sp-install-5"
    }
   ]
+ },
+ "louver screens": {
+  "name": "Louver privacy screens",
+  "items": [
+   {
+    "file": "img/louver/louver-1.webp",
+    "thumb": "img/louver/louver-1-t.webp",
+    "w": 736,
+    "h": 1308,
+    "id": "local-louver-1"
+   }
+  ]
+ },
+ "movable roof": {
+  "name": "Movable aluminum roof",
+  "items": [
+   {
+    "file": "img/roof/roof-1.webp",
+    "thumb": "img/roof/roof-1-t.webp",
+    "w": 848,
+    "h": 480,
+    "id": "local-roof-1"
+   }
+  ]
  }
 }
