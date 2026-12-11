@@ -652,7 +652,18 @@ write('review/index.html', renderReview());
 write('system/index.html', renderSystem());
 // ملف التحقق من ملكية الموقع في Google Search Console (لا تحذفه)
 write('googleeaa4937c2234d2e6.html', 'google-site-verification: googleeaa4937c2234d2e6.html');
-write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /system/\n\nSitemap: ${ORIGIN}${BASE}/sitemap.xml\n`);
+write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /system/\n\n${['GPTBot','OAI-SearchBot','ChatGPT-User','ClaudeBot','Claude-SearchBot','PerplexityBot','Google-Extended','Applebot-Extended','Bingbot'].map((u) => `User-agent: ${u}\nAllow: /\nDisallow: /system/\n`).join('\n')}\nSitemap: ${ORIGIN}${BASE}/sitemap.xml\n`);
+// llms.txt: ملخص منظّم للشركة لأدوات الذكاء الصناعي
+{
+  const L = [`# ${company.fullEn} (${company.fullAr})`, '', `> ${company.nameEn} (${company.nameAr}) is an aluminum and glass contracting company: windows and doors, glass facades and curtain wall, railings, shower cabins, pergolas and movable roofs, glass majlis and rooms, louver screens, shutters. Design, supply and installation. Branches in Damascus (Syria) and Sharjah/Dubai (UAE). Founded ${company.foundingYear}.`, '', '## Contact'];
+  for (const b of Object.values(branches)) L.push(`- ${b.addressFull ? b.addressFull.en : b.country}: WhatsApp ${b.tel}${b.hoursText ? ' | ' + b.hoursText.en : ''}`);
+  L.push(`- Email: ${company.email}`, `- Website: ${ORIGIN}${BASE}/`, '', '## Services (Arabic first, English under /en/)');
+  for (const x of services) L.push(`- [${x.ar.name} / ${x.en.name}](${abs('ar', `/services/${x.slug}/`)}): ${x.ar.lead}`);
+  L.push('', '## Guides and articles');
+  for (const a of articles) L.push(`- [${a.ar.title}](${abs('ar', `/articles/${a.slug}/`)}) | [EN](${abs('en', `/articles/${a.slug}/`)})`);
+  L.push('', '## Other', `- Sitemap: ${ORIGIN}${BASE}/sitemap.xml`, `- Projects: ${abs('ar', '/projects/')}`, '');
+  write('llms.txt', L.join('\n'));
+}
 write('404.html', render404());
 write('.nojekyll', '');
 write('site.webmanifest', JSON.stringify({ name: company.fullEn, short_name: company.nameEn, lang: 'ar', dir: 'rtl', start_url: `${BASE}/`, display: 'browser', theme_color: '#0a2233', background_color: '#ffffff', icons: [{ src: `${BASE}/assets/img/icon-192.png`, sizes: '192x192', type: 'image/png' }] }));
