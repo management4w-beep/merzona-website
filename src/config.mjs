@@ -30,13 +30,13 @@ export const branches = {
     country: 'SY',
     // معلومات ناقصة:
     district: null,
-    streetAddress: { ar: 'ساحة المواساة', en: 'Al Mawasat Square' },
-    addressFull: { ar: 'الجمهورية العربية السورية - دمشق، ساحة المواساة', en: 'Syrian Arab Republic - Damascus, Al Mawasat Square' },
+    streetAddress: { ar: 'الكسوة', en: 'Al Kiswah' },
+    addressFull: { ar: 'الجمهورية العربية السورية - ريف دمشق، الكسوة (ورشة ميرزونا، الافتتاح قريباً)', en: 'Syrian Arab Republic - Rif Dimashq, Al Kiswah (Merzona workshop, opening soon)' },
     instagram: 'https://www.instagram.com/merzona.sy',
     hours: ['Sa-Th 10:00-16:00'],
     hoursText: { ar: 'من السبت إلى الخميس، من الساعة 10 صباحاً حتى 4 عصراً (الجمعة عطلة)', en: 'Saturday to Thursday, 10:00 am to 4:00 pm (closed Friday)' },
-    geo: null,                  // { lat: 33.5, lng: 36.3 }
-    gbpUrl: null,               // أضف رابط خرائط ميرزونا الصحيح هنا عند إنشاء الصفحة
+    geo: { lat: 33.368412, lng: 36.271765 },
+    gbpUrl: 'https://maps.google.com/?cid=13898892530922296975',
     mapEmbedUrl: null,
     areasAr: ['كامل الأراضي السورية'],
     areasEn: ['All Syrian territory'],

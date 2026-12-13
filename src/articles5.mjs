@@ -793,7 +793,7 @@ articlesBatch4.push({
     title: 'ألمنيوم وزجاج في المزة ويعفور والمالكي وأبو رمانة: مناطق عملنا',
     desc: 'مناطق عمل ميرزونا للألمنيوم والزجاج في دمشق وريفها: المزة، المزرعة، أبو رمانة، المالكي، القصور، ضاحية قدسيا، ويعفور، وما يناسب الشقق والفلل في كل منها.',
     h1: 'مناطق عملنا في دمشق وريفها',
-    lead: 'ميرزونا للألمنيوم والزجاج تعمل في كل دمشق وريفها من فرعها في ساحة المواساة. هذه أبرز المناطق التي نفّذنا فيها أعمالاً، وما يطلبه الناس عادةً في كل نوع من البيوت.',
+    lead: 'ميرزونا للألمنيوم والزجاج تعمل في كل دمشق وريفها من ورشتها في الكسوة بريف دمشق (الافتتاح قريباً). هذه أبرز المناطق التي نفّذنا فيها أعمالاً، وما يطلبه الناس عادةً في كل نوع من البيوت.',
     sections: [
       ['داخل دمشق: المزة، المزرعة، أبو رمانة، المالكي، القصور', [
         'في هذه المناطق أغلب الأعمال في الشقق والمكاتب والمحال.',
@@ -820,14 +820,14 @@ articlesBatch4.push({
     faq: [
       ['هل تعملون في مناطق غير المذكورة؟', 'نعم، نعمل في كل دمشق وريفها وكل الأراضي السورية، وهذه فقط أبرز المناطق التي نفّذنا فيها أعمالاً.'],
       ['هل تأتون للقياس في المنطقة؟', 'نعم، بعد التواصل نحدد موعد زيارة للمكان لأخذ القياسات الدقيقة.'],
-      ['أين فرعكم في دمشق؟', 'في ساحة المواساة، ودوامه من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً.'],
+      ['أين فرعكم في دمشق؟', 'ورشتنا في الكسوة بريف دمشق والافتتاح قريباً، والدوام من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً.'],
     ],
   },
   en: {
     title: 'Aluminum & Glass in Mezzeh, Yafour, Malki and Abu Rummaneh',
     desc: 'Where Merzona Aluminum & Glass works in Damascus and its countryside: Mezzeh, Al Mazraa, Abu Rummaneh, Al Malki, Al Qusour, Qudsaya Suburb and Yafour, and what suits apartments and villas.',
     h1: 'Where we work in Damascus and its countryside',
-    lead: 'Merzona Aluminum & Glass works across Damascus and its countryside from its branch at Al Mawasat Square. These are the main areas where we have carried out work, and what people usually ask for in each type of home.',
+    lead: 'Merzona Aluminum & Glass works across Damascus and its countryside from its workshop in Al Kiswah, Rif Dimashq (opening soon). These are the main areas where we have carried out work, and what people usually ask for in each type of home.',
     sections: [
       ['Inside Damascus: Mezzeh, Al Mazraa, Abu Rummaneh, Al Malki, Al Qusour', [
         'Most work in these areas is in apartments, offices and shops.',
@@ -854,7 +854,7 @@ articlesBatch4.push({
     faq: [
       ['Do you work in areas not listed?', 'Yes. We work across Damascus, its countryside and all of Syria; these are only the main areas where we have done work.'],
       ['Do you come to measure in my area?', 'Yes. After you contact us we book a site visit to take exact measurements.'],
-      ['Where is your Damascus branch?', 'At Al Mawasat Square, open Saturday to Thursday from 10 am to 4 pm.'],
+      ['Where is your Damascus branch?', 'Our workshop is in Al Kiswah, Rif Dimashq, opening soon; hours are Saturday to Thursday, 10 am to 4 pm.'],
     ],
   },
 });

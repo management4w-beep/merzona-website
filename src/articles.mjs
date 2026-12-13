@@ -123,7 +123,7 @@ export const articles = [
         ['هل الشباك والنافذة نفس الشيء؟', 'نعم، «شباك» و«نافذة» اسمان لنفس الشيء، وتشمل شبابيك ونوافذ الألمنيوم المفصلي والسحّاب والقلّاب.'],
         ['هل ألمنيوم وألومنيوم نفس الشيء؟', 'نعم، هي كتابتان لنفس المعدن، والاسم الشائع في الأسواق «ألمنيوم».'],
         ['هل يلزم قياس الفتحات بنفسي؟', 'أرسل لنا القياسات التقريبية وصورة المكان، ويتم تأكيد القياس النهائي قبل التصنيع.'],
-        ['أين أجد محل ألمنيوم في دمشق؟', 'فرعنا في دمشق بساحة المواساة، ودوامه من السبت إلى الخميس من 10:00 إلى 16:00 والجمعة مغلق. يمكنك أيضاً إرسال صور الفتحات والقياسات عبر واتساب.'],
+        ['أين أجد محل ألمنيوم في دمشق؟', 'ورشة ميرزونا في الكسوة بريف دمشق (الافتتاح قريباً)، ودوامها من السبت إلى الخميس من 10:00 إلى 16:00 والجمعة مغلق. يمكنك أيضاً إرسال صور الفتحات والقياسات عبر واتساب.'],
       ],
     },
     en: {
@@ -298,7 +298,7 @@ export const articles = [
         ['3. حدّد النوع والتفاصيل', ['نوع الفتح، ولون الألمنيوم، ونوع الزجاج (مفرد، مزدوج، سيكوريت، لامينيت، مصنفر)، والإكسسوارات.']],
         ['4. اذكر المنطقة', ['دمشق أو ريف دمشق أو محافظة أخرى، لأن الموقع يؤثر على ترتيب التركيب والنقل.']],
         ['5. قارن العروض بذكاء', ['قارن النوع والمواصفات قبل السعر: نوع القطاع، ونوع الزجاج، والإكسسوارات، وما إذا كان التركيب مشمولاً، ومدة التنفيذ.']],
-        ['كيف تتواصل معنا؟', ['راسلنا على واتساب فرع دمشق وأرسل الصور والقياسات، أو زر فرعنا في ساحة المواساة خلال الدوام من السبت إلى الخميس.']],
+        ['كيف تتواصل معنا؟', ['راسلنا على واتساب فرع دمشق وأرسل الصور والقياسات، ونحدد معك موعداً للزيارة والقياس.']],
       ],
       faq: [
         ['هل تخدمون خارج دمشق؟', 'نعم، نخدم كامل الأراضي السورية.'],
@@ -315,7 +315,7 @@ export const articles = [
         ['2. Give approximate sizes', ['Width and height of each opening, the total railing length, or the facade area. Final sizes are normally confirmed before manufacturing.']],
         ['3. Specify type and details', ['Opening type, aluminum color, glass type (single, double, tempered, laminated, frosted) and fittings.']],
         ['4. Compare offers wisely', ['Compare the specification before the price: profile type, glass type, fittings, whether installation is included, and timing.']],
-        ['How to reach us', ['Message the Damascus branch on WhatsApp with photos and sizes, or visit our Damascus branch at Al Mawasat Square during working hours, Saturday to Thursday.']],
+        ['How to reach us', ['Message the Damascus branch on WhatsApp with photos and sizes, and we will book a visit to measure.']],
       ],
       faq: [
         ['Do you serve outside Damascus?', 'Yes, we serve all Syrian territory.'],
@@ -509,11 +509,11 @@ export const articles = [
         ['تبديل الشبابيك', ['السحّاب يوفّر مساحة في الغرف الصغيرة، والمفصلي يعطي إحكاماً أفضل. حدّد الأبعاد ونوع الزجاج وما إذا كنت تريد زجاجاً مزدوجاً لتقليل الضجيج والحرارة.']],
         ['كبائن الشاور', ['زجاج سيكوريت بإكسسوارات مقاومة للرطوبة. أرسل أبعاد منطقة الدش ونوع الباب المطلوب.']],
         ['قواطع الزجاج', ['تفصل الغرف مع إبقاء الضوء الطبيعي، وتناسب الصالونات والمكاتب الصغيرة.']],
-        ['كيف تطلب عرض سعر؟', ['صوّر المكان وأرسل القياسات التقريبية إلى واتساب فرع دمشق، أو زر فرعنا في ساحة المواساة خلال الدوام من السبت إلى الخميس.']],
+        ['كيف تطلب عرض سعر؟', ['صوّر المكان وأرسل القياسات التقريبية إلى واتساب فرع دمشق، ونحدد معك موعداً للزيارة والقياس.']],
       ],
       faq: [
         ['هل يمكن تبديل الشبابيك فقط دون أعمال أخرى؟', 'نعم، يمكن طلب تبديل الشبابيك وحدها، ونحدد معك الأنسب بعد الصور والقياسات.'],
-        ['أين فرعكم في دمشق؟', 'في ساحة المواساة بدمشق، ويخدم دمشق وريفها.'],
+        ['أين فرعكم في دمشق؟', 'ورشتنا في الكسوة بريف دمشق (الافتتاح قريباً)، ونخدم دمشق وريفها وكل سوريا.'],
       ],
     },
     en: {
@@ -525,11 +525,11 @@ export const articles = [
         ['Replacing windows', ['Sliding saves space in small rooms, while hinged gives a tighter seal. Define the sizes, glass type and whether you want double glazing to reduce noise and heat.']],
         ['Shower cabins', ['Tempered glass with moisture-resistant fittings. Send the shower area sizes and the door type you want.']],
         ['Glass partitions', ['They separate rooms while keeping natural light, and suit salons and small offices.']],
-        ['How to request a quote', ['Photograph the place and send approximate sizes to the Damascus branch on WhatsApp, or visit our Damascus branch at Al Mawasat Square during working hours, Saturday to Thursday.']],
+        ['How to request a quote', ['Photograph the place and send approximate sizes to the Damascus branch on WhatsApp, and we will book a visit to measure.']],
       ],
       faq: [
         ['Can I replace only the windows?', 'Yes, windows can be ordered on their own, and we confirm the best option after photos and sizes.'],
-        ['Where is your Damascus branch?', 'At Al Mawasat Square in Damascus, serving all Syrian territory.'],
+        ['Where is your Damascus branch?', 'Our workshop is in Al Kiswah, Rif Dimashq (opening soon), and we serve Damascus, its countryside and all of Syria.'],
       ],
     },
   },

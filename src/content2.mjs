@@ -107,7 +107,7 @@ export const aboutPage = {
     lead: 'فروعنا وما نعمله وطريقة عملنا.',
     sections: [
       ['ماذا نعمل', ['شبابيك وأبواب ألمنيوم، أنظمة سحّاب وفولدينغ، واجهات زجاجية (كيرتن وول)، درابزين وأدراج زجاجية، كبائن شاور، بيرغولا ومظلات، مجالس زجاج، قباب، زجاج معشّق ومرايا.']],
-      ['فروعنا', ['فرع دمشق في ساحة المواساة، ويخدم كامل الأراضي السورية.', 'فرع الإمارات العربية المتحدة - الشارقة يخدم كامل الإمارات العربية المتحدة.']],
+      ['فروعنا', ['فرع سوريا: ورشة ميرزونا في الكسوة بريف دمشق (الافتتاح قريباً)، ويخدم كامل الأراضي السورية.', 'فرع الإمارات العربية المتحدة - الشارقة يخدم كامل الإمارات العربية المتحدة.']],
       ['طريقة العمل', ['تراسلنا عبر واتساب بصورة للمكان وقياسات تقريبية ونوع العمل، فنرسل لك عرض السعر، وبعد الاتفاق نبدأ التنفيذ.', 'كلما كانت التفاصيل أوضح كان العرض أدق. تجد في كل صفحة خدمة قائمة بما يُستحسن تحديده قبل الطلب.']],
     ],
   },
@@ -118,7 +118,7 @@ export const aboutPage = {
     lead: 'Our branches, what we do and how we work.',
     sections: [
       ['What we do', ['Aluminum windows and doors, sliding and folding systems, curtain wall glass facades, cast aluminum and glass railings, shower cabins, pergolas and shades, glass majlis, domes, stained glass and mirrors.']],
-      ['Our branches', ['The Damascus branch is at Al Mawasat Square and serves all Syrian territory.', 'The United Arab Emirates - Sharjah branch serves all of the United Arab Emirates.']],
+      ['Our branches', ['Syria branch: the Merzona workshop in Al Kiswah, Rif Dimashq (opening soon), serving all Syrian territory.', 'The United Arab Emirates - Sharjah branch serves all of the United Arab Emirates.']],
       ['How we work', ['You message us on WhatsApp with a photo of the place, approximate sizes and the type of work. We send you a quote, and once agreed we start the work.', 'The clearer the details, the more accurate the quote. Every service page lists what is worth deciding before you order.']],
     ],
   },
