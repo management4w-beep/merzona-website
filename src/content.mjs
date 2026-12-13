@@ -402,7 +402,7 @@ export const ui = {
 export const pages = {
   home: {
     ar: {
-      title: 'ألمنيوم وزجاج دمشق: شبابيك، سيكوريت، كيرتن وول | ميرزونا',
+      title: 'ميرزونا للألمنيوم والزجاج دمشق: شبابيك، سيكوريت، كيرتن وول',
       desc: 'ميرزونا شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج: شبابيك وأبواب، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا وأكثر. فرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة.',
       h1: 'شريكك في تصميم وتنفيذ واجهات الألمنيوم والزجاج (واجهات السيكوريت) وتوابعهم في سوريا والإمارات',
       lead: '',
@@ -419,7 +419,7 @@ export const pages = {
       ctaP: 'اختر فرع الجمهورية العربية السورية - دمشق أو فرع الإمارات العربية المتحدة - الشارقة وراسلنا على واتساب.',
     },
     en: {
-      title: 'Merzona | Aluminum & Glass in Syria & the UAE',
+      title: 'Merzona Aluminum & Glass | Damascus, Sharjah & Dubai',
       desc: 'Contracting company specialized in aluminum and glass: windows, doors, glass facades, railings, shower cabins and pergolas. Branches in Syria and the UAE.',
       h1: 'Your partner in designing and building aluminum and glass facades (securit glass facades) and their accessories in Syria and the UAE',
       lead: '',

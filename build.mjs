@@ -462,6 +462,10 @@ function areaList(key, lang) {
 function orgNode(lang) {
   const n = { '@type': 'Organization', '@id': orgId, name: company.nameEn, alternateName: [company.nameAr, company.fullEn, company.fullAr], url: abs('ar', '/'), logo: { '@type': 'ImageObject', url: absAsset('img/logo.webp') }, image: absAsset('img/og-image.jpg'), email: company.email };
   if (company.foundingYear) n.foundingDate = String(company.foundingYear);
+  n.description = lang === 'ar' ? 'ميرزونا للألمنيوم والزجاج: شركة مقاولات ألمنيوم وزجاج بفرع في دمشق وفرع في الشارقة.' : 'Merzona Aluminum & Glass: an aluminum and glass contracting company with branches in Damascus and Sharjah.';
+  n.disambiguatingDescription = lang === 'ar' ? 'شركة مقاولات ألمنيوم وزجاج (شبابيك، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا)، وليست متجر ألبسة أو أثاث بنفس الاسم.' : 'An aluminum and glass contractor (windows, glass facades, railings, shower cabins, pergolas), not a clothing or furniture shop with a similar name.';
+  n.knowsAbout = ['Aluminum windows and doors', 'Curtain wall', 'Glass railings', 'Shower enclosures', 'Pergolas', 'Tempered glass', 'Double glazing'];
+  n.areaServed = [{ '@type': 'City', name: 'Damascus' }, { '@type': 'City', name: 'Sharjah' }, { '@type': 'City', name: 'Dubai' }];
   if (company.sameAs.length) n.sameAs = company.sameAs;
   n.subOrganization = [{ '@id': branchId('sy') }, { '@id': branchId('ae') }];
   n.hasOfferCatalog = { '@type': 'OfferCatalog', name: lang === 'ar' ? 'خدمات الألمنيوم والزجاج' : 'Aluminum and glass services', itemListElement: services.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s[lang].name, url: abs(lang, `/services/${s.slug}/`) } })) };

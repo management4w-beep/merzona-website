@@ -18,7 +18,7 @@ export const company = {
   email: 'info@merzona.ae',
   // ===== معلومات ناقصة (null = ما بتنعرض) =====
   foundingYear: 2023,     // سنة التأسيس
-  sameAs: ['https://www.instagram.com/merzona.sy', 'https://www.instagram.com/merzona.ae'],
+  sameAs: ['https://www.instagram.com/merzona.sy', 'https://www.instagram.com/merzona.ae', 'https://maps.google.com/?cid=9752689933972558979'],
 };
 
 export const branches = {
@@ -53,8 +53,8 @@ export const branches = {
     instagram: 'https://www.instagram.com/merzona.ae',
     hours: ['Mo-Fr 09:00-17:00'],
     hoursText: { ar: 'من الإثنين إلى الجمعة، من الساعة 9 صباحاً حتى 5 مساءً (السبت والأحد عطلة)', en: 'Monday to Friday, 9:00 am to 5:00 pm (closed Saturday and Sunday)' },
-    geo: null,
-    gbpUrl: null,
+    geo: { lat: 25.3218094, lng: 55.4887743 },
+    gbpUrl: 'https://maps.google.com/?cid=9752689933972558979',
     mapEmbedUrl: null,
     areasAr: ['كامل الإمارات العربية المتحدة'],
     areasEn: ['All of the United Arab Emirates'],
