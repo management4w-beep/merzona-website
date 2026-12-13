@@ -785,3 +785,76 @@ articlesBatch4.push({
     ],
   },
 });
+
+articlesBatch4.push({
+  slug: 'aluminum-glass-damascus-areas-mezzeh-yafour-malki',
+  services: ['windows-doors', 'railings', 'glass-majlis'],
+  ar: {
+    title: 'ألمنيوم وزجاج في المزة ويعفور والمالكي وأبو رمانة: مناطق عملنا',
+    desc: 'مناطق عمل ميرزونا للألمنيوم والزجاج في دمشق وريفها: المزة، المزرعة، أبو رمانة، المالكي، القصور، ضاحية قدسيا، ويعفور، وما يناسب الشقق والفلل في كل منها.',
+    h1: 'مناطق عملنا في دمشق وريفها',
+    lead: 'ميرزونا للألمنيوم والزجاج تعمل في كل دمشق وريفها من فرعها في ساحة المواساة. هذه أبرز المناطق التي نفّذنا فيها أعمالاً، وما يطلبه الناس عادةً في كل نوع من البيوت.',
+    sections: [
+      ['داخل دمشق: المزة، المزرعة، أبو رمانة، المالكي، القصور', [
+        'في هذه المناطق أغلب الأعمال في الشقق والمكاتب والمحال.',
+        'أكثر ما يُطلب: تبديل الشبابيك القديمة بشبابيك ألمنيوم مع زجاج مزدوج، وأبواب سحّاب للبلكون، وكبائن شاور، وأباجور.',
+        'في الشقق نهتم بالقياس الدقيق للفتحات القائمة، وبتركيب نظيف لا يخرّب الإكساء.',
+        'في القصور نفّذنا غرفة شتوية زجاجية بزجاج مزدوج مقسّى وعازل، وتجدها في صفحة المشاريع.',
+      ]],
+      ['ريف دمشق: يعفور وضاحية قدسيا', [
+        'في يعفور أغلب الأعمال في الفلل: درابزين زجاجي للدرج والتراس، وواجهات زجاجية، وشاورات، وزجاج جلسات المسبح.',
+        'نفّذنا في يعفور هاندريل زجاجي مقسّى مجلتن للدرج والتراس، والمشروع موثّق بالفيديو في صفحة المشاريع.',
+        'في ضاحية قدسيا أغلب الأعمال في الشقق: شبابيك وأبواب ألمنيوم وأباجور وشاورات.',
+      ]],
+      ['ما الذي يناسب الشقة وما الذي يناسب الفيلا؟', [
+        'الشقة: شبابيك سحّاب أو مفصلية بزجاج مزدوج، وأبواب سحّاب للبلكون، وأباجور للعزل والأمان.',
+        'الفيلا: واجهات زجاجية كبيرة، ودرابزين زجاجي، وسقف ألمنيوم متحرك أو مجلس زجاجي للحديقة والسطح.',
+        'في الحالتين: اختيار النظام المناسب للمقاس يحدد المتانة والعزل أكثر من شكل المقطع.',
+      ]],
+      ['كيف نبدأ في منطقتك؟', [
+        'أرسل على واتساب فرع سوريا صورة للمكان والقياسات التقريبية واسم المنطقة.',
+        'نحدد موعد زيارة للقياس الدقيق.',
+        'نرسل لك عرض سعر مفصّل بالأنظمة والمقاسات.',
+      ]],
+    ],
+    faq: [
+      ['هل تعملون في مناطق غير المذكورة؟', 'نعم، نعمل في كل دمشق وريفها وكل الأراضي السورية، وهذه فقط أبرز المناطق التي نفّذنا فيها أعمالاً.'],
+      ['هل تأتون للقياس في المنطقة؟', 'نعم، بعد التواصل نحدد موعد زيارة للمكان لأخذ القياسات الدقيقة.'],
+      ['أين فرعكم في دمشق؟', 'في ساحة المواساة، ودوامه من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً.'],
+    ],
+  },
+  en: {
+    title: 'Aluminum & Glass in Mezzeh, Yafour, Malki and Abu Rummaneh',
+    desc: 'Where Merzona Aluminum & Glass works in Damascus and its countryside: Mezzeh, Al Mazraa, Abu Rummaneh, Al Malki, Al Qusour, Qudsaya Suburb and Yafour, and what suits apartments and villas.',
+    h1: 'Where we work in Damascus and its countryside',
+    lead: 'Merzona Aluminum & Glass works across Damascus and its countryside from its branch at Al Mawasat Square. These are the main areas where we have carried out work, and what people usually ask for in each type of home.',
+    sections: [
+      ['Inside Damascus: Mezzeh, Al Mazraa, Abu Rummaneh, Al Malki, Al Qusour', [
+        'Most work in these areas is in apartments, offices and shops.',
+        'Most requested: replacing old windows with aluminum windows and double glazing, sliding balcony doors, shower cabins and roller shutters.',
+        'In apartments we take care to measure existing openings precisely and install cleanly without damaging finishes.',
+        'In Al Qusour we built a glass winter room with tempered insulating double glazing; you can find it on the projects page.',
+      ]],
+      ['Damascus countryside: Yafour and Qudsaya Suburb', [
+        'In Yafour most work is in villas: glass railings for stairs and terraces, glass facades, showers and pool seating glass.',
+        'In Yafour we installed a tempered laminated glass handrail for the stairs and terrace; the project is documented on video on the projects page.',
+        'In Qudsaya Suburb most work is in apartments: aluminum windows and doors, roller shutters and showers.',
+      ]],
+      ['What suits an apartment and what suits a villa?', [
+        'Apartment: sliding or casement windows with double glazing, sliding balcony doors and roller shutters for insulation and security.',
+        'Villa: large glass facades, glass railings, and a movable aluminum roof or glass majlis for the garden and roof.',
+        'In both cases, choosing the right system for the size matters more for strength and insulation than the look of the profile.',
+      ]],
+      ['How we start in your area', [
+        'Send the Syria branch a photo of the place, approximate sizes and the area name on WhatsApp.',
+        'We book a site visit for exact measurements.',
+        'We send you a detailed quote with systems and sizes.',
+      ]],
+    ],
+    faq: [
+      ['Do you work in areas not listed?', 'Yes. We work across Damascus, its countryside and all of Syria; these are only the main areas where we have done work.'],
+      ['Do you come to measure in my area?', 'Yes. After you contact us we book a site visit to take exact measurements.'],
+      ['Where is your Damascus branch?', 'At Al Mawasat Square, open Saturday to Thursday from 10 am to 4 pm.'],
+    ],
+  },
+});
