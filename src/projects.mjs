@@ -3,6 +3,7 @@
 export const IG_REEL = (id) => `https://www.instagram.com/reel/${id}/`;
 
 export const projects = [
+  ['Dg2lYk-Auj2', 'غرفة زجاجية خارجية', 'Outdoor glass room'],
   ['DgnLtqsKZMQ', 'تشطيب الهاندريل في فيلا يعفور', 'Finishing the handrail in a villa in Yafour'],
   ['DgXu3PagpUy', 'تجهيز منطقة الباربكيو في فيلا في يعفور', 'Preparing the barbecue area in a villa in Yafour'],
   ['DgVbOnug4Mq', 'زجاج جلسات المسبح', 'Glass for the pool seating areas'],
