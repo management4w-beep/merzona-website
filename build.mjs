@@ -627,6 +627,29 @@ a.b{display:inline-block;background:#fff;color:#0a2233;font-weight:700;text-deco
 <script>setTimeout(function(){ location.replace(${JSON.stringify(SYSTEM_URL)}); }, 400);</script></body></html>`;
 }
 
+// 🔗 merzona.ae/techcat و merzona.ae/catalog (2026-12-13 - حمدي: "بدي الكتالوجات كلها الفني او الصور ما يكون الرابط تبعه
+// كمان طويل... يكون مكتوب الموقع الإلكتروني تبع ميرزونا متل يللي عملناه للموظفين"): روابط قصيرة للزبون، الصفحة بتنقل للكتالوج
+// نفسو بنظام ميرزونا مع نفس الخيارات (?s=… للأنظمة، ?c=… للون أو القسم، #p=… للصورة). معاينة واتساب بلوغو ميرزونا.
+const TOOL = 'https://management4w-beep.github.io/merzona-tool/';
+function renderGo(target, ar, en, desc) {
+  const url = TOOL + target;
+  return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(ar)} — ميرزونا | Merzona ${esc(en)}</title><meta name="robots" content="noindex,follow">
+<meta name="description" content="${esc(desc)}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ميرزونا Merzona">
+<meta property="og:title" content="${esc(ar)} — ميرزونا | Merzona"><meta property="og:description" content="${esc(desc)}">
+<meta property="og:image" content="${ORIGIN}${asset('img/og-image.jpg')}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="${asset('img/favicon-32.png')}">
+<script>(function(){ try{ location.replace(${JSON.stringify(url)} + location.search + location.hash); }catch(e){} })();</script>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0a2233;color:#fff;font-family:'Cairo',system-ui,Tahoma,sans-serif;text-align:center}
+.c{padding:2rem 1.5rem;max-width:420px}.c img{width:120px;height:auto;margin-bottom:1.2rem}h1{font-size:1.35rem;margin:.2rem 0}.en{opacity:.75;font-size:.95rem;margin:.2rem 0 1.4rem}
+a.b{display:inline-block;background:#fff;color:#0a2233;font-weight:700;text-decoration:none;padding:.8rem 1.6rem;border-radius:10px}</style></head>
+<body><div class="c"><img src="${asset('img/logo-light.webp')}" alt="Merzona"><h1>${esc(ar)}</h1><p class="en">${esc(en)}</p>
+<a class="b" id="go" href="${url}">افتح · Open</a></div>
+<script>document.getElementById('go').href = ${JSON.stringify(url)} + location.search + location.hash;</script></body></html>`;
+}
+
 // ---------- الكتابة ----------
 function write(rel, data) {
   const f = path.join(DIST, rel);
@@ -650,6 +673,8 @@ for (const page of PAGES) {
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemapUrls.join('\n')}\n</urlset>\n`);
 write('review/index.html', renderReview());
 write('system/index.html', renderSystem());
+write('techcat/index.html', renderGo('techcat.html', 'الكتالوج الفني', 'Technical Catalogue', 'أنظمة الألمنيوم والزجاج من ميرزونا: المقاطع، الأبعاد، الإكسسوارات والتشطيبات — Aluminium & glass systems by Merzona.'));
+write('catalog/index.html', renderGo('catalog.html', 'كتالوج الأعمال', 'Projects Catalogue', 'صور أعمال ميرزونا للألمنيوم والزجاج — Merzona aluminium & glass works.'));
 // ملف التحقق من ملكية الموقع في Google Search Console (لا تحذفه)
 write('googleeaa4937c2234d2e6.html', 'google-site-verification: googleeaa4937c2234d2e6.html');
 write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /system/\n\n${['GPTBot','OAI-SearchBot','ChatGPT-User','ClaudeBot','Claude-SearchBot','PerplexityBot','Google-Extended','Applebot-Extended','Bingbot'].map((u) => `User-agent: ${u}\nAllow: /\nDisallow: /system/\n`).join('\n')}\nSitemap: ${ORIGIN}${BASE}/sitemap.xml\n`);
