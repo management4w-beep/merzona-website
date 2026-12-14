@@ -33,6 +33,8 @@ export const branches = {
     streetAddress: { ar: 'الكسوة', en: 'Al Kiswah' },
     addressFull: { ar: 'الجمهورية العربية السورية - ريف دمشق، الكسوة (ورشة ميرزونا، الافتتاح قريباً)', en: 'Syrian Arab Republic - Rif Dimashq, Al Kiswah (Merzona workshop, opening soon)' },
     instagram: 'https://www.instagram.com/merzona.sy',
+    // مكتب الزيارة (بموعد مسبق، نفس دوام الكسوة)
+    office: { ar: 'ساحة المواساة، دمشق: مكتب للزيارة بموعد مسبق، من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً', en: 'Al Mawasat Square, Damascus: office open for visits by appointment, Saturday to Thursday, 10 am to 4 pm' },
     hours: ['Sa-Th 10:00-16:00'],
     hoursText: { ar: 'من السبت إلى الخميس، من الساعة 10 صباحاً حتى 4 عصراً (الجمعة عطلة)', en: 'Saturday to Thursday, 10:00 am to 4:00 pm (closed Friday)' },
     geo: { lat: 33.368412, lng: 36.271765 },

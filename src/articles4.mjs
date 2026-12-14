@@ -7,7 +7,7 @@ export const articlesBatch3 = [
       title: 'للمغتربين السوريين: كيف تنفّذ أعمال الألمنيوم والزجاج في بيتك وأنت خارج سوريا؟',
       desc: 'دليل للسوري المقيم خارج البلد الذي يريد تجهيز أو ترميم بيته في سوريا: كيف تجهّز الصور والقياسات، وتكلّف من يتابع، وما تطلبه مكتوباً لتتابع عن بعد.',
       h1: 'تجهيز بيتك في سوريا وأنت في الخارج',
-      lead: 'كثير من السوريين في الخارج يجهّزون بيوتاً أو شققاً في دمشق وريفها. يمكن إدارة أعمال الألمنيوم والزجاج عن بعد إذا رُتّب الأمر بشكل واضح.',
+      lead: 'كثير من السوريين في الخارج يجهّزون بيوتاً أو شققاً في سوريا. يمكن إدارة أعمال الألمنيوم والزجاج عن بعد إذا رُتّب الأمر بشكل واضح.',
       sections: [
         ['قبل أن تبدأ', [
           'حدّد ما تريده: شبابيك وأبواب، أو درابزين أو شاور أو غير ذلك، وأعطِ كل غرفة اسماً أو رقماً.',
@@ -40,7 +40,7 @@ export const articlesBatch3 = [
       title: 'For Syrians Abroad: Doing Aluminum and Glass Work in Your Home in Syria',
       desc: 'A guide for Syrians living abroad who want to fit out or restore their home in Syria: preparing photos and sizes, appointing someone to follow up, and what to ask for in writing.',
       h1: 'Fitting out your home in Syria while you are abroad',
-      lead: 'Many Syrians abroad are preparing houses or apartments in Damascus and its countryside. Aluminum and glass work can be managed remotely if it is arranged clearly.',
+      lead: 'Many Syrians abroad are preparing houses or apartments in Syria. Aluminum and glass work can be managed remotely if it is arranged clearly.',
       sections: [
         ['Before you start', ['Decide what you want: windows and doors, railings, showers or other, and give each room a name or number.', 'We are physically in Syria, so we can visit the house and measure it ourselves. If you want a rough quote first, a relative can photograph and measure the openings following the measuring guide on our site.', 'Prepare the apartment plan or photos of each room as far as possible.']],
         ['We deal with you directly', ['You agree with us directly, with no middleman: we discuss specifications and price with you wherever you are.', 'All we usually need is someone to open the house door and receive the work for you: a relative, neighbor or anyone you trust.', 'Keep a copy of the quote, specifications and photos.']],
@@ -317,7 +317,7 @@ export const articlesBatch3 = [
         ['Does a motorized shutter work during a power cut?', 'It is best to have an emergency manual release; ask about it when ordering according to the power situation in your area.'],
         ['Can it be fitted over a glass front?', 'Yes, and it is common for protecting shop fronts.'],
         ['What is a roller window shutter?', 'It is a roller shutter of connected metal slats that rolls into a box above the window or door opening and is lowered to close it, operated manually or with an electric motor.'],
-        ['Do you supply roller shutters in Sharjah and Dubai?', 'Our Sharjah branch serves Dubai and the whole UAE. Send the opening width and height and whether you want manual or motorized operation, and we will reply with a quote.'],
+        ['Do you supply roller shutters in the UAE?', 'Our branch in Sharjah, UAE serves the whole UAE. Send the opening width and height and whether you want manual or motorized operation, and we will reply with a quote.'],
       ],
     },
   },

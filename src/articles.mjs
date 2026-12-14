@@ -123,7 +123,7 @@ export const articles = [
         ['هل الشباك والنافذة نفس الشيء؟', 'نعم، «شباك» و«نافذة» اسمان لنفس الشيء، وتشمل شبابيك ونوافذ الألمنيوم المفصلي والسحّاب والقلّاب.'],
         ['هل ألمنيوم وألومنيوم نفس الشيء؟', 'نعم، هي كتابتان لنفس المعدن، والاسم الشائع في الأسواق «ألمنيوم».'],
         ['هل يلزم قياس الفتحات بنفسي؟', 'أرسل لنا القياسات التقريبية وصورة المكان، ويتم تأكيد القياس النهائي قبل التصنيع.'],
-        ['أين أجد محل ألمنيوم في دمشق؟', 'ورشة ميرزونا في الكسوة بريف دمشق (الافتتاح قريباً)، ودوامها من السبت إلى الخميس من 10:00 إلى 16:00 والجمعة مغلق. يمكنك أيضاً إرسال صور الفتحات والقياسات عبر واتساب.'],
+        ['أين أجد محل ألمنيوم في دمشق؟', 'مكتبنا في ساحة المواساة بدمشق مفتوح للزيارة بموعد مسبق، من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً، وورشة ميرزونا في الكسوة بريف دمشق (الافتتاح قريباً). يمكنك أيضاً إرسال صور الفتحات والقياسات عبر واتساب.'],
       ],
     },
     en: {
@@ -289,14 +289,14 @@ export const articles = [
     services: ['windows-doors', 'curtain-wall', 'railings'],
     ar: {
       title: 'كيف تطلب عرض سعر ألمنيوم وزجاج في دمشق؟',
-      desc: 'خطوات عملية لطلب عرض سعر ألمنيوم وزجاج في دمشق وريفها: ماذا تصوّر، وما القياسات والتفاصيل المطلوبة، وكيف تُقارن بين العروض.',
+      desc: 'خطوات عملية لطلب عرض سعر ألمنيوم وزجاج في دمشق، سوريا: ماذا تصوّر، وما القياسات والتفاصيل المطلوبة، وكيف تُقارن بين العروض.',
       h1: 'كيف تطلب عرض سعر ألمنيوم وزجاج في دمشق',
       lead: 'كلما كانت المعلومات التي ترسلها أوضح كان عرض السعر أدقّ وأسرع. هذه قائمة عملية قبل أن تراسل أي شركة.',
       sections: [
         ['1. صوّر المكان', ['صورة عامة للفتحة أو الواجهة، وصورة قريبة لأي تفصيل مميز، ويفضل تصوير المكان من الداخل والخارج.']],
         ['2. حدّد القياسات التقريبية', ['العرض والارتفاع لكل فتحة، أو الطول الإجمالي للدرابزين، أو مساحة الواجهة. القياس النهائي يُؤكَّد عادة قبل التصنيع.']],
         ['3. حدّد النوع والتفاصيل', ['نوع الفتح، ولون الألمنيوم، ونوع الزجاج (مفرد، مزدوج، سيكوريت، لامينيت، مصنفر)، والإكسسوارات.']],
-        ['4. اذكر المنطقة', ['دمشق أو ريف دمشق أو محافظة أخرى، لأن الموقع يؤثر على ترتيب التركيب والنقل.']],
+        ['4. اذكر المنطقة', ['اسم المدينة والمنطقة، لأن الموقع يؤثر على ترتيب التركيب والنقل.']],
         ['5. قارن العروض بذكاء', ['قارن النوع والمواصفات قبل السعر: نوع القطاع، ونوع الزجاج، والإكسسوارات، وما إذا كان التركيب مشمولاً، ومدة التنفيذ.']],
         ['كيف تتواصل معنا؟', ['راسلنا على واتساب فرع دمشق وأرسل الصور والقياسات، ونحدد معك موعداً للزيارة والقياس.']],
       ],
@@ -307,7 +307,7 @@ export const articles = [
     },
     en: {
       title: 'How to Request an Aluminum and Glass Quote in Damascus',
-      desc: 'Practical steps to request an aluminum and glass quote in Damascus and its countryside: what to photograph, which sizes and details are needed, and how to compare offers.',
+      desc: 'Practical steps to request an aluminum and glass quote in Damascus, Syria: what to photograph, which sizes and details are needed, and how to compare offers.',
       h1: 'How to request an aluminum and glass quote in Damascus',
       lead: 'The clearer the information you send, the more accurate and faster the quote. Here is a practical checklist before you message any company.',
       sections: [
@@ -465,9 +465,9 @@ export const articles = [
     slug: 'villa-aluminum-glass-yafour-damascus-countryside',
     services: ['windows-doors', 'railings', 'pergolas-shades'],
     ar: {
-      title: 'ألمنيوم وزجاج للفلل في يعفور وريف دمشق: ما الذي تحتاجه؟',
-      desc: 'دليل لأصحاب الفلل في يعفور وريف دمشق: شبابيك وأبواب ألمنيوم، درابزين زجاجي للدرج والتراس، بيرغولا للحدائق، وما تحدده قبل طلب عرض السعر.',
-      h1: 'ألمنيوم وزجاج لفلل يعفور وريف دمشق',
+      title: 'ألمنيوم وزجاج للفلل في يعفور: ما الذي تحتاجه؟',
+      desc: 'دليل لأصحاب الفلل في يعفور: شبابيك وأبواب ألمنيوم، درابزين زجاجي للدرج والتراس، بيرغولا للحدائق، وما تحدده قبل طلب عرض السعر.',
+      h1: 'ألمنيوم وزجاج لفلل يعفور',
       lead: 'الفيلا تحتاج عادة أكثر من نوع عمل: شبابيك وأبواب، درابزين للدرج والتراس، وتظليل للحديقة. تنسيقها مع شركة واحدة يوفر عليك اختلاف الألوان والتفاصيل.',
       sections: [
         ['شبابيك وأبواب الفيلا', ['اختر نظام الفتح (مفصلي أو سحّاب) ولون الألمنيوم ونوع الزجاج بحسب الجهة والإطلالة، وحدّد إن كنت تريد زجاجاً مزدوجاً للعزل.']],
@@ -482,8 +482,8 @@ export const articles = [
     },
     en: {
       title: 'Aluminum and Glass for Villas in Yafour and Damascus Countryside',
-      desc: 'A guide for villa owners in Yafour and the Damascus countryside: aluminum windows and doors, glass railings for stairs and terraces, pergolas, and what to decide before asking for a quote.',
-      h1: 'Aluminum and glass for villas in Yafour and Damascus countryside',
+      desc: 'A guide for villa owners in Yafour: aluminum windows and doors, glass railings for stairs and terraces, pergolas, and what to decide before asking for a quote.',
+      h1: 'Aluminum and glass for villas in Yafour',
       lead: 'A villa usually needs more than one type of work: windows and doors, railings for stairs and terraces, and shade for the garden. Coordinating them with one company keeps colors and details consistent.',
       sections: [
         ['Villa windows and doors', ['Choose the opening system (hinged or sliding), the aluminum color and the glass type by orientation and view, and decide whether you want double glazing for insulation.']],
@@ -513,7 +513,7 @@ export const articles = [
       ],
       faq: [
         ['هل يمكن تبديل الشبابيك فقط دون أعمال أخرى؟', 'نعم، يمكن طلب تبديل الشبابيك وحدها، ونحدد معك الأنسب بعد الصور والقياسات.'],
-        ['أين فرعكم في دمشق؟', 'ورشتنا في الكسوة بريف دمشق (الافتتاح قريباً)، ونخدم دمشق وريفها وكل سوريا.'],
+        ['أين فرعكم في دمشق؟', 'مكتبنا في ساحة المواساة بدمشق مفتوح للزيارة بموعد مسبق، من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً، وورشتنا في الكسوة بريف دمشق (الافتتاح قريباً)، ونخدم كل الأراضي السورية.'],
       ],
     },
     en: {
@@ -529,7 +529,7 @@ export const articles = [
       ],
       faq: [
         ['Can I replace only the windows?', 'Yes, windows can be ordered on their own, and we confirm the best option after photos and sizes.'],
-        ['Where is your Damascus branch?', 'Our workshop is in Al Kiswah, Rif Dimashq (opening soon), and we serve Damascus, its countryside and all of Syria.'],
+        ['Where is your Damascus branch?', 'Our office at Al Mawasat Square, Damascus is open for visits by appointment, Saturday to Thursday, 10 am to 4 pm. Our workshop is in Al Kiswah, Rif Dimashq (opening soon), and we serve all of Syria.'],
       ],
     },
   },

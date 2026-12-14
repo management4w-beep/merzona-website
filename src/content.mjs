@@ -7,7 +7,7 @@ export const services = [
     cats: ['windows', 'door', 'cast aluminum doors'], // 'windows' كتالوج جديد (اختياري): أي صور تُرفع فيه تظهر أولاً
     ar: {
       name: 'شبابيك وأبواب ألمنيوم',
-      title: 'شبابيك وأبواب ألمنيوم في دمشق ودبي | ميرزونا',
+      title: 'شبابيك وأبواب ألمنيوم في سوريا والإمارات | ميرزونا',
       desc: 'تصميم وتوريد وتركيب شبابيك وأبواب الألمنيوم للبيوت والمكاتب والمحال في سوريا والإمارات. اطلب عرض سعر عبر واتساب.',
       lead: 'شبابيك وأبواب ألمنيوم للمداخل والغرف الداخلية والمحال، بتصاميم وقياسات تُحدَّد حسب مشروعك. نتولى التصميم والتوريد والتركيب.',
       features: [
@@ -37,7 +37,7 @@ export const services = [
     cats: ['cast aluminum handrails', 'glass handrail'],
     ar: {
       name: 'درابزين وأدراج زجاجية',
-      title: 'درابزين وأدراج زجاجية | دمشق ودبي | ميرزونا',
+      title: 'درابزين وأدراج زجاجية | سوريا والإمارات | ميرزونا',
       desc: 'درابزين ألمنيوم صب بتصاميم كلاسيكية وحديثة ودرابزين زجاج للأدراج والبلكونات. توريد وتركيب في سوريا والإمارات.',
       lead: 'درابزين للأدراج والبلكونات والتراسات: ألمنيوم مصبوب بتصاميم كلاسيكية وحديثة، أو زجاج بتثبيت أرضي أو جانبي.',
       features: [
@@ -97,7 +97,7 @@ export const services = [
     cats: ['curtain wall design'],
     ar: {
       name: 'واجهات زجاجية (كيرتن وول)',
-      title: 'واجهات زجاجية كيرتن وول | دمشق ودبي | ميرزونا',
+      title: 'واجهات زجاجية كيرتن وول | سوريا والإمارات | ميرزونا',
       desc: 'تنفيذ واجهات زجاجية كيرتن وول للفلل والمباني بأنظمة ألمنيوم متنوعة. اطلب عرض سعر لمشروعك في دمشق أو الإمارات.',
       lead: 'واجهات زجاجية للفلل والمباني بأنظمة ألمنيوم، من التصميم حتى التركيب.', // [كتالوج]
       features: [
@@ -127,7 +127,7 @@ export const services = [
     cats: ['showers'],
     ar: {
       name: 'كبائن شاور زجاج',
-      title: 'كبائن شاور زجاج سيكوريت | دمشق ودبي | ميرزونا',
+      title: 'كبائن شاور زجاج سيكوريت | سوريا والإمارات | ميرزونا',
       desc: 'كبائن شاور من الزجاج السيكوريت بإكسسوارات ستانلس وأسود وذهبي. تصميم وتركيب في سوريا والإمارات.',
       lead: 'كبائن شاور من الزجاج السيكوريت، بإكسسوارات ستانلس أو أسود أو ذهبي لتناسب ديكور الحمام.', // [كتالوج]
       features: [
@@ -402,7 +402,7 @@ export const ui = {
 export const pages = {
   home: {
     ar: {
-      title: 'ميرزونا للألمنيوم والزجاج دمشق: شبابيك، سيكوريت، كيرتن وول',
+      title: 'ميرزونا للألمنيوم والزجاج في دمشق، سوريا: شبابيك، سيكوريت، كيرتن وول',
       desc: 'ميرزونا شركة مقاولات متخصصة بأعمال الألمنيوم والزجاج: شبابيك وأبواب، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا وأكثر. فرع في الجمهورية العربية السورية وفرع في الإمارات العربية المتحدة.',
       h1: 'شريكك في تصميم وتنفيذ واجهات الألمنيوم والزجاج (واجهات السيكوريت) وتوابعهم في سوريا والإمارات',
       lead: '',
@@ -419,7 +419,7 @@ export const pages = {
       ctaP: 'اختر فرع الجمهورية العربية السورية - دمشق أو فرع الإمارات العربية المتحدة - الشارقة وراسلنا على واتساب.',
     },
     en: {
-      title: 'Merzona Aluminum & Glass | Damascus, Sharjah & Dubai',
+      title: 'Merzona Aluminum & Glass | Damascus, Syria & Sharjah, UAE',
       desc: 'Contracting company specialized in aluminum and glass: windows, doors, glass facades, railings, shower cabins and pergolas. Branches in Syria and the UAE.',
       h1: 'Your partner in designing and building aluminum and glass facades (securit glass facades) and their accessories in Syria and the UAE',
       lead: '',
@@ -452,19 +452,19 @@ export const pages = {
   },
   damascus: {
     ar: {
-      title: 'ألمنيوم وزجاج في دمشق | فرع ميرزونا دمشق',
+      title: 'ألمنيوم وزجاج في دمشق، سوريا | فرع ميرزونا دمشق',
       desc: 'فرع ميرزونا في دمشق لأعمال الألمنيوم والزجاج: شبابيك وأبواب، واجهات زجاجية، درابزين، كبائن شاور، بيرغولا ومرايا. تواصل عبر واتساب واطلب عرض سعر.',
-      h1: 'ميرزونا لأعمال الألمنيوم والزجاج في دمشق',
+      h1: 'ميرزونا لأعمال الألمنيوم والزجاج في دمشق، سوريا',
       lead: 'فرع ميرزونا في دمشق ينفّذ أعمال الألمنيوم والزجاج للبيوت والمكاتب والمحال: من الشبابيك والأبواب والواجهات الزجاجية إلى الدرابزين وكبائن الشاور والبيرغولا.',
       servicesH: 'خدمات الألمنيوم والزجاج في دمشق',
       servicesLead: 'كل هذه الخدمات متاحة عبر فرع دمشق. اختر الخدمة لتعرف التفاصيل.',
-      areaP: 'ورشة ميرزونا في الكسوة بريف دمشق (الافتتاح قريباً)، ويخدم فرعنا كامل الأراضي السورية. من المناطق التي نعمل فيها: المزة، المزرعة، أبو رمانة، المالكي، القصور، ضاحية قدسيا، ويعفور.',
+      areaP: 'مكتبنا في ساحة المواساة بدمشق مفتوح للزيارة بموعد مسبق، من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً، وورشة ميرزونا في الكسوة بريف دمشق (الافتتاح قريباً)، ويخدم فرعنا كامل الأراضي السورية. من المناطق التي نعمل فيها: المزة، المزرعة، أبو رمانة، المالكي، القصور، ضاحية قدسيا، ويعفور.',
       contactH: 'تواصل مع فرع دمشق',
       contactP: 'أسرع طريقة هي واتساب: أرسل صورة للمكان والقياسات التقريبية وما تحتاجه، ونرد عليك بعرض السعر.',
       faqH: 'أسئلة عن فرع دمشق',
       faq: [
-        ['أين يقع فرع ميرزونا في سوريا؟', 'ورشة ميرزونا في الكسوة بريف دمشق، والافتتاح قريباً. حتى ذلك الحين تواصل معنا عبر واتساب أو الهاتف ونحدد معك موعداً للزيارة والقياس.'],
-        ['في أي مناطق دمشق تعملون؟', 'نعمل في كل دمشق وريفها، ومن المناطق التي نفّذنا فيها أعمالاً: المزة، المزرعة، أبو رمانة، المالكي، القصور، ضاحية قدسيا، ويعفور.'],
+        ['أين يقع فرع ميرزونا في سوريا؟', 'فرعنا في دمشق، سوريا: مكتبنا في ساحة المواساة بدمشق مفتوح للزيارة بموعد مسبق، من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً، وورشة ميرزونا في الكسوة بريف دمشق والافتتاح قريباً. تواصل معنا عبر واتساب أو الهاتف لنحدد موعد زيارتك للمكتب أو موعد زيارتنا للقياس.'],
+        ['في أي مناطق دمشق تعملون؟', 'نعمل في كل الأراضي السورية، ومن المناطق التي نفّذنا فيها أعمالاً: المزة، المزرعة، أبو رمانة، المالكي، القصور، ضاحية قدسيا، ويعفور.'],
         ['هل تخدمون خارج دمشق؟', 'نعم، فرع دمشق يخدم كامل الأراضي السورية.'],
         ['ما الخدمات المتوفرة في دمشق؟', 'شبابيك وأبواب ألمنيوم، سحّاب، واجهات زجاجية كيرتن وول، درابزين وأدراج زجاجية، كبائن شاور، بيرغولا ومظلات، مرايا، فولدينغ، مجالس زجاج، قباب وزجاج معشّق.'],
         ['كيف أحصل على عرض سعر في دمشق؟', 'أرسل لنا عبر واتساب صورة للمكان والقياسات التقريبية ونوع العمل، ونرسل لك عرض السعر.'],
@@ -474,19 +474,19 @@ export const pages = {
       ],
     },
     en: {
-      title: 'Aluminum & Glass in Damascus | Merzona Damascus Branch',
+      title: 'Aluminum & Glass in Damascus, Syria | Merzona Damascus Branch',
       desc: 'Merzona\'s Damascus branch for aluminum and glass: windows, doors, glass facades, railings, shower cabins and pergolas. Message us on WhatsApp for a quote.',
-      h1: 'Merzona aluminum and glass works in Damascus',
+      h1: 'Merzona aluminum and glass works in Damascus, Syria',
       lead: 'Merzona\'s Damascus branch carries out aluminum and glass works for homes, offices and shops: from windows, doors and glass facades to railings, shower cabins and pergolas.',
       servicesH: 'Aluminum and glass services in Damascus',
       servicesLead: 'All of these services are available through the Damascus branch. Pick one to see the details.',
-      areaP: 'The Merzona workshop is in Al Kiswah, Rif Dimashq (opening soon), and our branch serves all Syrian territory. Areas we work in include Mezzeh, Al Mazraa, Abu Rummaneh, Al Malki, Al Qusour, Qudsaya Suburb and Yafour.',
+      areaP: 'Our office at Al Mawasat Square, Damascus is open for visits by appointment, Saturday to Thursday, 10 am to 4 pm. The Merzona workshop is in Al Kiswah, Rif Dimashq (opening soon), and our branch serves all Syrian territory. Areas we work in include Mezzeh, Al Mazraa, Abu Rummaneh, Al Malki, Al Qusour, Qudsaya Suburb and Yafour.',
       contactH: 'Contact the Damascus branch',
       contactP: 'WhatsApp is the fastest way: send a photo of the place, approximate sizes and what you need, and we will reply with a quote.',
       faqH: 'Questions about the Damascus branch',
       faq: [
-        ['Where is Merzona\'s Syria branch?', 'The Merzona workshop is in Al Kiswah, Rif Dimashq, opening soon. Until then, reach us on WhatsApp or by phone and we will book a visit to measure.'],
-        ['Which areas of Damascus do you work in?', 'We work across Damascus and its countryside; areas where we have carried out work include Mezzeh, Al Mazraa, Abu Rummaneh, Al Malki, Al Qusour, Qudsaya Suburb and Yafour.'],
+        ['Where is Merzona\'s Syria branch?', 'Our branch is in Damascus, Syria: our office at Al Mawasat Square is open for visits by appointment, Saturday to Thursday, 10 am to 4 pm, and the Merzona workshop in Al Kiswah, Rif Dimashq is opening soon. Reach us on WhatsApp or by phone to book a visit to the office or a visit to measure.'],
+        ['Which areas of Damascus do you work in?', 'We work across all Syrian territory; areas where we have carried out work include Mezzeh, Al Mazraa, Abu Rummaneh, Al Malki, Al Qusour, Qudsaya Suburb and Yafour.'],
         ['Do you serve areas outside Damascus?', 'Yes. The Damascus branch serves all Syrian territory.'],
         ['Which services are available in Damascus?', 'Aluminum windows and doors, sliding systems, curtain wall facades, cast aluminum and glass railings, shower cabins, pergolas and shades, mirrors, folding systems, glass majlis, domes and stained glass.'],
         ['How do I get a quote in Damascus?', 'Send us a photo of the place, approximate sizes and the type of work on WhatsApp, and we will send you a quote.'],
