@@ -680,6 +680,8 @@ write('review/index.html', renderReview());
 write('system/index.html', renderSystem());
 write('techcat/index.html', renderGo('techcat.html', 'الكتالوج الفني', 'Technical Catalogue', 'أنظمة الألمنيوم والزجاج من ميرزونا: المقاطع، الأبعاد، الإكسسوارات والتشطيبات — Aluminium & glass systems by Merzona.'));
 write('catalog/index.html', renderGo('catalog.html', 'كتالوج الأعمال', 'Projects Catalogue', 'صور أعمال ميرزونا للألمنيوم والزجاج — Merzona aluminium & glass works.'));
+// ✍️ 2026-12-15 (حمدي: "التوقيع الإلكتروني الرابط تبعه... بدي ياه يكون مربوط بالموقع الالكتروني"): merzona.ae/sign/?ref=…&t=…
+write('sign/index.html', renderGo('sign.html', 'توقيع العقد', 'Contract Signing', 'التوقيع الإلكتروني على عرض السعر والعقد من ميرزونا — Merzona e-signature.'));
 // ملف التحقق من ملكية الموقع في Google Search Console (لا تحذفه)
 write('googleeaa4937c2234d2e6.html', 'google-site-verification: googleeaa4937c2234d2e6.html');
 write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /system/\n\n${['GPTBot','OAI-SearchBot','ChatGPT-User','ClaudeBot','Claude-SearchBot','PerplexityBot','Google-Extended','Applebot-Extended','Bingbot'].map((u) => `User-agent: ${u}\nAllow: /\nDisallow: /system/\n`).join('\n')}\nSitemap: ${ORIGIN}${BASE}/sitemap.xml\n`);
