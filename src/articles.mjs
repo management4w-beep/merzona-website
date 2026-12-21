@@ -86,6 +86,7 @@ export const articles = [
       ],
       faq: [
         ['Are securit and tempered the same?', 'Yes. They are names for the same heat-treated glass; the difference is only in the dialect.'],
+        ['What does tempered glass mean?', 'Tempered glass is ordinary glass heated to a high temperature and cooled quickly so it resists impact and bending better. It is also called securit or hardened glass.'],
         ['Can tempered glass be cut after installation?', 'No. Cutting, drilling and edge work are done before tempering.'],
       ],
     },
