@@ -303,7 +303,7 @@ export const articlesBatch3 = [
       ],
     },
     en: {
-      title: 'Rolling Shutters for Shops and Homes: Types and How to Choose',
+      title: 'Shop Shutters (Rolling Shutters) for Shops and Homes: Types and How to Choose',
       desc: 'A shutter (roller shutter) is a screen that rolls up and down to protect a shop or window. Learn the manual and motorized types and what to decide before fitting.',
       h1: 'Shutters: protecting the shop and window',
       lead: 'A shutter (roller shutter) is a screen of metal slats rolled above the opening and lowered to close it, the common way to protect shop fronts.',
@@ -316,6 +316,7 @@ export const articlesBatch3 = [
       faq: [
         ['Does a motorized shutter work during a power cut?', 'It is best to have an emergency manual release; ask about it when ordering according to the power situation in your area.'],
         ['Can it be fitted over a glass front?', 'Yes, and it is common for protecting shop fronts.'],
+        ['What is a shop shutter?', 'A shop shutter is a rolling shutter of connected metal slats that rolls up above the opening and is lowered to close and protect the shop front. It can be manual or motorized.'],
         ['What is a roller window shutter?', 'It is a roller shutter of connected metal slats that rolls into a box above the window or door opening and is lowered to close it, operated manually or with an electric motor.'],
         ['Do you supply roller shutters in the UAE?', 'Our branch in Sharjah, UAE serves the whole UAE. Send the opening width and height and whether you want manual or motorized operation, and we will reply with a quote.'],
       ],

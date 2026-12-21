@@ -777,6 +777,7 @@ articlesBatch4.push({
       ]],
     ],
     faq: [
+      ['What is a louver fence?', 'A louver fence is a fence or screen of angled horizontal aluminum slats on an aluminum frame. It blocks direct view and lets air and light through.'],
       ['Does it block the view completely?', 'It blocks direct view from ordinary angles depending on the slat angle and gap, though something may show at a sharp angle. We choose the angle for what you want.'],
       ['Does it rust?', 'No. Aluminum does not rust, and powder coating protects it and holds the color.'],
       ['Can it be fitted on an existing concrete fence?', 'Usually yes, by fixing an aluminum frame on the fence or between posts. We inspect the place first.'],
