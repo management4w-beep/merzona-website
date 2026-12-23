@@ -179,3 +179,29 @@
     if (preview || (d >= '2026-12-06' && d <= '2026-12-09')) { el.hidden = false; var hf = document.getElementById('hflag'); if (hf) hf.hidden = false; }
   } catch (e) {}
 })();
+
+/* عدّاد زيارات خاص بميرزونا: أعداد بس، بدون كوكيز وبدون أي معلومة عن الزائر. الأرقام: /site-stats بسيرفر ميرزونا */
+(function () {
+  try {
+    if (!/^(www\.)?merzona\.ae$/.test(location.hostname) || navigator.webdriver || !navigator.sendBeacon) return;
+    var URL_ = 'https://merzona-server-production.up.railway.app/site-hit';
+    var path = location.pathname.replace(/index\.html$/, '');
+    var send = function (q) { try { navigator.sendBeacon(URL_ + '?p=' + encodeURIComponent(path) + q); } catch (e) {} };
+    var host = ''; try { host = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+    var nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
+    var src = '';
+    if (!/(^|\.)merzona\.ae$/.test(host) && nav.type !== 'reload' && nav.type !== 'back_forward') {
+      var from = ((location.search.match(/[?&]utm_source=([^&]*)/) || [])[1] || host).toLowerCase();
+      var map = [['google', /google/], ['bing', /bing/], ['instagram', /instagram|^ig$/], ['facebook', /facebook|^fb/], ['tiktok', /tiktok/], ['youtube', /youtu/], ['whatsapp', /whatsapp|wa\.me/], ['ai', /chatgpt|openai|claude|perplexity|gemini|copilot/]];
+      src = from ? 'other' : 'direct';
+      for (var i = 0; i < map.length; i++) if (map[i][1].test(from)) { src = map[i][0]; break; }
+      if (/gemini|copilot/.test(from)) src = 'ai';
+    }
+    send('&e=view' + (src ? '&s=' + src : ''));
+    document.addEventListener('click', function (ev) {
+      var a = ev.target && ev.target.closest && ev.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href') || '', e = /^https:\/\/wa\.me\//.test(h) ? 'wa' : /^tel:/.test(h) ? 'tel' : ''; if (!e) return;
+      send('&e=' + e + '&b=' + (/963939919670/.test(h) ? 'sy' : /971508471158/.test(h) ? 'ae' : ''));
+    }, true);
+  } catch (e) {}
+})();
