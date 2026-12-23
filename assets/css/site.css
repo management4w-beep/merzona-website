@@ -393,7 +393,7 @@ html[lang=en]{--hf:Georgia,"Times New Roman",serif}
 .sec h2,.sec>.wrap>h2,.about h2,.band h2,.ft h2,.phero h1,.phero .lead,.phero .crumbs,.guide-c,.guide-c *{text-align:center}
 .sec h2,.about h2,.band h2{margin-inline:auto}
 .phero h1,.phero .lead{margin-inline:auto;max-width:44ch}
-.phero .crumbs,.phero nav{justify-content:center;display:flex;flex-wrap:wrap}
+.phero .crumbs,.phero nav{justify-content:center;align-items:center;display:flex;flex-wrap:wrap}
 .sec .sub,.sec>.wrap>p.lead,.sec-head,.sec-head *{text-align:center;margin-inline:auto}
 .hero h1,.hero .lead{text-align:center;margin-inline:auto}.hero-in>div:first-child{text-align:center}.hero .btns,.hero .cta-row{justify-content:center}
 
@@ -467,3 +467,5 @@ html[lang=en] .prog{transform-origin:left}
 @keyframes hfwave{from{background-position:0 0}to{background-position:-200% 0}}
 .hero-t h1,.hero-t .lead{text-shadow:0 2px 14px rgba(0,0,0,.75)}
 @media (prefers-reduced-motion:reduce){.hf-shade{animation:none}}
+
+.two>div>p>.btn{margin-block-end:.6rem}

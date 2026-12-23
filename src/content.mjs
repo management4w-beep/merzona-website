@@ -510,7 +510,7 @@ export const pages = {
       faq: [
         ['هل تخدمون الإمارات كلها؟', 'نعم، فرعنا في الإمارات العربية المتحدة - الشارقة يخدم كامل الإمارات العربية المتحدة.'],
         ['كيف أتواصل مع فرع الإمارات العربية المتحدة - الشارقة؟', 'عبر واتساب أو الهاتف على الرقم الظاهر في هذه الصفحة.'],
-        ['ما ساعات دوام فرع الإمارات العربية المتحدة - الشارقة؟', 'من الأحد إلى الخميس، من الساعة 8 صباحاً حتى 4 عصراً، والجمعة والسبت عطلة.'],
+        ['ما ساعات دوام فرع الإمارات العربية المتحدة - الشارقة؟', 'من الإثنين إلى الجمعة، من الساعة 9 صباحاً حتى 5 مساءً، والسبت والأحد عطلة.'],
         ['كيف أحصل على عرض سعر؟', 'أرسل لنا صورة للمكان والقياسات التقريبية ونوع العمل عبر واتساب، ونرسل لك عرض السعر.'],
       ],
     },
@@ -527,7 +527,7 @@ export const pages = {
       faq: [
         ['Do you serve the whole UAE?', 'Yes. Our United Arab Emirates - Sharjah branch serves all of the UAE.'],
         ['How do I contact the United Arab Emirates - Sharjah branch?', 'On WhatsApp or by phone, using the number shown on this page.'],
-        ['What are the United Arab Emirates - Sharjah branch working hours?', 'Sunday to Thursday, 8:00 am to 4:00 pm. Closed on Friday and Saturday.'],
+        ['What are the United Arab Emirates - Sharjah branch working hours?', 'Monday to Friday, 9:00 am to 5:00 pm. Closed on Saturday and Sunday.'],
         ['How do I get a quote?', 'Send us a photo of the place, approximate sizes and the type of work on WhatsApp, and we will send you a quote.'],
       ],
     },

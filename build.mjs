@@ -11,6 +11,7 @@ import { arTitles, seoExtra, branchSeo } from './src/seo.mjs';
 const sa = (b, lang) => (b.streetAddress && typeof b.streetAddress === 'object' ? b.streetAddress[lang] : b.streetAddress);
 import { extra } from './src/services-extra.mjs';
 import { projects, projectsPage, IG_REEL } from './src/projects.mjs';
+import { sameProject, mergedPages, projectsForService, similarProjects, projectsInBranch } from './src/project-links.mjs';
 import { syriaDayPage, syriaBanner } from './src/syria-day.mjs';
 import { labels as artUi, articlesIndex, articles, glossaryPage } from './src/articles.mjs';
 import { infographicsPage } from './src/infographics.mjs';
@@ -299,9 +300,9 @@ const COVERED = new Set(['DfpTyo1AYmx', 'DfNDHIegNM4', 'DeKPGybATmP']);
 const COVER_HAS_LOGO = new Set(['DfNDHIegNM4']); // الفيديو نفسه فيه لوغو فوق - ما منكرّره
 function projectCard(lang, p) {
   const u = projectsPage[lang];
-  const det = projectDetails[p.id];
+  const det = projectDetails[sameProject[p.id] || p.id];
   const link = det ? `href="${href(lang, `/projects/${det.slug}/`)}"` : `href="${IG_REEL(p.id)}" target="_blank" rel="noopener"`;
-  return `<a class="pcard${COVERED.has(p.id) ? ' pcov' : ''}" ${link}><img src="${asset(`img/projects/${p.id}.webp`)}" width="408" height="545" alt="${esc(p[lang])}" loading="lazy">${COVERED.has(p.id) ? `<span class="pcv${COVER_HAS_LOGO.has(p.id) ? ' nl' : ''}" aria-hidden="true"><img src="${asset('img/logo-mark.webp')}" width="64" height="64" alt="" loading="lazy"><b>Merzona</b><em>${esc(p[lang])}</em></span>` : ''}<span class="pt">${esc(p[lang])}</span><span class="pw">${esc(u.watch)}</span></a>`;
+  return `<a class="pcard${COVERED.has(p.id) ? ' pcov' : ''}" ${link}><img src="${asset(`img/projects/${p.id}.webp`)}" width="408" height="545" alt="${esc(p[lang])}" loading="lazy">${COVERED.has(p.id) ? `<span class="pcv${COVER_HAS_LOGO.has(p.id) ? ' nl' : ''}" aria-hidden="true"><img src="${asset('img/logo-mark.webp')}" width="64" height="64" alt="" loading="lazy"><b>Merzona</b><em>${esc(p[lang])}</em></span>` : ''}<span class="pt">${esc(p[lang])}</span><span class="pw">${esc(det ? (lang === 'ar' ? 'تفاصيل المشروع' : 'Project details') : u.watch)}</span></a>`;
 }
 const GUIDE_VIS = [
   ['curtain-wall-section', { ar: 'مقطع كيرتن وول بقاطع حراري', en: 'Curtain wall section with thermal break' }],
@@ -340,9 +341,27 @@ function bodyProject(lang, page) {
   const c = page.copy[lang], p = projects.find((x) => x.id === page.pid), u = projectsPage[lang];
   const svc = page.det.services.map((s) => svcBySlug[s]).filter(Boolean);
   return `${phero(lang, page, c)}
-<section class="sec"><div class="wrap two"><div><dl class="pfacts">${c.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p><a class="btn" href="${IG_REEL(p.id)}" target="_blank" rel="noopener">${esc(u.watch)}</a></p></div><div><img class="pimg" src="${asset(`img/projects/${p.id}.webp`)}" width="408" height="545" alt="${esc(c.h1)}" loading="eager"></div></div></section>
+<section class="sec"><div class="wrap two"><div><dl class="pfacts">${c.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p><a class="btn" href="${IG_REEL(p.id)}" target="_blank" rel="noopener">${esc(u.watch)}</a>${Object.keys(sameProject).filter((k) => sameProject[k] === p.id).map((k) => ` <a class="btn" href="${IG_REEL(k)}" target="_blank" rel="noopener">${lang === 'ar' ? 'فيديو ثانٍ من المشروع' : 'Second video of the project'}</a>`).join('')}</p></div><div><img class="pimg" src="${asset(`img/projects/${p.id}.webp`)}" width="408" height="545" alt="${esc(c.h1)}" loading="eager"></div></div></section>
 <section class="sec sec-alt"><div class="wrap"><h2>${esc(ui[lang].nav.services)}</h2><p class="chips">${svc.map((s) => `<a href="${href(lang, `/services/${s.slug}/`)}">${esc(s[lang].name)}</a>`).join('')}<a href="${href(lang, '/projects/')}">${esc(u.all)}</a></p></div></section>
+${projectsBlock(lang, lang === 'ar' ? 'مشاريع مشابهة' : 'Similar projects', similarProjects(p.id))}
 ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP, c.h1)}`;
+}
+
+// مشاريع ومقالات مرتبطة (ربط داخلي بين الخدمات والمشاريع والمقالات)
+function projectsBlock(lang, h, list, alt = false) {
+  if (!list.length) return '';
+  return `<section class="sec${alt ? ' sec-alt' : ''}"><div class="wrap"><h2>${esc(h)}</h2><div class="pgrid">${list.map((p) => projectCard(lang, p)).join('')}</div><p class="more-c"><a href="${href(lang, '/projects/')}">${esc(projectsPage[lang].all)}</a></p></div></section>`;
+}
+// الأقرب موضوعاً: ترتيب الخدمة بالمقال يدل على أهميتها. التدوير حسب موقع المقال حتى توصل الروابط لكل المقالات
+const articlesFor = (slug, n) => articles.filter((a) => a.services.includes(slug)).sort((a, b) => a.services.indexOf(slug) - b.services.indexOf(slug)).slice(0, n);
+function relatedArticles(a, n = 3) {
+  const at = articles.indexOf(a), len = articles.length;
+  const score = (x) => a.services.reduce((t, s, i) => t + (x.services.includes(s) ? (a.services.length - i) * (x.services[0] === s ? 2 : 1) : 0), 0);
+  return articles.filter((x) => x !== a).map((x) => [x, score(x), (articles.indexOf(x) - at + len) % len]).sort((x, y) => y[1] - x[1] || x[2] - y[2]).slice(0, n).map((x) => x[0]);
+}
+function articlesBlock(lang, list, alt = false) {
+  if (!list.length) return '';
+  return `<section class="sec${alt ? ' sec-alt' : ''}"><div class="wrap"><h2>${esc(artUi[lang].alsoRead)}</h2><p class="chips">${list.map((a) => `<a href="${href(lang, `/articles/${a.slug}/`)}">${esc(a[lang].h1)}</a>`).join('')}<a class="chip-all" href="${href(lang, '/articles/')}">${esc(artUi[lang].allArticles)}</a></p></div></section>`;
 }
 
 function articlesTeaser(lang, n = 3) {
@@ -360,7 +379,7 @@ ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP)}`;
 function bodyArticle(lang, page) {
   const a = page.art, c = a[lang], u = artUi[lang];
   const svc = a.services.map((s) => svcBySlug[s]).filter(Boolean);
-  const others = articles.filter((x) => x.slug !== a.slug).slice(0, 3);
+  const others = relatedArticles(a);
   const aimg = artImgUrl(a.slug, lang);
   return `${phero(lang, page, c)}
 ${aimg ? `<section class="sec sec-tight"><div class="wrap narrow"><figure class="a-hero"><img src="${aimg}" width="800" height="600" alt="${esc(c.h1)}" decoding="async"></figure></div></section>` : ''}
@@ -403,8 +422,10 @@ ${prose}
 <section class="sec"><div class="wrap two"><div><h2>${esc(t.features)}</h2><ul class="ticks">${c.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div><div><h2>${esc(t.uses)}</h2><ul class="plain">${c.uses.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div></div></section>
 ${beforeAfterBlock(lang, s.slug)}
 ${galleryBlock(lang, s.cats, { per: 12, limit: 12, heading: `${t.ourWork}: ${c.name}` })}
+${projectsBlock(lang, lang === 'ar' ? `مشاريع نفّذناها: ${c.name}` : `Projects we have carried out: ${c.name}`, projectsForService(s.slug))}
 <section class="sec"><div class="wrap two"><div><h2>${esc(t.checklistH)}</h2><p>${esc(t.checklistP)}</p></div><div><ul class="ticks">${cl.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div></div></section>
 ${faqBlock(lang, t.faq, faqs)}
+${articlesBlock(lang, articlesFor(s.slug, 6))}
 <section class="sec sec-alt"><div class="wrap"><h2>${esc(t.related)}</h2><p class="chips">${related.map((x) => `<a href="${href(lang, `/services/${x.slug}/`)}">${esc(x[lang].name)}</a>`).join('')}<a class="chip-all" href="${href(lang, '/services/')}">${esc(t.allServices)}</a></p></div></section>
 ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP, c.name)}`;
 }
@@ -418,6 +439,7 @@ function bodyBranch(lang, page) {
   return `${phero(lang, page, c)}
 <section class="sec"><div class="wrap two bpage"><div class="prose">${seo ? `<h2>${esc(seo.h)}</h2>${seo.ps.map((p) => `<p>${esc(p)}</p>`).join('')}` : ''}${c.areaP ? `<p class="area">${esc(c.areaP)}</p>` : ''}</div><div>${branchBlock(lang, key)}</div></div></section>
 <section class="sec sec-alt"><div class="wrap"><h2>${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p><ul class="svc-list svc-cards">${svcList}</ul></div></section>
+${projectsBlock(lang, key === 'sy' ? (lang === 'ar' ? 'من مشاريعنا في سوريا' : 'Our projects in Syria') : (lang === 'ar' ? 'من مشاريعنا في الإمارات' : 'Our projects in the UAE'), projectsInBranch(key))}
 ${galleryBlock(lang, mix, { per: 1, limit: 8, heading: t.ourWork })}
 ${faqBlock(lang, c.faqH, c.faq)}`;
 }
@@ -676,6 +698,11 @@ for (const page of PAGES) {
   }
 }
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemapUrls.join('\n')}\n</urlset>\n`);
+// صفحات اندمجت: تحويل فوري مع canonical للصفحة الجديدة (GitHub Pages ما بيدعم 301)
+for (const [from, to] of Object.entries(mergedPages)) for (const lang of LANGS) {
+  const url = abs(lang, `/projects/${to}/`);
+  write(`${lang === 'en' ? 'en/' : ''}projects/${from}/index.html`, `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>${esc(projectDetails[Object.keys(projectDetails).find((k) => projectDetails[k].slug === to)][lang].h1)}</title><link rel="canonical" href="${url}"><meta http-equiv="refresh" content="0;url=${url}"></head><body><a href="${url}">${url}</a></body></html>`);
+}
 write('review/index.html', renderReview());
 write('system/index.html', renderSystem());
 write('techcat/index.html', renderGo('techcat.html', 'الكتالوج الفني', 'Technical Catalogue', 'أنظمة الألمنيوم والزجاج من ميرزونا: المقاطع، الأبعاد، الإكسسوارات والتشطيبات — Aluminium & glass systems by Merzona.'));
