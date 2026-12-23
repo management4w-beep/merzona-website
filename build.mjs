@@ -296,8 +296,8 @@ function articleCard(lang, a) {
   const c = a[lang], img = artImgUrl(a.slug, lang);
   return `<a class="acard" href="${href(lang, `/articles/${a.slug}/`)}">${img ? `<div class="ac-img"><img src="${img}" width="800" height="600" alt="${esc(c.h1)}" loading="lazy" decoding="async"></div>` : ''}<div class="ac-t"><h3>${esc(c.h1)}</h3><p>${esc(c.lead)}</p><span class="more">${esc(artUi[lang].readMore)}</span></div></a>`;
 }
-const COVERED = new Set(['DfpTyo1AYmx', 'DfNDHIegNM4', 'DeKPGybATmP']);
-const COVER_HAS_LOGO = new Set(['DfNDHIegNM4']); // الفيديو نفسه فيه لوغو فوق - ما منكرّره
+const COVERED = new Set(['DfpTyo1AYmx', 'DfNDHIegNM4', 'DeKPGybATmP', 'DhQpIBgggjj']);
+const COVER_HAS_LOGO = new Set(['DfNDHIegNM4', 'DhQpIBgggjj']); // الفيديو نفسه فيه لوغو فوق - ما منكرّره
 function projectCard(lang, p) {
   const u = projectsPage[lang];
   const det = projectDetails[sameProject[p.id] || p.id];

@@ -4,6 +4,7 @@ import { projects } from './projects.mjs';
 import { projectDetails } from './project-details.mjs';
 
 const byTitle = {
+  DhQpIBgggjj: ['shower-cabins'],
   'DhIoDXGi-Dl': ['movable-aluminum-roof', 'pergolas-shades'],
   Dg7w_68gYgf: ['movable-aluminum-roof', 'pergolas-shades'],
   'Dg2lYk-Auj2': ['glass-majlis'],
