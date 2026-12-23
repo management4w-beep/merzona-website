@@ -3,6 +3,8 @@
 export const IG_REEL = (id) => `https://www.instagram.com/reel/${id}/`;
 
 export const projects = [
+  ['DhIoDXGi-Dl', 'عزل سيستم بيوكليماتيك السقف المتحرك', 'Insulation for the bioclimatic movable roof system'],
+  ['Dg7w_68gYgf', 'نظام سقف المنيوم شفرات متحركة ضد الماء والعوامل الجوية', 'Aluminium roof system with movable louvers, resistant to water and weather'],
   ['Dg2lYk-Auj2', 'غرفة زجاجية خارجية', 'Outdoor glass room'],
   ['DgnLtqsKZMQ', 'تشطيب الهاندريل في فيلا يعفور', 'Finishing the handrail in a villa in Yafour'],
   ['DgXu3PagpUy', 'تجهيز منطقة الباربكيو في فيلا في يعفور', 'Preparing the barbecue area in a villa in Yafour'],
