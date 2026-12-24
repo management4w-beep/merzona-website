@@ -497,7 +497,7 @@ function orgNode(lang) {
 function branchNode(key, lang) {
   const b = branches[key], t = ui[lang];
   const addr = { '@type': 'PostalAddress', addressCountry: b.country };
-  if (key === 'sy') { addr.addressLocality = lang === 'ar' ? 'الكسوة' : 'Al Kiswah'; addr.addressRegion = lang === 'ar' ? 'ريف دمشق' : 'Rif Dimashq'; }
+  if (key === 'sy') { addr.addressLocality = lang === 'ar' ? 'عقربا' : 'Aqraba'; addr.addressRegion = lang === 'ar' ? 'ريف دمشق' : 'Rif Dimashq'; }
   const street = [b.district ? b.district[lang] : null, b.streetAddress ? sa(b, lang) : null].filter(Boolean).join(lang === 'ar' ? '، ' : ', ');
   if (street) addr.streetAddress = street;
   const n = { '@type': ['LocalBusiness', 'HomeAndConstructionBusiness'], '@id': branchId(key), name: `${lang === 'ar' ? company.fullAr : company.fullEn} - ${key === 'sy' ? (lang === 'ar' ? 'دمشق' : 'Damascus') : (lang === 'ar' ? 'الإمارات' : 'UAE')}`, url: abs(lang, key === 'sy' ? '/damascus/' : '/uae/'), telephone: b.tel, email: company.email, image: absAsset('img/og-image.jpg'), logo: absAsset('img/logo.webp'), address: addr, areaServed: areaList(key, lang), parentOrganization: { '@id': orgId } };

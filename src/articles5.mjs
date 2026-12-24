@@ -821,7 +821,7 @@ articlesBatch4.push({
     faq: [
       ['هل تعملون في مناطق غير المذكورة؟', 'نعم، نعمل في كل الأراضي السورية، وهذه فقط أبرز المناطق التي نفّذنا فيها أعمالاً.'],
       ['هل تأتون للقياس في المنطقة؟', 'نعم، بعد التواصل نحدد موعد زيارة للمكان لأخذ القياسات الدقيقة.'],
-      ['أين فرعكم في دمشق؟', 'مكتبنا في ساحة المواساة بدمشق مفتوح للزيارة بموعد مسبق، من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً، وورشتنا في الكسوة بريف دمشق والافتتاح قريباً.'],
+      ['أين فرعكم في دمشق؟', 'مكتبنا في ساحة المواساة بدمشق مفتوح للزيارة بموعد مسبق، من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً، وورشتنا في عقربا بريف دمشق.'],
     ],
   },
   en: {
@@ -855,7 +855,7 @@ articlesBatch4.push({
     faq: [
       ['Do you work in areas not listed?', 'Yes. We work across all Syrian territory; these are only the main areas where we have done work.'],
       ['Do you come to measure in my area?', 'Yes. After you contact us we book a site visit to take exact measurements.'],
-      ['Where is your Damascus branch?', 'Our office at Al Mawasat Square, Damascus is open for visits by appointment, Saturday to Thursday, 10 am to 4 pm, and our workshop in Al Kiswah, Rif Dimashq is opening soon.'],
+      ['Where is your Damascus branch?', 'Our office at Al Mawasat Square, Damascus is open for visits by appointment, Saturday to Thursday, 10 am to 4 pm, and our workshop is in Aqraba, Rif Dimashq.'],
     ],
   },
 });
