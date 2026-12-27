@@ -650,7 +650,7 @@ function renderSystem() {
 .c{padding:2rem 1.5rem;max-width:420px}.c img{width:120px;height:auto;margin-bottom:1.2rem}h1{font-size:1.35rem;margin:.2rem 0}.en{opacity:.75;font-size:.95rem;margin:.2rem 0 1.4rem}
 a.b{display:inline-block;background:#fff;color:#0a2233;font-weight:700;text-decoration:none;padding:.8rem 1.6rem;border-radius:10px}p.s{opacity:.6;font-size:.8rem;margin-top:1.2rem}</style></head>
 <body><div class="c"><img src="${asset('img/logo-light.webp')}" alt="Merzona"><h1>🔐 دخول الموظفين والشركاء</h1><p class="en">Staff &amp; partners login</p>
-<a class="b" href="${SYSTEM_URL}">فتح نظام ميرزونا · Open the system</a><p class="s">عم ننقلك للنظام… · Redirecting…</p></div>
+<a class="b" href="${SYSTEM_URL}">فتح نظام ميرزونا · Open the system</a><p class="s">جارٍ تحويلك إلى النظام… · Redirecting…</p></div>
 <script>setTimeout(function(){ location.replace(${JSON.stringify(SYSTEM_URL)}); }, 400);</script></body></html>`;
 }
 
