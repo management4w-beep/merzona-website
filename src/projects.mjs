@@ -3,6 +3,7 @@
 export const IG_REEL = (id) => `https://www.instagram.com/reel/${id}/`;
 
 export const projects = [
+  ['DhidSPKyZ4v', 'شاور زجاج من دون إطار', 'Frameless glass shower'],
   ['DhQpIBgggjj', 'تركيب شاور زجاج', 'Glass shower installation'], // العنوان من لقطات الفيديو: نص المنشور بيحكي عن هاندريل بالغلط
   ['DhIoDXGi-Dl', 'عزل سيستم بيوكليماتيك السقف المتحرك', 'Insulation for the bioclimatic movable roof system'],
   ['Dg7w_68gYgf', 'نظام سقف المنيوم شفرات متحركة ضد الماء والعوامل الجوية', 'Aluminium roof system with movable louvers, resistant to water and weather'],

@@ -1,6 +1,36 @@
 // تفاصيل مشاريع قدّمها صاحب الشركة بنفسه. لا نضيف هنا إلا ما أكّده.
 // كل مشروع هنا يحصل على صفحة خاصة؛ الباقي يبقى بطاقة تفتح الفيديو على إنستغرام.
 export const projectDetails = {
+  DhidSPKyZ4v: { // المكان غير مذكور بالمنشور ولا بالفيديو، فما انكتب
+    slug: 'frameless-glass-shower-10mm',
+    services: ['shower-cabins'],
+    ar: {
+      title: 'شاور زجاج من دون إطار 10 ملم | مشروع ميرزونا',
+      desc: 'تركيب شاور زجاج من دون إطار بسماكة 10 ملم، مع إكسسوارات ستانلس وسيليكون كريستال شفاف وباب بمفصلات يغلق لوحده. شاهد فيديو المشروع.',
+      h1: 'شاور زجاج من دون إطار بسماكة 10 ملم',
+      lead: 'شاور زجاج من دون إطار حامل للزجاج، بإكسسوارات ستانلس وباب بمفصلات يغلق لوحده.',
+      facts: [
+        ['نوع العمل', 'تركيب شاور زجاج من دون إطار'],
+        ['سماكة الزجاج', '10 ملم'],
+        ['الإكسسوارات', 'ستانلس'],
+        ['الباب', 'بمفصلات تغلقه لوحده وترجعه إلى مكانه'],
+        ['السيليكون', 'كريستال شفاف'],
+      ],
+    },
+    en: {
+      title: 'Frameless Glass Shower, 10 mm Glass | Merzona Project',
+      desc: 'Installation of a frameless glass shower enclosure in 10 mm glass, with stainless steel accessories, clear crystal silicone and a self-closing hinged door.',
+      h1: 'Frameless glass shower in 10 mm glass',
+      lead: 'A glass shower enclosure with no supporting frame, stainless steel accessories and a self-closing hinged door.',
+      facts: [
+        ['Type of work', 'Frameless glass shower installation'],
+        ['Glass thickness', '10 mm'],
+        ['Accessories', 'Stainless steel'],
+        ['Door', 'Self-closing hinges that return it to position'],
+        ['Silicone', 'Clear crystal'],
+      ],
+    },
+  },
   DfpTyo1AYmx: {
     slug: 'glass-handrail-showers-yafour',
     services: ['railings', 'shower-cabins'],
