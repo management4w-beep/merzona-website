@@ -28,13 +28,14 @@ const ORIGIN = U.origin;
 const BASE = U.pathname.replace(/\/+$/, '');
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 // تاريخ آخر تعديل حقيقي لكل صفحة (لخريطة الموقع وdateModified): بيتغيّر بس لما يتغيّر نص الصفحة.
+// قسم الصور (gal-h) مستثنى لأنه بينضاف وقت النشر على GitHub بس.
 // البناء المحلي بيحدّث src/lastmod.json، فلازم ينحفظ مع التعديل.
 const LASTMOD_FILE = path.join(ROOT, 'src', 'lastmod.json');
 const LASTMOD = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')) : {};
 const LASTMOD_MARK = '__LASTMOD__';
 function pageLastmod(key, html) {
   const pick = (re) => (html.match(re) || ['', ''])[1];
-  const text = [pick(/<title>([\s\S]*?)<\/title>/), pick(/<meta name="description" content="([^"]*)"/), pick(/<main[^>]*>([\s\S]*?)<\/main>/).replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ')].join('|').replace(/\s+/g, ' ');
+  const text = [pick(/<title>([\s\S]*?)<\/title>/), pick(/<meta name="description" content="([^"]*)"/), pick(/<main[^>]*>([\s\S]*?)<\/main>/).replace(/<section[^>]*aria-labelledby="gal-h"[\s\S]*?<\/section>/, ' ').replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ')].join('|').replace(/\s+/g, ' ');
   const hash = crypto.createHash('md5').update(text).digest('hex').slice(0, 10);
   if (!LASTMOD[key] || LASTMOD[key][0] !== hash) LASTMOD[key] = [hash, BUILD_DATE];
   return LASTMOD[key][1];
