@@ -1,0 +1,894 @@
+{
+ "ar/": [
+  "ed1bb54ead",
+  "2026-12-30"
+ ],
+ "ar/about/": [
+  "c1467f16c2",
+  "2026-12-30"
+ ],
+ "ar/articles/": [
+  "ba5ab4ac23",
+  "2026-12-27"
+ ],
+ "ar/articles/aluminum-glass-damascus-areas-mezzeh-yafour-malki/": [
+  "93876be77b",
+  "2026-12-24"
+ ],
+ "ar/articles/aluminum-glass-project-duration/": [
+  "327b5b9aa3",
+  "2026-12-23"
+ ],
+ "ar/articles/aluminum-kitchens-cabinets-guide/": [
+  "566721f0d8",
+  "2026-12-23"
+ ],
+ "ar/articles/aluminum-louver-privacy-fence-screen/": [
+  "96527398aa",
+  "2026-12-23"
+ ],
+ "ar/articles/aluminum-vs-pvc-large-glass-heavy-use/": [
+  "2a7fb547c1",
+  "2026-12-27"
+ ],
+ "ar/articles/aluminum-vs-pvc-wood-iron-windows/": [
+  "b4e24ff51e",
+  "2026-12-23"
+ ],
+ "ar/articles/aluminum-windows-doors-damascus/": [
+  "ca088c3066",
+  "2026-12-27"
+ ],
+ "ar/articles/apartments-damascus-aluminum-glass-guide/": [
+  "5cc1febff6",
+  "2026-12-24"
+ ],
+ "ar/articles/balcony-enclosure-glass-aluminum/": [
+  "b7b01fed4a",
+  "2026-12-27"
+ ],
+ "ar/articles/cladding-acp-facades-guide/": [
+  "f6d786e22f",
+  "2026-12-24"
+ ],
+ "ar/articles/common-mistakes-aluminum-fabrication-installation/": [
+  "4399628b51",
+  "2026-12-23"
+ ],
+ "ar/articles/compare-aluminum-glass-quotes/": [
+  "a8f7ee7a8c",
+  "2026-12-23"
+ ],
+ "ar/articles/curtain-wall-glass-facades/": [
+  "e90b1183f3",
+  "2026-12-23"
+ ],
+ "ar/articles/custom-mirrors-guide/": [
+  "49fb53de37",
+  "2026-12-23"
+ ],
+ "ar/articles/domes-skylights-glass-roofs-guide/": [
+  "74c75bf373",
+  "2026-12-23"
+ ],
+ "ar/articles/double-glazing-insulated-glass/": [
+  "e9d0d736a3",
+  "2026-12-27"
+ ],
+ "ar/articles/expats-renovate-home-syria-aluminum-glass/": [
+  "80a20cf52b",
+  "2026-12-23"
+ ],
+ "ar/articles/fogged-double-glazing-moisture-inside/": [
+  "c7a66933f6",
+  "2026-12-23"
+ ],
+ "ar/articles/folding-doors-windows-guide/": [
+  "7c70a70aba",
+  "2026-12-27"
+ ],
+ "ar/articles/frameless-pivot-ghost-glass-doors/": [
+  "8ac78f1994",
+  "2026-12-23"
+ ],
+ "ar/articles/glass-aluminum-iron-railings-choice/": [
+  "725cc1d528",
+  "2026-12-23"
+ ],
+ "ar/articles/glass-majlis-winter-room-guide/": [
+  "e0abcbae00",
+  "2026-12-23"
+ ],
+ "ar/articles/glass-railings-aluminum-balustrades/": [
+  "e56c93c194",
+  "2026-12-23"
+ ],
+ "ar/articles/glass-thickness-guide/": [
+  "796d5d93b4",
+  "2026-12-23"
+ ],
+ "ar/articles/insect-screens-windows-guide/": [
+  "276563b8cf",
+  "2026-12-23"
+ ],
+ "ar/articles/install-aluminum-before-finishing-works/": [
+  "380941d4ed",
+  "2026-12-27"
+ ],
+ "ar/articles/insulate-windows-winter-heating-syria/": [
+  "d93b62f217",
+  "2026-12-23"
+ ],
+ "ar/articles/laminated-glass-safety-guide/": [
+  "395d7e7098",
+  "2026-12-23"
+ ],
+ "ar/articles/madar-aluminum-abajour-shutters/": [
+  "6ac97eaa25",
+  "2026-12-27"
+ ],
+ "ar/articles/maintenance-cleaning-aluminum-glass/": [
+  "0e85064ed9",
+  "2026-12-23"
+ ],
+ "ar/articles/measure-windows-doors-yourself/": [
+  "71293e8fc1",
+  "2026-12-23"
+ ],
+ "ar/articles/movable-openable-aluminum-ceiling-system/": [
+  "995453eb3f",
+  "2026-12-23"
+ ],
+ "ar/articles/pergolas-shades-guide/": [
+  "13e3e7009a",
+  "2026-12-23"
+ ],
+ "ar/articles/powder-coating-vs-anodizing/": [
+  "e124b0ca7d",
+  "2026-12-23"
+ ],
+ "ar/articles/reduce-street-noise-windows/": [
+  "ba02cfc72b",
+  "2026-12-23"
+ ],
+ "ar/articles/request-quote-aluminum-glass-damascus/": [
+  "c6e23587ba",
+  "2026-12-23"
+ ],
+ "ar/articles/restoring-damaged-homes-windows-glass-syria/": [
+  "1956c55ea9",
+  "2026-12-23"
+ ],
+ "ar/articles/rolling-shutters-shops-homes-guide/": [
+  "4628e32372",
+  "2026-12-27"
+ ],
+ "ar/articles/sandwich-panel-guide/": [
+  "346bc96b92",
+  "2026-12-23"
+ ],
+ "ar/articles/secure-windows-doors-security-guide/": [
+  "7cc17a9268",
+  "2026-12-23"
+ ],
+ "ar/articles/shopfront-glass-office-partitions/": [
+  "03186188e0",
+  "2026-12-23"
+ ],
+ "ar/articles/shower-cabins-guide/": [
+  "5ec7b49d84",
+  "2026-12-23"
+ ],
+ "ar/articles/shower-glass-breaking-causes/": [
+  "8af78c70ec",
+  "2026-12-23"
+ ],
+ "ar/articles/sliding-systems-technical-catalogue/": [
+  "6fa0bd4895",
+  "2026-12-27"
+ ],
+ "ar/articles/sliding-windows-doors-guide/": [
+  "196b9add77",
+  "2026-12-23"
+ ],
+ "ar/articles/solar-control-glass-low-e-tinted/": [
+  "c65bf4aa2a",
+  "2026-12-23"
+ ],
+ "ar/articles/stained-glass-damascene-houses/": [
+  "17d7e429a9",
+  "2026-12-23"
+ ],
+ "ar/articles/tempered-glass-securit/": [
+  "532a80a966",
+  "2026-12-23"
+ ],
+ "ar/articles/thermal-break-aluminum-profiles/": [
+  "a4f4e5158a",
+  "2026-12-27"
+ ],
+ "ar/articles/villa-aluminum-glass-yafour-damascus-countryside/": [
+  "cc2bbf6964",
+  "2026-12-23"
+ ],
+ "ar/articles/what-affects-price-aluminum-glass/": [
+  "590d4c2c17",
+  "2026-12-23"
+ ],
+ "ar/articles/window-gaskets-replacement-maintenance/": [
+  "8ef34e2dd5",
+  "2026-12-23"
+ ],
+ "ar/catalog/": [
+  "f1661df3a7",
+  "2026-12-13"
+ ],
+ "ar/contact/": [
+  "4b647cf6a5",
+  "2026-12-30"
+ ],
+ "ar/damascus/": [
+  "28eb139332",
+  "2026-12-30"
+ ],
+ "ar/glossary/": [
+  "21e2fd3b8b",
+  "2026-12-03"
+ ],
+ "ar/guide/": [
+  "631776fbff",
+  "2026-11-29"
+ ],
+ "ar/infographics/": [
+  "6895a75d97",
+  "2026-12-08"
+ ],
+ "ar/projects/": [
+  "49f2ac30fc",
+  "2026-12-30"
+ ],
+ "ar/projects/curtain-wall-hidden-in-floor-jumeirah-dubai/": [
+  "d9bf2f6e14",
+  "2026-12-23"
+ ],
+ "ar/projects/curtain-wall-installation-notes-villa-al-awir-dubai/": [
+  "69ce1f9ec5",
+  "2026-12-23"
+ ],
+ "ar/projects/curtain-wall-sliding-windows-al-ghurair-al-shamkha-abu-dhabi/": [
+  "63560dd824",
+  "2026-12-23"
+ ],
+ "ar/projects/full-height-glass-curtain-wall-al-awir-dubai/": [
+  "6135d24ae3",
+  "2026-12-23"
+ ],
+ "ar/projects/glass-handrail-showers-yafour/": [
+  "699a67a49c",
+  "2026-12-23"
+ ],
+ "ar/projects/glass-offices-slim-sliding-business-bay-dubai/": [
+  "af09f70cd4",
+  "2026-12-23"
+ ],
+ "ar/projects/glass-winter-room-qusour-damascus/": [
+  "4544c59b04",
+  "2026-12-23"
+ ],
+ "ar/projects/jumeirah-renovation-curtain-wall-vetromax/": [
+  "b89e5958f0",
+  "2026-12-23"
+ ],
+ "ar/projects/jumeirah-villa-slim-curtain-wall-dubai/": [
+  "4054345c3c",
+  "2026-12-23"
+ ],
+ "ar/projects/jumeirah-villa-slim-curtain-wall-project/": [
+  "0af0fdf50e",
+  "2026-12-23"
+ ],
+ "ar/projects/shower-installation-sharjah/": [
+  "3c5e7383dc",
+  "2026-12-23"
+ ],
+ "ar/projects/sliding-insect-screen-aluminum-frame/": [
+  "76a22b4558",
+  "2026-12-23"
+ ],
+ "ar/projects/slim-doors-hidden-floor-profile-jvc-dubai/": [
+  "b5c3bb1434",
+  "2026-12-23"
+ ],
+ "ar/projects/slim-system-doors-installation-zaafarana-marina/": [
+  "7d4aba66ac",
+  "2026-12-23"
+ ],
+ "ar/projects/telescopic-sliding-door-living-room-kitchen-divider/": [
+  "ac6d40ab2f",
+  "2026-12-23"
+ ],
+ "ar/projects/vetromax-sliding-zaafarana-building-marina/": [
+  "a8be618a61",
+  "2026-12-23"
+ ],
+ "ar/projects/villa-annex-sliding-doors-mizhar-dubai/": [
+  "925f6e9e1b",
+  "2026-12-23"
+ ],
+ "ar/projects/villa-curtain-wall-al-shamkha-abu-dhabi/": [
+  "76badeaead",
+  "2026-12-23"
+ ],
+ "ar/projects/villa-glass-handrail-yafour/": [
+  "f23ee0a7ed",
+  "2026-12-23"
+ ],
+ "ar/projects/villa-project-tour-al-awir-dubai/": [
+  "d23433d113",
+  "2026-12-23"
+ ],
+ "ar/projects/villa-project-visit-al-awir-dubai/": [
+  "e99ddf5e0d",
+  "2026-12-23"
+ ],
+ "ar/projects/yas-mall-showroom-glass-mirrors-pivot-doors/": [
+  "55ba89f716",
+  "2026-12-23"
+ ],
+ "ar/projects/yas-mall-showroom-installation-works/": [
+  "cd20016bed",
+  "2026-12-23"
+ ],
+ "ar/review/": [
+  "560ff91b67",
+  "2026-11-20"
+ ],
+ "ar/services/": [
+  "df64e6ffab",
+  "2026-12-08"
+ ],
+ "ar/services/aluminum-kitchens/": [
+  "b2a59d16d4",
+  "2026-12-24"
+ ],
+ "ar/services/cladding/": [
+  "a7645988ac",
+  "2026-12-24"
+ ],
+ "ar/services/curtain-wall/": [
+  "f4be07a171",
+  "2026-12-23"
+ ],
+ "ar/services/domes/": [
+  "52f6a128aa",
+  "2026-12-23"
+ ],
+ "ar/services/folding-systems/": [
+  "bf8fc61b27",
+  "2026-12-27"
+ ],
+ "ar/services/glass-majlis/": [
+  "c790dc31fc",
+  "2026-12-30"
+ ],
+ "ar/services/glass-partitions/": [
+  "9b14e6a15b",
+  "2026-12-23"
+ ],
+ "ar/services/louver-privacy-screens/": [
+  "3b0dfd3bf4",
+  "2026-12-23"
+ ],
+ "ar/services/madar-abajour/": [
+  "ca3bf3bf56",
+  "2026-12-27"
+ ],
+ "ar/services/maintenance/": [
+  "c3219fd8de",
+  "2026-12-23"
+ ],
+ "ar/services/mirrors/": [
+  "1972e0acac",
+  "2026-12-23"
+ ],
+ "ar/services/movable-aluminum-roof/": [
+  "6cc79b458c",
+  "2026-12-23"
+ ],
+ "ar/services/pergolas-shades/": [
+  "d79fbc6a88",
+  "2026-12-23"
+ ],
+ "ar/services/railings/": [
+  "3d1f9cf024",
+  "2026-12-23"
+ ],
+ "ar/services/sandwich-panel/": [
+  "550e067cb4",
+  "2026-12-24"
+ ],
+ "ar/services/shopfronts/": [
+  "47784d7150",
+  "2026-12-23"
+ ],
+ "ar/services/shower-cabins/": [
+  "680a4f867f",
+  "2026-12-23"
+ ],
+ "ar/services/shutters/": [
+  "fa7cd30aae",
+  "2026-12-27"
+ ],
+ "ar/services/skylights/": [
+  "e6c5c2ce04",
+  "2026-12-23"
+ ],
+ "ar/services/sliding-systems/": [
+  "ce3b4fa2d3",
+  "2026-12-27"
+ ],
+ "ar/services/stained-glass/": [
+  "c4afcc1f6c",
+  "2026-12-23"
+ ],
+ "ar/services/windows-doors/": [
+  "3c0a7ed798",
+  "2026-12-27"
+ ],
+ "ar/sign/": [
+  "f2fe2bd1a6",
+  "2026-12-15"
+ ],
+ "ar/syria/": [
+  "a4c463312c",
+  "2026-12-23"
+ ],
+ "ar/system/": [
+  "34f969f1a5",
+  "2026-12-03"
+ ],
+ "ar/techcat/": [
+  "143596fa12",
+  "2026-12-13"
+ ],
+ "ar/uae/": [
+  "d87f90c519",
+  "2026-12-23"
+ ],
+ "en/": [
+  "64cab586d4",
+  "2026-12-30"
+ ],
+ "en/about/": [
+  "4f749c2b60",
+  "2026-12-30"
+ ],
+ "en/articles/": [
+  "7fa00ae590",
+  "2026-12-14"
+ ],
+ "en/articles/aluminum-glass-damascus-areas-mezzeh-yafour-malki/": [
+  "d095d1ce31",
+  "2026-12-24"
+ ],
+ "en/articles/aluminum-glass-project-duration/": [
+  "2819cb9473",
+  "2026-12-23"
+ ],
+ "en/articles/aluminum-kitchens-cabinets-guide/": [
+  "d83ac5bfaf",
+  "2026-12-23"
+ ],
+ "en/articles/aluminum-louver-privacy-fence-screen/": [
+  "3570e0ed24",
+  "2026-12-23"
+ ],
+ "en/articles/aluminum-vs-pvc-large-glass-heavy-use/": [
+  "e41d877433",
+  "2026-12-23"
+ ],
+ "en/articles/aluminum-vs-pvc-wood-iron-windows/": [
+  "ef4d1c6d98",
+  "2026-12-23"
+ ],
+ "en/articles/aluminum-windows-doors-damascus/": [
+  "f16542b0d5",
+  "2026-12-23"
+ ],
+ "en/articles/apartments-damascus-aluminum-glass-guide/": [
+  "90fcee39e2",
+  "2026-12-24"
+ ],
+ "en/articles/balcony-enclosure-glass-aluminum/": [
+  "599a2256cd",
+  "2026-12-23"
+ ],
+ "en/articles/cladding-acp-facades-guide/": [
+  "da487add96",
+  "2026-12-23"
+ ],
+ "en/articles/common-mistakes-aluminum-fabrication-installation/": [
+  "a858f470e6",
+  "2026-12-23"
+ ],
+ "en/articles/compare-aluminum-glass-quotes/": [
+  "57593a5512",
+  "2026-12-23"
+ ],
+ "en/articles/curtain-wall-glass-facades/": [
+  "735a5f4296",
+  "2026-12-23"
+ ],
+ "en/articles/custom-mirrors-guide/": [
+  "d19842cf74",
+  "2026-12-23"
+ ],
+ "en/articles/domes-skylights-glass-roofs-guide/": [
+  "469fdf5009",
+  "2026-12-23"
+ ],
+ "en/articles/double-glazing-insulated-glass/": [
+  "91477f2eaf",
+  "2026-12-23"
+ ],
+ "en/articles/expats-renovate-home-syria-aluminum-glass/": [
+  "9e3b901001",
+  "2026-12-23"
+ ],
+ "en/articles/fogged-double-glazing-moisture-inside/": [
+  "a686ae83bb",
+  "2026-12-23"
+ ],
+ "en/articles/folding-doors-windows-guide/": [
+  "0e389b8ba5",
+  "2026-12-23"
+ ],
+ "en/articles/frameless-pivot-ghost-glass-doors/": [
+  "757be28229",
+  "2026-12-23"
+ ],
+ "en/articles/glass-aluminum-iron-railings-choice/": [
+  "779a2cad25",
+  "2026-12-23"
+ ],
+ "en/articles/glass-majlis-winter-room-guide/": [
+  "94d826f211",
+  "2026-12-23"
+ ],
+ "en/articles/glass-railings-aluminum-balustrades/": [
+  "bc1d0a8314",
+  "2026-12-23"
+ ],
+ "en/articles/glass-thickness-guide/": [
+  "2631d5118e",
+  "2026-12-23"
+ ],
+ "en/articles/insect-screens-windows-guide/": [
+  "6c9b987cbb",
+  "2026-12-23"
+ ],
+ "en/articles/install-aluminum-before-finishing-works/": [
+  "d79cc46e34",
+  "2026-12-23"
+ ],
+ "en/articles/insulate-windows-winter-heating-syria/": [
+  "be90dc05de",
+  "2026-12-23"
+ ],
+ "en/articles/laminated-glass-safety-guide/": [
+  "a9e48b4b2c",
+  "2026-12-23"
+ ],
+ "en/articles/madar-aluminum-abajour-shutters/": [
+  "439cec8da6",
+  "2026-12-23"
+ ],
+ "en/articles/maintenance-cleaning-aluminum-glass/": [
+  "f33a36d5bf",
+  "2026-12-23"
+ ],
+ "en/articles/measure-windows-doors-yourself/": [
+  "4a480115c5",
+  "2026-12-23"
+ ],
+ "en/articles/movable-openable-aluminum-ceiling-system/": [
+  "bda325afc0",
+  "2026-12-23"
+ ],
+ "en/articles/pergolas-shades-guide/": [
+  "c9b61ad796",
+  "2026-12-23"
+ ],
+ "en/articles/powder-coating-vs-anodizing/": [
+  "b64b1ef2a7",
+  "2026-12-23"
+ ],
+ "en/articles/reduce-street-noise-windows/": [
+  "3d6c8c6286",
+  "2026-12-23"
+ ],
+ "en/articles/request-quote-aluminum-glass-damascus/": [
+  "5182f3153b",
+  "2026-12-23"
+ ],
+ "en/articles/restoring-damaged-homes-windows-glass-syria/": [
+  "5144ddfb89",
+  "2026-12-23"
+ ],
+ "en/articles/rolling-shutters-shops-homes-guide/": [
+  "934b4abd0b",
+  "2026-12-23"
+ ],
+ "en/articles/sandwich-panel-guide/": [
+  "4cb3ef59e3",
+  "2026-12-23"
+ ],
+ "en/articles/secure-windows-doors-security-guide/": [
+  "b1e0b07b85",
+  "2026-12-23"
+ ],
+ "en/articles/shopfront-glass-office-partitions/": [
+  "b146dcf633",
+  "2026-12-23"
+ ],
+ "en/articles/shower-cabins-guide/": [
+  "6f45568285",
+  "2026-12-23"
+ ],
+ "en/articles/shower-glass-breaking-causes/": [
+  "ddf348065c",
+  "2026-12-23"
+ ],
+ "en/articles/sliding-systems-technical-catalogue/": [
+  "30092ae1a7",
+  "2026-12-23"
+ ],
+ "en/articles/sliding-windows-doors-guide/": [
+  "48509446b0",
+  "2026-12-23"
+ ],
+ "en/articles/solar-control-glass-low-e-tinted/": [
+  "634eb8ec80",
+  "2026-12-23"
+ ],
+ "en/articles/stained-glass-damascene-houses/": [
+  "24dc2d135e",
+  "2026-12-23"
+ ],
+ "en/articles/tempered-glass-securit/": [
+  "f21c17e7e0",
+  "2026-12-23"
+ ],
+ "en/articles/thermal-break-aluminum-profiles/": [
+  "2a32460ef9",
+  "2026-12-23"
+ ],
+ "en/articles/villa-aluminum-glass-yafour-damascus-countryside/": [
+  "314d2b48b1",
+  "2026-12-23"
+ ],
+ "en/articles/what-affects-price-aluminum-glass/": [
+  "4d1b926d33",
+  "2026-12-23"
+ ],
+ "en/articles/window-gaskets-replacement-maintenance/": [
+  "c02b4feba3",
+  "2026-12-23"
+ ],
+ "en/contact/": [
+  "56a45b7dd2",
+  "2026-12-30"
+ ],
+ "en/damascus/": [
+  "1bd2092674",
+  "2026-12-30"
+ ],
+ "en/glossary/": [
+  "6f5ef10e61",
+  "2026-12-03"
+ ],
+ "en/guide/": [
+  "ce3b74487c",
+  "2026-11-29"
+ ],
+ "en/infographics/": [
+  "c475c01def",
+  "2026-12-08"
+ ],
+ "en/projects/": [
+  "ae4f6b9e08",
+  "2026-12-30"
+ ],
+ "en/projects/curtain-wall-hidden-in-floor-jumeirah-dubai/": [
+  "ffc0ae69bf",
+  "2026-12-23"
+ ],
+ "en/projects/curtain-wall-installation-notes-villa-al-awir-dubai/": [
+  "69ca1e99ac",
+  "2026-12-23"
+ ],
+ "en/projects/curtain-wall-sliding-windows-al-ghurair-al-shamkha-abu-dhabi/": [
+  "f631e75695",
+  "2026-12-23"
+ ],
+ "en/projects/full-height-glass-curtain-wall-al-awir-dubai/": [
+  "f1a9a4c4f4",
+  "2026-12-23"
+ ],
+ "en/projects/glass-handrail-showers-yafour/": [
+  "436f0d965c",
+  "2026-12-23"
+ ],
+ "en/projects/glass-offices-slim-sliding-business-bay-dubai/": [
+  "69bc1cc4aa",
+  "2026-12-23"
+ ],
+ "en/projects/glass-winter-room-qusour-damascus/": [
+  "1ba29dce7d",
+  "2026-12-23"
+ ],
+ "en/projects/jumeirah-renovation-curtain-wall-vetromax/": [
+  "5d57e7b293",
+  "2026-12-23"
+ ],
+ "en/projects/jumeirah-villa-slim-curtain-wall-dubai/": [
+  "3285f6c693",
+  "2026-12-23"
+ ],
+ "en/projects/jumeirah-villa-slim-curtain-wall-project/": [
+  "0bbc0e6531",
+  "2026-12-23"
+ ],
+ "en/projects/shower-installation-sharjah/": [
+  "de23726a65",
+  "2026-12-23"
+ ],
+ "en/projects/sliding-insect-screen-aluminum-frame/": [
+  "6f68416e04",
+  "2026-12-23"
+ ],
+ "en/projects/slim-doors-hidden-floor-profile-jvc-dubai/": [
+  "218054abb0",
+  "2026-12-23"
+ ],
+ "en/projects/slim-system-doors-installation-zaafarana-marina/": [
+  "f18424c23b",
+  "2026-12-23"
+ ],
+ "en/projects/telescopic-sliding-door-living-room-kitchen-divider/": [
+  "323d1070be",
+  "2026-12-23"
+ ],
+ "en/projects/vetromax-sliding-zaafarana-building-marina/": [
+  "d5e17206c6",
+  "2026-12-23"
+ ],
+ "en/projects/villa-annex-sliding-doors-mizhar-dubai/": [
+  "41c1504a68",
+  "2026-12-23"
+ ],
+ "en/projects/villa-curtain-wall-al-shamkha-abu-dhabi/": [
+  "764f1e4978",
+  "2026-12-23"
+ ],
+ "en/projects/villa-glass-handrail-yafour/": [
+  "50d8c2d2d7",
+  "2026-12-23"
+ ],
+ "en/projects/villa-project-tour-al-awir-dubai/": [
+  "d3fc5c01b2",
+  "2026-12-23"
+ ],
+ "en/projects/villa-project-visit-al-awir-dubai/": [
+  "25ffd98692",
+  "2026-12-23"
+ ],
+ "en/projects/yas-mall-showroom-glass-mirrors-pivot-doors/": [
+  "e9dd76c3b1",
+  "2026-12-23"
+ ],
+ "en/projects/yas-mall-showroom-installation-works/": [
+  "6774c14d3b",
+  "2026-12-23"
+ ],
+ "en/services/": [
+  "88d33af21a",
+  "2026-12-08"
+ ],
+ "en/services/aluminum-kitchens/": [
+  "e8445d3738",
+  "2026-12-24"
+ ],
+ "en/services/cladding/": [
+  "10f544fca6",
+  "2026-12-23"
+ ],
+ "en/services/curtain-wall/": [
+  "515c6368a6",
+  "2026-12-23"
+ ],
+ "en/services/domes/": [
+  "6fe3d0b2df",
+  "2026-12-23"
+ ],
+ "en/services/folding-systems/": [
+  "d9d5d90554",
+  "2026-12-23"
+ ],
+ "en/services/glass-majlis/": [
+  "af29717578",
+  "2026-12-30"
+ ],
+ "en/services/glass-partitions/": [
+  "8fb4e82be1",
+  "2026-12-23"
+ ],
+ "en/services/louver-privacy-screens/": [
+  "50fa6a71a0",
+  "2026-12-23"
+ ],
+ "en/services/madar-abajour/": [
+  "87b4caed8f",
+  "2026-12-23"
+ ],
+ "en/services/maintenance/": [
+  "8dcda49db2",
+  "2026-12-23"
+ ],
+ "en/services/mirrors/": [
+  "fb3ab28ca4",
+  "2026-12-23"
+ ],
+ "en/services/movable-aluminum-roof/": [
+  "13f412f7ac",
+  "2026-12-23"
+ ],
+ "en/services/pergolas-shades/": [
+  "b5755213f7",
+  "2026-12-23"
+ ],
+ "en/services/railings/": [
+  "611c0b4d47",
+  "2026-12-23"
+ ],
+ "en/services/sandwich-panel/": [
+  "f251ba3554",
+  "2026-12-24"
+ ],
+ "en/services/shopfronts/": [
+  "f9b6f35250",
+  "2026-12-23"
+ ],
+ "en/services/shower-cabins/": [
+  "df66f54e05",
+  "2026-12-23"
+ ],
+ "en/services/shutters/": [
+  "6e4703fe0e",
+  "2026-12-23"
+ ],
+ "en/services/skylights/": [
+  "9211450b4f",
+  "2026-12-23"
+ ],
+ "en/services/sliding-systems/": [
+  "18c3af9ca9",
+  "2026-12-23"
+ ],
+ "en/services/stained-glass/": [
+  "37d8a71dde",
+  "2026-12-23"
+ ],
+ "en/services/windows-doors/": [
+  "daa3d35298",
+  "2026-12-23"
+ ],
+ "en/syria/": [
+  "c80402a475",
+  "2026-12-23"
+ ],
+ "en/uae/": [
+  "764c7c9552",
+  "2026-12-23"
+ ]
+}

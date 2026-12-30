@@ -27,6 +27,18 @@ const U = new URL(SITE_URL);
 const ORIGIN = U.origin;
 const BASE = U.pathname.replace(/\/+$/, '');
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
+// تاريخ آخر تعديل حقيقي لكل صفحة (لخريطة الموقع وdateModified): بيتغيّر بس لما يتغيّر نص الصفحة.
+// البناء المحلي بيحدّث src/lastmod.json، فلازم ينحفظ مع التعديل.
+const LASTMOD_FILE = path.join(ROOT, 'src', 'lastmod.json');
+const LASTMOD = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')) : {};
+const LASTMOD_MARK = '__LASTMOD__';
+function pageLastmod(key, html) {
+  const pick = (re) => (html.match(re) || ['', ''])[1];
+  const text = [pick(/<title>([\s\S]*?)<\/title>/), pick(/<meta name="description" content="([^"]*)"/), pick(/<main[^>]*>([\s\S]*?)<\/main>/).replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ')].join('|').replace(/\s+/g, ' ');
+  const hash = crypto.createHash('md5').update(text).digest('hex').slice(0, 10);
+  if (!LASTMOD[key] || LASTMOD[key][0] !== hash) LASTMOD[key] = [hash, BUILD_DATE];
+  return LASTMOD[key][1];
+}
 const YEAR = new Date().getFullYear();
 const LANGS = ['ar', 'en'];
 
@@ -529,7 +541,7 @@ function jsonLd(lang, page) {
     }
     if (page.key === 'article') {
       const c = page.copy[lang];
-      g.push({ '@type': 'Article', '@id': `${abs(lang, page.path)}#article`, headline: c.h1, description: c.desc, inLanguage: lang, url: abs(lang, page.path), dateModified: BUILD_DATE, author: { '@id': orgId }, publisher: { '@id': orgId }, mainEntityOfPage: abs(lang, page.path) });
+      g.push({ '@type': 'Article', '@id': `${abs(lang, page.path)}#article`, headline: c.h1, description: c.desc, inLanguage: lang, url: abs(lang, page.path), dateModified: LASTMOD_MARK, author: { '@id': orgId }, publisher: { '@id': orgId }, mainEntityOfPage: abs(lang, page.path) });
       g.push({ '@type': 'FAQPage', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
     }
     if (page.key === 'about') g.push({ '@type': 'AboutPage', url: abs(lang, page.path), name: page.copy[lang].title, about: { '@id': orgId } });
@@ -689,15 +701,19 @@ fs.cpSync(path.join(ROOT, 'assets'), path.join(DIST, 'assets'), { recursive: tru
 
 const sitemapUrls = [];
 for (const page of PAGES) {
+  const lastmods = {};
   for (const lang of LANGS) {
-    write(`${lang === 'en' ? 'en' : ''}${page.path}index.html`.replace(/^\//, ''), render(lang, page));
+    const html = render(lang, page);
+    lastmods[lang] = pageLastmod(`${lang}${page.path}`, html);
+    write(`${lang === 'en' ? 'en' : ''}${page.path}index.html`.replace(/^\//, ''), html.replaceAll(LASTMOD_MARK, lastmods[lang]));
   }
   const alt = (l, p) => `<xhtml:link rel="alternate" hreflang="${l}" href="${abs(l, p)}"/>`;
   if (!page.noSitemap) for (const lang of LANGS) {
-    sitemapUrls.push(`<url><loc>${abs(lang, page.path)}</loc><lastmod>${BUILD_DATE}</lastmod>${alt('ar', page.path)}${alt('en', page.path)}<xhtml:link rel="alternate" hreflang="x-default" href="${abs('ar', page.path)}"/></url>`);
+    sitemapUrls.push(`<url><loc>${abs(lang, page.path)}</loc><lastmod>${lastmods[lang]}</lastmod>${alt('ar', page.path)}${alt('en', page.path)}<xhtml:link rel="alternate" hreflang="x-default" href="${abs('ar', page.path)}"/></url>`);
   }
 }
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemapUrls.join('\n')}\n</urlset>\n`);
+if (!process.env.CI) fs.writeFileSync(LASTMOD_FILE, JSON.stringify(Object.fromEntries(Object.entries(LASTMOD).sort(([a], [b]) => (a < b ? -1 : 1))), null, 1) + '\n');
 // صفحات اندمجت: تحويل فوري مع canonical للصفحة الجديدة (GitHub Pages ما بيدعم 301)
 for (const [from, to] of Object.entries(mergedPages)) for (const lang of LANGS) {
   const url = abs(lang, `/projects/${to}/`);
