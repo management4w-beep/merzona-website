@@ -11,7 +11,7 @@ import { arTitles, seoExtra, branchSeo } from './src/seo.mjs';
 const sa = (b, lang) => (b.streetAddress && typeof b.streetAddress === 'object' ? b.streetAddress[lang] : b.streetAddress);
 import { extra } from './src/services-extra.mjs';
 import { projects, projectsPage, IG_REEL } from './src/projects.mjs';
-import { sameProject, mergedPages, projectsForService, similarProjects, projectsInBranch } from './src/project-links.mjs';
+import { sameProject, mergedPages, projectsForService, similarProjects, projectsInBranch, inSyria, inUae } from './src/project-links.mjs';
 import { syriaDayPage, syriaBanner } from './src/syria-day.mjs';
 import { labels as artUi, articlesIndex, articles, glossaryPage } from './src/articles.mjs';
 import { infographicsPage } from './src/infographics.mjs';
@@ -355,7 +355,7 @@ function bodyProject(lang, page) {
   const svc = page.det.services.map((s) => svcBySlug[s]).filter(Boolean);
   return `${phero(lang, page, c)}
 <section class="sec"><div class="wrap two"><div><dl class="pfacts">${c.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p><a class="btn" href="${IG_REEL(p.id)}" target="_blank" rel="noopener">${esc(u.watch)}</a>${Object.keys(sameProject).filter((k) => sameProject[k] === p.id).map((k) => ` <a class="btn" href="${IG_REEL(k)}" target="_blank" rel="noopener">${lang === 'ar' ? 'فيديو ثانٍ من المشروع' : 'Second video of the project'}</a>`).join('')}</p></div><div><img class="pimg" src="${asset(`img/projects/${p.id}.webp`)}" width="408" height="545" alt="${esc(c.h1)}" loading="eager"></div></div></section>
-<section class="sec sec-alt"><div class="wrap"><h2>${esc(ui[lang].nav.services)}</h2><p class="chips">${svc.map((s) => `<a href="${href(lang, `/services/${s.slug}/`)}">${esc(s[lang].name)}</a>`).join('')}<a href="${href(lang, '/projects/')}">${esc(u.all)}</a></p></div></section>
+<section class="sec sec-alt"><div class="wrap"><h2>${esc(ui[lang].nav.services)}</h2><p class="chips">${svc.map((s) => `<a href="${href(lang, `/services/${s.slug}/`)}">${esc(s[lang].name)}</a>`).join('')}${inSyria(p) ? `<a href="${href(lang, '/damascus/')}">${esc(ui[lang].branchSy)}</a>` : inUae(p) ? `<a href="${href(lang, '/uae/')}">${esc(ui[lang].branchAe)}</a>` : ''}<a href="${href(lang, '/projects/')}">${esc(u.all)}</a></p></div></section>
 ${projectsBlock(lang, lang === 'ar' ? 'مشاريع مشابهة' : 'Similar projects', similarProjects(p.id))}
 ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP, c.h1)}`;
 }
@@ -398,7 +398,7 @@ function bodyArticle(lang, page) {
 ${aimg ? `<section class="sec sec-tight"><div class="wrap narrow"><figure class="a-hero"><img src="${aimg}" width="800" height="600" alt="${esc(c.h1)}" decoding="async"></figure></div></section>` : ''}
 <section class="sec"><div class="wrap narrow prose">${c.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.length > 2 || ps.every((p) => p.length < 90) ? `<ul class="ticks">${ps.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : ps.map((p) => `<p>${esc(p)}</p>`).join('')}`).join('')}</div></section>
 ${faqBlock(lang, u.faqH, c.faq)}
-<section class="sec sec-alt"><div class="wrap"><h2>${esc(u.relatedServices)}</h2><p class="chips">${svc.map((s) => `<a href="${href(lang, `/services/${s.slug}/`)}">${esc(s[lang].name)}</a>`).join('')}<a href="${href(lang, '/glossary/')}">${esc(u.glossaryNav)}</a></p><h2>${esc(u.alsoRead)}</h2><div class="acards">${others.map((x) => articleCard(lang, x)).join('')}</div></div></section>
+<section class="sec sec-alt"><div class="wrap"><h2>${esc(u.relatedServices)}</h2>${branchLine(lang)}<p class="chips">${svc.map((s) => `<a href="${href(lang, `/services/${s.slug}/`)}">${esc(s[lang].name)}</a>`).join('')}<a href="${href(lang, '/glossary/')}">${esc(u.glossaryNav)}</a></p><h2>${esc(u.alsoRead)}</h2><div class="acards">${others.map((x) => articleCard(lang, x)).join('')}</div></div></section>
 ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP, c.h1)}`;
 }
 function bodyInfographics(lang) {
@@ -422,9 +422,47 @@ function bodyServicesIndex(lang) {
 ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP)}`;
 }
 
+// الأقرب موضوعاً أولاً، والباقي بالتدوير حسب موقع الخدمة حتى توصل الروابط لكل الخدمات (مش نفس السبعة بكل صفحة)
+const CLOSE_SERVICES = {
+  'windows-doors': ['madar-abajour', 'sliding-systems', 'folding-systems', 'shutters', 'maintenance'],
+  'sliding-systems': ['windows-doors', 'folding-systems', 'madar-abajour', 'glass-partitions'],
+  'folding-systems': ['sliding-systems', 'windows-doors', 'glass-majlis'],
+  'madar-abajour': ['windows-doors', 'shutters', 'sliding-systems', 'maintenance'],
+  shutters: ['madar-abajour', 'shopfronts', 'windows-doors', 'maintenance'],
+  'aluminum-kitchens': ['windows-doors', 'mirrors', 'shower-cabins', 'glass-partitions'],
+  maintenance: ['windows-doors', 'madar-abajour', 'sliding-systems', 'shower-cabins'],
+  shopfronts: ['shutters', 'glass-partitions', 'curtain-wall', 'cladding'],
+  'glass-partitions': ['shopfronts', 'sliding-systems', 'shower-cabins'],
+  'shower-cabins': ['mirrors', 'glass-partitions', 'railings', 'aluminum-kitchens'],
+  mirrors: ['shower-cabins', 'aluminum-kitchens', 'glass-partitions'],
+  railings: ['shower-cabins', 'louver-privacy-screens', 'windows-doors'],
+  'curtain-wall': ['cladding', 'shopfronts', 'windows-doors', 'skylights'],
+  cladding: ['curtain-wall', 'shopfronts', 'sandwich-panel'],
+  'sandwich-panel': ['cladding', 'skylights', 'pergolas-shades'],
+  'glass-majlis': ['movable-aluminum-roof', 'pergolas-shades', 'skylights', 'folding-systems'],
+  'pergolas-shades': ['movable-aluminum-roof', 'glass-majlis', 'louver-privacy-screens'],
+  'movable-aluminum-roof': ['pergolas-shades', 'glass-majlis', 'skylights'],
+  skylights: ['domes', 'movable-aluminum-roof', 'glass-majlis'],
+  domes: ['skylights', 'stained-glass', 'glass-majlis'],
+  'stained-glass': ['domes', 'mirrors', 'windows-doors'],
+  'louver-privacy-screens': ['pergolas-shades', 'railings', 'movable-aluminum-roof'],
+};
+function relatedServices(slug, n = 7) {
+  const at = services.findIndex((x) => x.slug === slug);
+  const rest = [...services.slice(at + 1), ...services.slice(0, at)].map((x) => x.slug);
+  return [...new Set([...(CLOSE_SERVICES[slug] || []), ...rest])].map((x) => svcBySlug[x]).filter(Boolean).slice(0, n);
+}
+// سطر الفروع ضمن النص: بيوصل كل خدمة ومقال بصفحة الفرع
+function branchLine(lang, name) {
+  const sy = `<a href="${href(lang, '/damascus/')}">${lang === 'ar' ? 'فرع ميرزونا في دمشق' : 'Merzona Damascus branch'}</a>`;
+  const ae = `<a href="${href(lang, '/uae/')}">${lang === 'ar' ? 'فرع ميرزونا في الإمارات' : 'Merzona UAE branch'}</a>`;
+  return lang === 'ar'
+    ? `<p>${name ? `لطلب ${esc(name)}` : 'لطلب عمل أو عرض سعر'} في سوريا تواصل مع ${sy}، وفي الإمارات مع ${ae}.</p>`
+    : `<p>${name ? `To order ${esc(name.toLowerCase())}` : 'To order work or get a quote'} in Syria, contact the ${sy}. In the UAE, contact the ${ae}.</p>`;
+}
 function bodyService(lang, page) {
   const t = ui[lang], s = page.svc, c = s[lang];
-  const related = services.filter((x) => x.slug !== s.slug).slice(0, 7);
+  const related = relatedServices(s.slug);
   const cl = checklists[s.slug][lang];
   const x = seoExtra[s.slug];
   const aka = x ? `<p class="muted aka">${esc(lang === 'ar' ? 'تُعرف أيضاً بـ: ' : 'Also called: ')}${esc(x.aka[lang].join(lang === 'ar' ? '، ' : ', '))}</p>` : '';
@@ -436,7 +474,7 @@ ${prose}
 ${beforeAfterBlock(lang, s.slug)}
 ${galleryBlock(lang, s.cats, { per: 12, limit: 12, heading: `${t.ourWork}: ${c.name}` })}
 ${projectsBlock(lang, lang === 'ar' ? `مشاريع نفّذناها: ${c.name}` : `Projects we have carried out: ${c.name}`, projectsForService(s.slug))}
-<section class="sec"><div class="wrap two"><div><h2>${esc(t.checklistH)}</h2><p>${esc(t.checklistP)}</p></div><div><ul class="ticks">${cl.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div></div></section>
+<section class="sec"><div class="wrap two"><div><h2>${esc(t.checklistH)}</h2><p>${esc(t.checklistP)}</p>${branchLine(lang, c.name)}</div><div><ul class="ticks">${cl.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div></div></section>
 ${faqBlock(lang, t.faq, faqs)}
 ${articlesBlock(lang, articlesFor(s.slug, 6))}
 <section class="sec sec-alt"><div class="wrap"><h2>${esc(t.related)}</h2><p class="chips">${related.map((x) => `<a href="${href(lang, `/services/${x.slug}/`)}">${esc(x[lang].name)}</a>`).join('')}<a class="chip-all" href="${href(lang, '/services/')}">${esc(t.allServices)}</a></p></div></section>

@@ -45,5 +45,12 @@ const unique = projects.filter((p) => !sameProject[p.id]);
 const rank = (p) => (inSyria(p) ? 0 : 2) + (projectDetails[p.id] ? 0 : 1);
 const sorted = (l) => l.map((p, i) => [p, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map((x) => x[0]);
 export const projectsForService = (slug, n = 4) => sorted(unique.filter((p) => servicesOf(p.id).includes(slug))).slice(0, n);
-export const similarProjects = (id, n = 4) => { const s = servicesOf(id); return sorted(unique.filter((p) => p.id !== id && projectDetails[p.id] && servicesOf(p.id).some((x) => s.includes(x)))).slice(0, n); };
+// مشروع سوريا أولاً (وبصفحات مشاريع سوريا كلها)، والباقي بالتدوير حسب موقع المشروع حتى يوصل رابط لكل صفحة مشروع
+export const similarProjects = (id, n = 4) => {
+  const s = servicesOf(id), at = unique.findIndex((p) => p.id === id), len = unique.length;
+  const turn = (p) => (unique.indexOf(p) - at + len) % len;
+  const list = unique.filter((p) => p.id !== id && projectDetails[p.id] && servicesOf(p.id).some((x) => s.includes(x))).sort((a, b) => turn(a) - turn(b));
+  const sy = list.filter(inSyria).slice(0, inSyria(unique[at]) ? n : 1);
+  return [...sy, ...list.filter((p) => !inSyria(p))].slice(0, n);
+};
 export const projectsInBranch = (key, n = 8) => unique.filter(key === 'sy' ? inSyria : inUae).sort((a, b) => (projectDetails[a.id] ? 0 : 1) - (projectDetails[b.id] ? 0 : 1)).slice(0, n);
