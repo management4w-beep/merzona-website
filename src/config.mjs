@@ -37,9 +37,8 @@ export const branches = {
     office: { ar: 'ساحة المواساة، دمشق: مكتب للزيارة بموعد مسبق، من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً', en: 'Al Mawasat Square, Damascus: office open for visits by appointment, Saturday to Thursday, 10 am to 4 pm' },
     hours: ['Sa-Th 10:00-16:00'],
     hoursText: { ar: 'من السبت إلى الخميس، من الساعة 10 صباحاً حتى 4 عصراً (الجمعة عطلة)', en: 'Saturday to Thursday, 10:00 am to 4:00 pm (closed Friday)' },
-    geo: null, // موقع عقربا الدقيق غير مؤكد بعد (الإحداثيات القديمة كانت للكسوة)
-    // يرجع 'https://maps.google.com/?cid=13898892530922296975' بعد ما ينقل غوغل النقطة من الكسوة لعقربا
-    gbpUrl: null,
+    geo: { lat: 33.4729, lng: 36.3506 }, // دبوس صفحة غوغل الموثّقة (عقربا، 2026-12-30)
+    gbpUrl: 'https://maps.google.com/?cid=13898892530922296975',
     mapEmbedUrl: null,
     areasAr: ['كامل الأراضي السورية'],
     areasEn: ['All Syrian territory'],
