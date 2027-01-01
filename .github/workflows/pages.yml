@@ -47,3 +47,11 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      # يخبر Bing بالصفحات الجديدة والمعدّلة (تشغيل يدوي = كل الصفحات). فشله لا يوقف النشر.
+      - uses: actions/checkout@v4
+        continue-on-error: true
+      - run: node scripts/indexnow.mjs
+        continue-on-error: true
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          INDEXNOW_ALL: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
