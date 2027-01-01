@@ -481,6 +481,7 @@ ${articlesBlock(lang, articlesFor(s.slug, 6))}
 ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP, c.name)}`;
 }
 
+const SYRIA_ARTICLES = ['choose-best-aluminum-company-syria', 'aluminum-windows-doors-damascus', 'request-quote-aluminum-glass-damascus', 'aluminum-glass-damascus-areas-mezzeh-yafour-malki', 'insulate-windows-winter-heating-syria', 'expats-renovate-home-syria-aluminum-glass'];
 function bodyBranch(lang, page) {
   const t = ui[lang], c = page.copy[lang], key = page.key === 'damascus' ? 'sy' : 'ae';
   const b = branches[key];
@@ -492,7 +493,8 @@ function bodyBranch(lang, page) {
 <section class="sec sec-alt"><div class="wrap"><h2>${esc(c.servicesH)}</h2><p class="muted">${esc(c.servicesLead)}</p><ul class="svc-list svc-cards">${svcList}</ul></div></section>
 ${projectsBlock(lang, key === 'sy' ? (lang === 'ar' ? 'من مشاريعنا في سوريا' : 'Our projects in Syria') : (lang === 'ar' ? 'من مشاريعنا في الإمارات' : 'Our projects in the UAE'), projectsInBranch(key))}
 ${galleryBlock(lang, mix, { per: 1, limit: 8, heading: t.ourWork })}
-${faqBlock(lang, c.faqH, c.faq)}`;
+${faqBlock(lang, c.faqH, c.faq)}
+${key === 'sy' ? articlesBlock(lang, SYRIA_ARTICLES.map((s) => articles.find((a) => a.slug === s)).filter(Boolean)) : ''}`;
 }
 
 

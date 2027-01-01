@@ -859,3 +859,102 @@ articlesBatch4.push({
     ],
   },
 });
+
+articlesBatch4.push({
+  slug: 'choose-best-aluminum-company-syria',
+  services: ['windows-doors', 'madar-abajour', 'aluminum-kitchens', 'railings'],
+  ar: {
+    title: 'أحسن معلم أو شركة ألمنيوم في سوريا: كيف تختار؟ | ميرزونا',
+    desc: 'كيف تختار أحسن معلم أو شركة ألمنيوم في سوريا؟ علامات الشغل المتقن، وأسئلة تسألها قبل الاتفاق، وما يجب أن يُكتب في العرض، وما تفحصه عند الاستلام.',
+    h1: 'كيف تختار أحسن معلم أو شركة ألمنيوم في سوريا؟',
+    lead: 'لا يوجد ترتيب رسمي لأفضل معلم ألمنيوم في سوريا، والأنسب لك يختلف حسب نوع العمل ومكانه. هذه نقاط عملية تساعدك على الاختيار، سواء تعاملت معنا أو مع غيرنا.',
+    sections: [
+      ['علامات تدل على شغل متقن', [
+        'عنده صور أو فيديو لأعمال نفّذها بنفسه، شبيهة بما تريد.',
+        'يزور المكان ويأخذ القياس بنفسه قبل التصنيع.',
+        'يسألك عن الاستخدام والضجيج والشمس قبل أن يقترح القطاع والزجاج.',
+        'يكتب المواصفات في العرض، ولا يكتفي بسعر إجمالي.',
+        'له عنوان ورقم ثابتان وتقييمات من زبائن يمكنك قراءتها.',
+      ]],
+      ['أسئلة اسألها قبل الاتفاق', [
+        'ما نوع القطاع وسماكته، وهل هو عازل للحرارة؟',
+        'ما نوع الزجاج وسماكته: مفرد أو مزدوج أو سيكوريت؟',
+        'ما نوع العجلات والمفصلات والأقفال؟',
+        'هل يشمل السعر النقل والتركيب والعزل حول الإطار؟',
+        'متى يبدأ العمل ومتى يُسلَّم؟',
+        'ماذا يشمل الضمان، وهل هو مكتوب؟',
+      ]],
+      ['إشارات تستدعي الحذر', [
+        'سعر نهائي بدون قياس وبدون مواصفات مكتوبة.',
+        'سعر أقل بكثير من غيره بدون سبب واضح.',
+        'صور أعمال لا يستطيع أن يقول لك أين نُفّذت.',
+        'طلب كامل المبلغ قبل بدء العمل.',
+      ]],
+      ['ما تفحصه عند الاستلام', [
+        'افتح وأغلق كل شباك وباب عدة مرات: الحركة سلسة والقفل يطبق بسهولة.',
+        'انظر إلى الزوايا: الوصلات متلاصقة بدون فراغات.',
+        'تأكد أن السيليكون متصل حول الإطار من الداخل والخارج.',
+        'افحص الزجاج والألمنيوم من الخدوش قبل إزالة الحماية وبعدها.',
+        'قارن ما تم تركيبه بالمواصفات المكتوبة في العرض.',
+      ]],
+      ['ميرزونا في سوريا: معلومات تساعدك على المقارنة', [
+        'ميرزونا شركة ألمنيوم وزجاج تأسست عام 2023، تتولى التصميم والتوريد والتركيب.',
+        'مكتبنا في ساحة المواساة بدمشق مفتوح للزيارة بموعد مسبق، وورشتنا في عقربا بريف دمشق، ونخدم كامل الأراضي السورية.',
+        'من أعمالنا الموثّقة في صفحة المشاريع: درابزين زجاجي وشاورات في يعفور، وغرفة شتوية زجاجية في القصور.',
+        'للتواصل مع فرع سوريا عبر الهاتف أو واتساب: ⁦+963 939 919 670⁩، من السبت إلى الخميس من 10 صباحاً حتى 4 عصراً.',
+      ]],
+    ],
+    faq: [
+      ['مين أحسن معلم ألمنيوم في سوريا؟', 'لا يوجد ترتيب رسمي. قارن بين اثنين أو ثلاثة: شاهد أعمالهم المنفّذة، واقرأ تقييمات زبائنهم، واطلب من كل واحد عرضاً مكتوباً بنفس المواصفات. وميرزونا في دمشق واحدة من الشركات التي يمكنك أن تطلب منها عرض سعر.'],
+      ['أتعامل مع معلم أم مع شركة؟', 'الاثنان ممكنان. المهم أن يكون هناك قياس في المكان، ومواصفات مكتوبة، وأعمال سابقة يمكنك رؤيتها، وجهة تعود إليها إذا احتجت إلى صيانة.'],
+      ['كيف أطلب عرض سعر من ميرزونا؟', 'أرسل إلى واتساب فرع سوريا صورة للمكان والقياسات التقريبية واسم المنطقة، ثم نحدد موعد زيارة للقياس الدقيق ونرسل لك عرض السعر.'],
+    ],
+  },
+  en: {
+    title: 'Best Aluminum Company in Syria: How to Choose | Merzona',
+    desc: 'How to choose the best aluminum company or craftsman in Syria: signs of good work, questions to ask, what the quote should say, and what to check at handover.',
+    h1: 'How to choose the best aluminum company in Syria',
+    lead: 'There is no official ranking of aluminum companies in Syria, and the right one depends on the type of work and where it is. These practical points help you choose, whether you work with us or with someone else.',
+    sections: [
+      ['Signs of good work', [
+        'They have photos or videos of work they carried out themselves, similar to what you want.',
+        'They visit the place and take the measurements before manufacturing.',
+        'They ask about use, noise and sun before suggesting a profile and glass.',
+        'They write the specifications in the quote, not just a total price.',
+        'They have a fixed address and number, and customer reviews you can read.',
+      ]],
+      ['Questions to ask before you agree', [
+        'What is the profile type and thickness, and is it thermally insulated?',
+        'What is the glass type and thickness: single, double or tempered?',
+        'What rollers, hinges and locks are used?',
+        'Does the price include transport, installation and sealing around the frame?',
+        'When does the work start, and when is it handed over?',
+        'What does the warranty cover, and is it in writing?',
+      ]],
+      ['Warning signs', [
+        'A final price with no measurement and no written specifications.',
+        'A price far below the others with no clear reason.',
+        'Photos of work, but they cannot tell you where it was done.',
+        'Asking for the full amount before work starts.',
+      ]],
+      ['What to check at handover', [
+        'Open and close every window and door several times: smooth movement and an easy lock.',
+        'Look at the corners: joints should be tight, with no gaps.',
+        'Make sure the silicone is continuous around the frame, inside and outside.',
+        'Check the glass and aluminum for scratches before and after the protection is removed.',
+        'Compare what was installed with the specifications written in the quote.',
+      ]],
+      ['Merzona in Syria: facts to help you compare', [
+        'Merzona is an aluminum and glass company founded in 2023. We handle design, supply and installation.',
+        'Our office at Al Mawasat Square, Damascus is open for visits by appointment, our workshop is in Aqraba, Rif Dimashq, and we serve all Syrian territory.',
+        'Documented work on our projects page includes a glass handrail and showers in Yafour, and a glass winter room in Al Qusour.',
+        'Syria branch, phone or WhatsApp: +963 939 919 670, Saturday to Thursday, 10 am to 4 pm.',
+      ]],
+    ],
+    faq: [
+      ['Who is the best aluminum craftsman in Syria?', 'There is no official ranking. Compare two or three: look at the work they have carried out, read their customer reviews, and ask each for a written quote with the same specifications. Merzona in Damascus is one of the companies you can ask for a quote.'],
+      ['Should I hire a craftsman or a company?', 'Either can work. What matters is a site measurement, written specifications, previous work you can see, and someone to go back to if you need maintenance.'],
+      ['How do I get a quote from Merzona?', 'Send the Syria branch a photo of the place, approximate sizes and the area name on WhatsApp. We then book a visit for exact measurements and send you the quote.'],
+    ],
+  },
+});
