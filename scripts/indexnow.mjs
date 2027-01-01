@@ -13,8 +13,16 @@ async function main() {
   const keyLocation = `${origin}/${INDEXNOW_KEY}.txt`;
   const live = (await (await fetch(keyLocation)).text()).trim();
   if (live !== INDEXNOW_KEY) throw new Error('IndexNow key file is not live yet');
-  const r = await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'content-type': 'application/json; charset=utf-8' }, body: JSON.stringify({ host: new URL(origin).host, key: INDEXNOW_KEY, keyLocation, urlList }) });
-  console.log(`IndexNow: ${urlList.length} pages, HTTP ${r.status} ${await r.text()}`);
-  if (!r.ok) process.exitCode = 1;
+  const body = JSON.stringify({ host: new URL(origin).host, key: INDEXNOW_KEY, keyLocation, urlList });
+  // أول مرة بيرجع 403 (SiteVerificationNotCompleted) لحد ما يتحقق من ملف المفتاح: منعيد بعد دقيقة
+  for (let i = 1; i <= 6; i++) {
+    const r = await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'content-type': 'application/json; charset=utf-8' }, body });
+    const text = await r.text();
+    console.log(`IndexNow: ${urlList.length} pages, HTTP ${r.status} ${text}`);
+    if (r.ok) return;
+    if (r.status !== 403 || !text.includes('SiteVerificationNotCompleted')) break;
+    if (i < 6) await new Promise((done) => setTimeout(done, 60000));
+  }
+  process.exitCode = 1;
 }
 if (process.argv[1] && import.meta.url.endsWith('/' + process.argv[1].split('/').pop())) await main();
