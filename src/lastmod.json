@@ -1,7 +1,7 @@
 {
  "ar/": [
-  "0320d7a541",
-  "2026-12-30"
+  "3858ddc18e",
+  "2027-01-02"
  ],
  "ar/about/": [
   "c1467f16c2",
@@ -232,8 +232,8 @@
   "2026-12-30"
  ],
  "ar/damascus/": [
-  "2f8b202388",
-  "2027-01-01"
+  "dddcdceba7",
+  "2027-01-02"
  ],
  "ar/glossary/": [
   "21e2fd3b8b",
@@ -248,8 +248,12 @@
   "2026-12-08"
  ],
  "ar/projects/": [
-  "7342fcb26f",
-  "2026-12-30"
+  "44ec33341e",
+  "2027-01-02"
+ ],
+ "ar/projects/aluminum-composite-cladding-mezzeh-damascus/": [
+  "45baf070d3",
+  "2027-01-02"
  ],
  "ar/projects/curtain-wall-hidden-in-floor-jumeirah-dubai/": [
   "0fbe8de5e8",
@@ -360,8 +364,8 @@
   "2027-01-01"
  ],
  "ar/services/cladding/": [
-  "f68caf4aac",
-  "2026-12-30"
+  "cb9fbc5bd2",
+  "2027-01-02"
  ],
  "ar/services/curtain-wall/": [
   "502489247b",
@@ -464,8 +468,8 @@
   "2026-12-23"
  ],
  "en/": [
-  "0282bd72cc",
-  "2026-12-30"
+  "f144e5d7e2",
+  "2027-01-02"
  ],
  "en/about/": [
   "4f749c2b60",
@@ -692,8 +696,8 @@
   "2026-12-30"
  ],
  "en/damascus/": [
-  "1e7cce03d9",
-  "2027-01-01"
+  "60c20554b1",
+  "2027-01-02"
  ],
  "en/glossary/": [
   "6f5ef10e61",
@@ -708,8 +712,12 @@
   "2026-12-08"
  ],
  "en/projects/": [
-  "5b045210e9",
-  "2026-12-30"
+  "ae6807e86e",
+  "2027-01-02"
+ ],
+ "en/projects/aluminum-composite-cladding-mezzeh-damascus/": [
+  "2d59736ca3",
+  "2027-01-02"
  ],
  "en/projects/curtain-wall-hidden-in-floor-jumeirah-dubai/": [
   "becefe0247",
@@ -816,8 +824,8 @@
   "2027-01-01"
  ],
  "en/services/cladding/": [
-  "92fecbe1be",
-  "2026-12-30"
+  "6b168f2b19",
+  "2027-01-02"
  ],
  "en/services/curtain-wall/": [
   "40ed99c35d",

@@ -3,6 +3,8 @@
 export const IG_REEL = (id) => `https://www.instagram.com/reel/${id}/`;
 
 export const projects = [
+  // مشروع بصور من صاحب الشركة (بدون ريل): إله photos بـ project-details.mjs
+  ['cladding-mezzeh', 'كلادينغ ألمنيوم كومبوزيت لمبنى في المزة، دمشق', 'Aluminum composite cladding for a building in Mezzeh, Damascus'],
   ['DhidSPKyZ4v', 'شاور زجاج من دون إطار', 'Frameless glass shower'],
   ['DhQpIBgggjj', 'تركيب شاور زجاج', 'Glass shower installation'], // العنوان من لقطات الفيديو: نص المنشور بيحكي عن هاندريل بالغلط
   ['DhIoDXGi-Dl', 'عزل سيستم بيوكليماتيك السقف المتحرك', 'Insulation for the bioclimatic movable roof system'],

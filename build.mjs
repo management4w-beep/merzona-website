@@ -351,12 +351,18 @@ function bodyProjects(lang) {
 <section class="sec"><div class="wrap"><div class="pgrid">${projects.map((p) => projectCard(lang, p)).join('')}</div><p class="links">${esc(u.follow)}: ${igLink(lang, 'sy')} &nbsp; ${igLink(lang, 'ae')}</p></div></section>
 ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP)}`;
 }
+// صور المشروع (لمشاريع بصور بدل الريل)
+function projectPhotos(lang, det, c) {
+  if (!det.photos) return '';
+  const figs = det.photos.map(([f, w, h], i) => { const a = `${c.h1} - ${lang === 'ar' ? 'صورة' : 'photo'} ${i + 1}`; return `<figure><button type="button" class="g-it" data-full="${asset(f)}" aria-label="${esc(a)}"><img src="${asset(f)}" width="${w}" height="${h}" alt="${esc(a)}" loading="lazy" decoding="async"></button></figure>`; }).join('');
+  return `<section class="sec"><div class="wrap"><h2>${lang === 'ar' ? 'صور من المشروع' : 'Project photos'}</h2><p class="muted">${esc(ui[lang].galleryNote)}</p><div class="gal">${figs}</div></div></section>\n`;
+}
 function bodyProject(lang, page) {
   const c = page.copy[lang], p = projects.find((x) => x.id === page.pid), u = projectsPage[lang];
   const svc = page.det.services.map((s) => svcBySlug[s]).filter(Boolean);
   return `${phero(lang, page, c)}
-<section class="sec"><div class="wrap two"><div><dl class="pfacts">${c.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p><a class="btn" href="${IG_REEL(p.id)}" target="_blank" rel="noopener">${esc(u.watch)}</a>${Object.keys(sameProject).filter((k) => sameProject[k] === p.id).map((k) => ` <a class="btn" href="${IG_REEL(k)}" target="_blank" rel="noopener">${lang === 'ar' ? 'فيديو ثانٍ من المشروع' : 'Second video of the project'}</a>`).join('')}</p></div><div><img class="pimg" src="${asset(`img/projects/${p.id}.webp`)}" width="408" height="545" alt="${esc(c.h1)}" loading="eager"></div></div></section>
-<section class="sec sec-alt"><div class="wrap"><h2>${esc(ui[lang].nav.services)}</h2><p class="chips">${svc.map((s) => `<a href="${href(lang, `/services/${s.slug}/`)}">${esc(s[lang].name)}</a>`).join('')}${inSyria(p) ? `<a href="${href(lang, '/damascus/')}">${esc(ui[lang].branchSy)}</a>` : inUae(p) ? `<a href="${href(lang, '/uae/')}">${esc(ui[lang].branchAe)}</a>` : ''}<a href="${href(lang, '/projects/')}">${esc(u.all)}</a></p></div></section>
+<section class="sec"><div class="wrap two"><div><dl class="pfacts">${c.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p>${page.det.photos ? '' : `<a class="btn" href="${IG_REEL(p.id)}" target="_blank" rel="noopener">${esc(u.watch)}</a>`}${Object.keys(sameProject).filter((k) => sameProject[k] === p.id).map((k) => ` <a class="btn" href="${IG_REEL(k)}" target="_blank" rel="noopener">${lang === 'ar' ? 'فيديو ثانٍ من المشروع' : 'Second video of the project'}</a>`).join('')}</p></div><div><img class="pimg" src="${asset(`img/projects/${p.id}.webp`)}" width="408" height="545" alt="${esc(c.h1)}" loading="eager"></div></div></section>
+${projectPhotos(lang, page.det, c)}<section class="sec sec-alt"><div class="wrap"><h2>${esc(ui[lang].nav.services)}</h2><p class="chips">${svc.map((s) => `<a href="${href(lang, `/services/${s.slug}/`)}">${esc(s[lang].name)}</a>`).join('')}${inSyria(p) ? `<a href="${href(lang, '/damascus/')}">${esc(ui[lang].branchSy)}</a>` : inUae(p) ? `<a href="${href(lang, '/uae/')}">${esc(ui[lang].branchAe)}</a>` : ''}<a href="${href(lang, '/projects/')}">${esc(u.all)}</a></p></div></section>
 ${projectsBlock(lang, lang === 'ar' ? 'مشاريع مشابهة' : 'Similar projects', similarProjects(p.id))}
 ${ctaBand(lang, pages.home[lang].ctaH, pages.home[lang].ctaP, c.h1)}`;
 }

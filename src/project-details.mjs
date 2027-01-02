@@ -1,6 +1,40 @@
 // تفاصيل مشاريع قدّمها صاحب الشركة بنفسه. لا نضيف هنا إلا ما أكّده.
 // كل مشروع هنا يحصل على صفحة خاصة؛ الباقي يبقى بطاقة تفتح الفيديو على إنستغرام.
 export const projectDetails = {
+  'cladding-mezzeh': {
+    slug: 'aluminum-composite-cladding-mezzeh-damascus',
+    services: ['cladding'],
+    photos: [
+      ['img/projects/aluminum-composite-cladding-mezzeh-damascus-1.jpg', 461, 1000],
+      ['img/projects/aluminum-composite-cladding-mezzeh-damascus-2.jpg', 461, 1000],
+      ['img/projects/aluminum-composite-cladding-mezzeh-damascus-3.jpg', 497, 1080],
+      ['img/projects/aluminum-composite-cladding-mezzeh-damascus-4.jpg', 1080, 497],
+    ],
+    ar: {
+      title: 'كلادينغ ألمنيوم كومبوزيت في المزة، دمشق | مشروع ميرزونا',
+      desc: 'مشروع كلادينغ في المزة بدمشق: إكساء أجزاء من واجهة مبنى بألواح ألمنيوم كومبوزيت Viva على هيكل معدني، مع صور من مرحلة التركيب.',
+      h1: 'كلادينغ ألمنيوم كومبوزيت لمبنى في المزة، دمشق',
+      lead: 'إكساء أجزاء من واجهة مبنى في المزة بألواح كلادينغ ألمنيوم كومبوزيت. الصور من مرحلة التركيب، وفيلم الحماية ما زال على الألواح.',
+      facts: [
+        ['المكان', 'المزة، دمشق'],
+        ['نوع العمل', 'كلادينغ (إكساء واجهة) بألواح ألمنيوم كومبوزيت'],
+        ['الألواح', 'ألمنيوم كومبوزيت، ماركة Viva'],
+        ['التثبيت', 'على هيكل معدني'],
+      ],
+    },
+    en: {
+      title: 'Aluminum Composite Cladding in Mezzeh, Damascus | Merzona',
+      desc: 'A cladding project in Mezzeh, Damascus: parts of a building facade covered with Viva aluminum composite panels on a metal frame, with photos from installation.',
+      h1: 'Aluminum composite cladding for a building in Mezzeh, Damascus',
+      lead: 'Parts of a building facade in Mezzeh covered with aluminum composite cladding panels. The photos are from the installation stage, with the protective film still on the panels.',
+      facts: [
+        ['Location', 'Mezzeh, Damascus'],
+        ['Type of work', 'Facade cladding with aluminum composite panels'],
+        ['Panels', 'Aluminum composite, Viva brand'],
+        ['Fixing', 'On a metal frame'],
+      ],
+    },
+  },
   DhidSPKyZ4v: { // المكان غير مذكور بالمنشور ولا بالفيديو، فما انكتب
     slug: 'frameless-glass-shower-10mm',
     services: ['shower-cabins'],
